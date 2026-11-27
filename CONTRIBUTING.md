@@ -13,7 +13,7 @@ Thanks for helping out. Bug fixes, data corrections, translations and new featur
 You need [Bun](https://bun.sh) and Python 3.
 
 ```bash
-git clone https://github.com/<your-username>/INDX.git
+git clone https://github.com/V8V88V8V88/INDX.git
 cd INDX
 bun install
 bun run dev
@@ -23,7 +23,7 @@ Open http://localhost:3000.
 
 ## Making a change
 
-1. Create a branch from `main` (`fix-district-search`, `add-nfhs-data`, and so on).
+1. [Fork the repo](https://github.com/V8V88V8V88/INDX/fork) and create a branch from `main` (`fix-district-search`, `add-nfhs-data`, and so on).
 2. Keep each pull request to one change. Several small PRs are easier to review than one big one.
 3. Match the style of the code around you. Use the shared components in `src/components/ui` instead of new one-off styles.
 4. Run the checks before you push:
