@@ -1,11 +1,14 @@
 "use client";
 
 import type { ReactNode } from "react";
+import { motion, useReducedMotion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { Footer, Header } from "@/components";
-import { BackLink, Badge, buttonStyles, Card, Icon } from "@/components/ui";
+import { BackLink, Badge, buttonStyles, Icon } from "@/components/ui";
+import { getStateById } from "@/data/india";
 import { usePlaceNames } from "@/hooks/usePlaceNames";
 import { Link } from "@/i18n/navigation";
+import { reveal } from "@/lib/motion";
 import type { Scheme } from "@/types";
 
 interface SchemePageProps {
@@ -14,14 +17,19 @@ interface SchemePageProps {
 }
 
 const label = "text-xs font-medium text-text-muted";
+const aside = "p-4 sm:px-5";
+const row = "p-4 sm:p-5";
 const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
 
 export function SchemePage({ scheme, successors }: SchemePageProps) {
   const t = useTranslations("Schemes");
   const td = useTranslations("SchemeDetail");
   const { stateName } = usePlaceNames();
+  const reduceMotion = useReducedMotion();
 
   const place = scheme.stateId ? td("governmentOf", { state: stateName(scheme.stateId) }) : t("centralGovernment");
+  const stateEn = scheme.stateId ? getStateById(scheme.stateId)?.name : undefined;
+  const subline = stateEn && scheme.ministry?.includes(stateEn) ? scheme.ministry : [place, scheme.ministry].filter(Boolean).join(", ");
   const applyUrl = scheme.application.find((a) => a.url)?.url;
   const launched = scheme.launchDate || scheme.launchYear;
   const glance = [
@@ -38,107 +46,117 @@ export function SchemePage({ scheme, successors }: SchemePageProps) {
         <div className="mb-6">
           <BackLink href="/schemes" label={td("allSchemes")} />
         </div>
-
-        <Card className="mb-8">
-          <Badge variant={scheme.status === "active" ? "accent" : "neutral"} className="mb-3">
-            {t(`statuses.${scheme.status}`)}
-          </Badge>
-          <h1 className="text-display mb-2 break-words text-text-primary">{scheme.name}</h1>
-          <p className="text-lg text-text-tertiary">
-            {place}
-            {scheme.ministry ? `, ${scheme.ministry}` : ""}
-          </p>
-          {scheme.aliases && scheme.aliases.length > 0 && (
-            <p className="mt-1 text-sm text-text-muted">{td("alsoKnownAs", { aliases: scheme.aliases.join(", ") })}</p>
-          )}
-          {successorStatus && successors.length > 0 && (
-            <p className="mt-4 text-sm text-text-secondary">
-              {td(`successor.${successorStatus}`)}{" "}
-              {successors.map((s, i) => (
-                <span key={s.id}>
-                  {i > 0 && ", "}
-                  <Link href={`/schemes/${s.id}`} className="font-medium text-accent-primary hover:underline">
-                    {s.name}
-                  </Link>
-                </span>
-              ))}
+        <motion.section {...reveal(reduceMotion)} className="mb-6 flex flex-col gap-4 sm:mb-8 lg:flex-row lg:items-end lg:justify-between">
+          <div className="min-w-0">
+            <h1 className="text-display mb-2 break-words text-text-primary sm:mb-3">{scheme.name}</h1>
+            <p className="text-base text-text-tertiary sm:text-lg">
+              <Badge variant={scheme.status === "active" ? "accent" : "neutral"} className="mr-2 align-middle">
+                {t(`statuses.${scheme.status}`)}
+              </Badge>
+              {subline}
             </p>
+            {scheme.aliases && scheme.aliases.length > 0 && (
+              <p className="mt-2 text-sm text-text-muted">{td("alsoKnownAs", { aliases: scheme.aliases.join(", ") })}</p>
+            )}
+            {successorStatus && successors.length > 0 && (
+              <p className="mt-2 text-sm text-text-secondary">
+                {td(`successor.${successorStatus}`)}{" "}
+                {successors.map((s, i) => (
+                  <span key={s.id}>
+                    {i > 0 && ", "}
+                    <Link href={`/schemes/${s.id}`} className="font-medium text-accent-primary hover:underline">
+                      {s.name}
+                    </Link>
+                  </span>
+                ))}
+              </p>
+            )}
+            {scheme.statusNote && <p className="mt-1 text-sm text-text-muted">{scheme.statusNote}</p>}
+          </div>
+          {applyUrl && (
+            <div className="flex shrink-0 items-center gap-1">
+              <a href={applyUrl} {...ext} className={buttonStyles({ variant: "primary", className: "w-full sm:w-auto" })}>
+                {td("apply")}
+                <Icon name="external" size={14} />
+              </a>
+            </div>
           )}
-          {scheme.statusNote && <p className="mt-2 text-sm text-text-muted">{scheme.statusNote}</p>}
-        </Card>
+        </motion.section>
 
-        <div className="grid gap-8 lg:grid-cols-[17rem_1fr]">
-          <aside className="space-y-6 lg:sticky lg:top-16 lg:self-start">
-            <Card delay={0.04} className="p-5">
-              <h2 className="mb-4 text-sm font-semibold text-text-primary">{td("atAGlance")}</h2>
-              <dl className="space-y-4">
-                {glance.map((g) => (
-                  <div key={g.label}>
-                    <dt className={label}>{g.label}</dt>
-                    <dd className="mt-0.5 text-sm text-text-secondary">{g.value}</dd>
-                  </div>
-                ))}
-              </dl>
-              {applyUrl && (
-                <a href={applyUrl} {...ext} className={buttonStyles({ variant: "primary", className: "mt-5 w-full" })}>
-                  {td("apply")}
-                  <Icon name="external" />
-                </a>
-              )}
-            </Card>
+        <div className="mb-12 grid grid-cols-1 gap-6 lg:grid-cols-3 lg:gap-8">
+          <motion.aside {...reveal(reduceMotion, 0.04)} className="order-2 space-y-4 lg:order-none">
+            <dl className="card divide-y divide-border-light">
+              {glance.map((g) => (
+                <div key={g.label} className={aside}>
+                  <dt className={label}>{g.label}</dt>
+                  <dd className="mt-1 text-sm text-text-primary">{g.value}</dd>
+                </div>
+              ))}
+            </dl>
 
-            <Card delay={0.08} className="p-5">
-              <h2 className="mb-3 text-sm font-semibold text-text-primary">{td("officialLinks")}</h2>
-              <div className="space-y-2">
-                {scheme.officialUrls.map((link) => (
-                  <a key={link} href={link} {...ext} className="block break-all text-sm text-accent-primary hover:underline">
-                    {link}
-                  </a>
-                ))}
+            <div className="card divide-y divide-border-light">
+              <div className={aside}>
+                <h2 className={label}>{td("officialLinks")}</h2>
+                <ul className="mt-2 space-y-1.5">
+                  {scheme.officialUrls.map((link, i) => (
+                    <li key={link}>
+                      <a href={link} {...ext} className="inline-flex items-center gap-1 text-sm font-medium text-accent-primary hover:underline">
+                        {td("officialWebsite")}
+                        {i > 0 && ` ${i + 1}`}
+                        <Icon name="external" size={14} />
+                      </a>
+                    </li>
+                  ))}
+                </ul>
               </div>
-              <div className="mt-4 border-t border-border-light pt-4">
-                <h3 className={`mb-2 ${label}`}>{td("sources")}</h3>
-                {scheme.sources.map((source) => (
-                  <a key={source.url} href={source.url} {...ext} className="block py-0.5 text-xs text-text-tertiary hover:text-accent-primary">
-                    {source.title} · {td("checked", { date: source.accessed })}
-                  </a>
-                ))}
+              <div className={aside}>
+                <h2 className={label}>{td("sources")}</h2>
+                <ul className="mt-2 space-y-2">
+                  {scheme.sources.map((source) => (
+                    <li key={source.url}>
+                      <a href={source.url} {...ext} className="text-sm text-text-secondary hover:text-accent-primary">
+                        {source.title}
+                      </a>
+                      <p className="text-xs text-text-muted">{td("checked", { date: source.accessed })}</p>
+                    </li>
+                  ))}
+                </ul>
                 {!scheme.verified && <p className="mt-3 text-xs text-text-muted">{td("unverified")}</p>}
               </div>
-            </Card>
-          </aside>
+            </div>
+          </motion.aside>
 
-          <div className="space-y-6">
-            <Panel title={td("about")} delay={0.04}>
-              <p className="text-base leading-relaxed text-text-secondary">{scheme.objectives}</p>
-            </Panel>
+          <motion.div {...reveal(reduceMotion, 0.08)} className="order-1 min-w-0 space-y-8 sm:space-y-10 lg:order-none lg:col-span-2">
+            <Section title={td("about")}>
+              <p className="text-base leading-relaxed text-text-secondary sm:text-lg">{scheme.objectives}</p>
+            </Section>
 
-            <Panel title={td("benefits")} delay={0.08}>
-              <ul className="grid gap-3 sm:grid-cols-2">
+            <Section title={td("benefits")}>
+              <ul className="card divide-y divide-border-light">
                 {scheme.benefits.map((benefit, index) => (
-                  <li key={index} className="rounded-xl border border-border-light bg-bg-secondary/50 p-4">
+                  <li key={index} className={row}>
                     <p className="font-medium text-text-primary">{benefit.summary}</p>
                     {benefit.details && <p className="mt-1 text-sm text-text-secondary">{benefit.details}</p>}
                   </li>
                 ))}
               </ul>
-            </Panel>
+            </Section>
 
-            <Panel title={td("eligibility")} delay={0.12}>
-              <ul className="divide-y divide-border-light">
+            <Section title={td("eligibility")}>
+              <ul className="card divide-y divide-border-light">
                 {scheme.eligibility.map((entry, index) => (
-                  <li key={index} className="grid gap-1 py-3 first:pt-0 last:pb-0 sm:grid-cols-[10rem_1fr] sm:gap-4">
+                  <li key={index} className={`grid gap-1 sm:grid-cols-[10rem_1fr] sm:gap-4 ${row}`}>
                     <p className="text-sm font-medium text-text-primary">{entry.appliesTo}</p>
                     <p className="text-sm text-text-secondary">{entry.criteria}</p>
                   </li>
                 ))}
               </ul>
-            </Panel>
+            </Section>
 
-            <Panel title={td("howToApply")} delay={0.16}>
-              <ol className="space-y-4">
+            <Section title={td("howToApply")}>
+              <ol className="card divide-y divide-border-light">
                 {scheme.application.map((step, index) => (
-                  <li key={index} className="flex gap-4">
+                  <li key={index} className={`flex gap-3 sm:gap-4 ${row}`}>
                     <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-accent-primary/10 text-sm font-semibold text-accent-primary">
                       {index + 1}
                     </span>
@@ -148,15 +166,15 @@ export function SchemePage({ scheme, successors }: SchemePageProps) {
                       {step.url && (
                         <a href={step.url} {...ext} className="mt-2 inline-flex items-center gap-1 text-sm font-medium text-accent-primary hover:underline">
                           {td("goToPortal")}
-                          <Icon name="external" />
+                          <Icon name="external" size={14} />
                         </a>
                       )}
                     </div>
                   </li>
                 ))}
               </ol>
-            </Panel>
-          </div>
+            </Section>
+          </motion.div>
         </div>
       </main>
       <Footer />
@@ -164,11 +182,11 @@ export function SchemePage({ scheme, successors }: SchemePageProps) {
   );
 }
 
-function Panel({ title, delay, children }: { title: string; delay: number; children: ReactNode }) {
+function Section({ title, children }: { title: string; children: ReactNode }) {
   return (
-    <Card delay={delay}>
-      <h2 className="mb-4 text-xl font-semibold tracking-tight text-text-primary">{title}</h2>
+    <section>
+      <h2 className="mb-3 text-xl font-semibold tracking-tight text-text-primary sm:mb-4 sm:text-2xl">{title}</h2>
       {children}
-    </Card>
+    </section>
   );
 }

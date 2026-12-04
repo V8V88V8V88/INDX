@@ -421,7 +421,8 @@
   "Schemes": {
     "breadcrumb": "Schemes",
     "title": "Government schemes",
-    "intro": "Check who can apply, what you receive and where to register. Data comes from official portals and <link>myScheme.gov.in</link>.",
+    "intro": "Check who can apply, what you receive and where to register. Data comes from official portals.",
+    "sources": "Collected from official government portals and <link>myScheme</link>. Each scheme lists its own sources.",
     "filters": "Filters",
     "levelOfGovernment": "Level of government",
     "stateOrUt": "State or union territory",
@@ -480,6 +481,7 @@
     "atAGlance": "At a glance",
     "apply": "Apply on official portal",
     "officialLinks": "Official links",
+    "officialWebsite": "Official website",
     "sources": "Sources",
     "checked": "checked {date}",
     "about": "About the scheme",
