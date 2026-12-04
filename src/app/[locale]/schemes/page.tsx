@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { useLocale, useTranslations } from "next-intl";
 import { Footer, Header } from "@/components";
@@ -35,6 +35,7 @@ export default function SchemesPage() {
   const [category, setCategory] = useUrlParam<"all" | SchemeCategory>("category", "all", isCategory);
   const [status, setStatus] = useUrlParam<"all" | SchemeStatus>("status", "all", isStatus);
   const scope = SCOPES[scopeKey];
+  const [searchOpen, setSearchOpen] = useState(false);
 
   const stateOptions = useMemo(() => {
     const ids = new Set(all.flatMap((s) => (s.stateId && (!scope || s.scope === scope) ? [s.stateId] : [])));
@@ -64,7 +65,6 @@ export default function SchemesPage() {
     return counts;
   }, [matchingByOtherFilters]);
 
-  const scopeCount = (key: ScopeKey) => (SCOPES[key] ? all.filter((s) => s.scope === SCOPES[key]).length : all.length);
   const hasFilters = search || scope || stateId !== "all" || category !== "all" || status !== "all";
   const reset = () => setUrlParams({ q: null, level: null, state: null, category: null, status: null });
 
@@ -147,24 +147,25 @@ export default function SchemesPage() {
               })}
             </p>
           </div>
-          <div className="flex gap-6 text-sm text-text-muted">
-            {SCOPE_KEYS.slice(1).map((key) => (
-              <div key={key}>
-                <p className="text-2xl font-semibold text-text-primary">{scopeCount(key)}</p>
-                <p>{t(`scope.${key}`)}</p>
-              </div>
-            ))}
+          <div className="flex lg:w-96 lg:shrink-0 lg:justify-end">
+            {searchOpen || search ? (
+              <SearchInput
+                value={search}
+                onValueChange={setSearch}
+                onClear={() => (setSearch(""), setSearchOpen(false))}
+                onBlur={() => !search && setSearchOpen(false)}
+                onKeyDown={(e) => e.key === "Escape" && (setSearch(""), setSearchOpen(false))}
+                placeholder={t("searchPlaceholder")}
+                autoFocus={searchOpen}
+                className="w-full rounded-full border border-border-light bg-bg-card shadow-sm transition-colors focus-within:border-accent-primary focus-within:ring-2 focus-within:ring-accent-primary/20"
+              />
+            ) : (
+              <Button iconOnly onClick={() => setSearchOpen(true)} aria-label={t("searchPlaceholder")} title={t("searchPlaceholder")}>
+                <Icon name="search" size={18} />
+              </Button>
+            )}
           </div>
         </motion.section>
-        <motion.div {...reveal(reduceMotion, 0.04)} className="mb-6">
-          <SearchInput
-            value={search}
-            onValueChange={setSearch}
-            onClear={() => setSearch("")}
-            placeholder={t("searchPlaceholder")}
-            className="rounded-full border border-border-light bg-bg-card shadow-sm transition-colors focus-within:border-accent-primary focus-within:ring-2 focus-within:ring-accent-primary/20"
-          />
-        </motion.div>
         <div className="grid gap-8 lg:grid-cols-[17rem_1fr]">
           <motion.aside {...reveal(reduceMotion, 0.08)} className="lg:sticky lg:top-16 lg:self-start">
             <details className="card p-4 lg:hidden">
