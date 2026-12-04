@@ -27,7 +27,8 @@ export type IconName =
   | "code"
   | "check"
   | "menu"
-  | "info";
+  | "info"
+  | "chevron-down";
 
 const paths: Record<IconName, ReactNode> = {
   search: (
@@ -38,6 +39,7 @@ const paths: Record<IconName, ReactNode> = {
   ),
   close: <path d="M18 6 6 18M6 6l12 12" />,
   "arrow-left": <path d="M19 12H5M12 19l-7-7 7-7" />,
+  "chevron-down": <path d="m6 9 6 6 6-6" />,
   "arrow-up": <path d="M12 19V5M5 12l7-7 7 7" />,
   "arrow-down": <path d="M12 5v14M5 12l7 7 7-7" />,
   sun: (

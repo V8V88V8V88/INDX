@@ -1,15 +1,16 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useState, type ReactNode } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { useLocale, useTranslations } from "next-intl";
 import { Footer, Header } from "@/components";
 import { SearchInput } from "@/components/SearchResults";
-import { Badge, Button, buttonStyles, Icon, SegmentedControl } from "@/components/ui";
+import { Badge, Button, Icon } from "@/components/ui";
 import { usePlaceNames } from "@/hooks/usePlaceNames";
 import { useSchemeIndex } from "@/hooks/useSchemes";
 import { setUrlParams, useUrlParam } from "@/hooks/useUrlParam";
 import { Link } from "@/i18n/navigation";
+import { cn } from "@/lib/cn";
 import { reveal } from "@/lib/motion";
 import { SCHEME_CATEGORY_ORDER, SCHEME_STATUS_ORDER } from "@/lib/schemes";
 import type { SchemeCategory, SchemeScope, SchemeStatus, SchemeSummary } from "@/types";
@@ -21,10 +22,10 @@ const SCOPE_KEYS = Object.keys(SCOPES) as ScopeKey[];
 const isScope = (v: string) => v in SCOPES;
 const isCategory = (v: string) => SCHEME_CATEGORY_ORDER.includes(v as SchemeCategory);
 const isStatus = (v: string) => SCHEME_STATUS_ORDER.includes(v as SchemeStatus);
-const selectCls = buttonStyles({ className: "w-full justify-start pr-8 focus:border-accent-primary focus:outline-none" });
 
 export default function SchemesPage() {
   const t = useTranslations("Schemes");
+  const tCommon = useTranslations("Common");
   const locale = useLocale();
   const reduceMotion = useReducedMotion();
   const { stateName } = usePlaceNames();
@@ -68,65 +69,51 @@ export default function SchemesPage() {
   const hasFilters = search || scope || stateId !== "all" || category !== "all" || status !== "all";
   const reset = () => setUrlParams({ q: null, level: null, state: null, category: null, status: null });
 
+  const scopeCount = (key: ScopeKey) => (SCOPES[key] ? all.filter((s) => s.scope === SCOPES[key]).length : all.length);
+  const visibleCategories = SCHEME_CATEGORY_ORDER.filter((c) => c === category || categoryCounts.has(c));
+
   const filters = (
     <div className="space-y-6">
-      <div>
-        <p className="mb-2 text-sm font-semibold text-text-primary">{t("levelOfGovernment")}</p>
-        <SegmentedControl
-          label={t("levelOfGovernment")}
-          size="sm"
-          value={scopeKey}
-          onChange={(key) => setUrlParams({ level: key === "all" ? null : key, state: null })}
-          scrollable
-          options={SCOPE_KEYS.map((key) => ({ value: key, label: t(`scope.${key}`) }))}
-        />
-      </div>
+      <FilterGroup title={t("levelOfGovernment")}>
+        {SCOPE_KEYS.map((key) => (
+          <FilterRow
+            key={key}
+            label={t(`scope.${key}`)}
+            count={scopeCount(key)}
+            active={scopeKey === key}
+            onClick={() => setUrlParams({ level: key === "all" ? null : key, state: null })}
+          />
+        ))}
+      </FilterGroup>
       {scope !== "central" && stateOptions.length > 0 && (
-        <div>
-          <label htmlFor="state-filter" className="mb-2 block text-sm font-semibold text-text-primary">
-            {t("stateOrUt")}
-          </label>
-          <select id="state-filter" value={stateId} onChange={(e) => setStateId(e.target.value)} className={selectCls}>
-            <option value="all">{t("everywhere")}</option>
-            {stateOptions.map((s) => (
-              <option key={s.id} value={s.id}>
-                {s.name}
-              </option>
-            ))}
-          </select>
-        </div>
-      )}
-      <div>
-        <p className="mb-2 text-sm font-semibold text-text-primary">{t("category")}</p>
-        <div className="flex flex-wrap gap-1.5">
-          {SCHEME_CATEGORY_ORDER.map((c) => {
-            const active = category === c;
-            const count = categoryCounts.get(c) ?? 0;
-            return (
-              <Button key={c} size="sm" pressed={active} disabled={!active && count === 0} onClick={() => setCategory(active ? "all" : c)}>
-                {t(`categories.${c}`)}
-                <span className="opacity-70">{count}</span>
-              </Button>
-            );
-          })}
-        </div>
-      </div>
-      <div>
-        <p className="mb-2 text-sm font-semibold text-text-primary">{t("status")}</p>
-        <div className="flex flex-wrap gap-1.5">
-          {SCHEME_STATUS_ORDER.map((s) => (
-            <Button key={s} size="sm" pressed={status === s} onClick={() => setStatus(status === s ? "all" : s)}>
-              {t(`statuses.${s}`)}
-            </Button>
+        <FilterSelect id="state-filter" label={t("stateOrUt")} value={stateId} onChange={setStateId}>
+          <option value="all">{tCommon("india")}</option>
+          {stateOptions.map((s) => (
+            <option key={s.id} value={s.id}>
+              {s.name}
+            </option>
           ))}
-        </div>
-      </div>
-      {hasFilters && (
-        <Button variant="ghost" size="sm" onClick={reset}>
-          <Icon name="reset" />
-          {t("clearFilters")}
-        </Button>
+        </FilterSelect>
       )}
+      <FilterSelect id="status-filter" label={t("status")} value={status} onChange={(v) => setStatus(v as SchemeStatus)}>
+        <option value="all">{t("anyStatus")}</option>
+        {SCHEME_STATUS_ORDER.map((s) => (
+          <option key={s} value={s}>
+            {t(`statuses.${s}`)}
+          </option>
+        ))}
+      </FilterSelect>
+      <FilterGroup title={t("category")}>
+        {visibleCategories.map((c) => (
+          <FilterRow
+            key={c}
+            label={t(`categories.${c}`)}
+            count={categoryCounts.get(c) ?? 0}
+            active={category === c}
+            onClick={() => setCategory(category === c ? "all" : c)}
+          />
+        ))}
+      </FilterGroup>
     </div>
   );
 
@@ -167,12 +154,22 @@ export default function SchemesPage() {
           </div>
         </motion.section>
         <div className="grid gap-8 lg:grid-cols-[17rem_1fr]">
-          <motion.aside {...reveal(reduceMotion, 0.08)} className="lg:sticky lg:top-16 lg:self-start">
+          <motion.aside {...reveal(reduceMotion, 0.08)}>
             <details className="card p-4 lg:hidden">
-              <summary className="cursor-pointer text-sm font-semibold text-text-primary">{t("filters")}</summary>
+              <summary className="cursor-pointer text-sm font-medium text-text-primary">{t("filters")}</summary>
               <div className="mt-4">{filters}</div>
             </details>
-            <div className="hidden lg:block">{filters}</div>
+            <div className="hidden lg:block">
+              <div className="mb-4 flex h-8 items-center justify-between">
+                <h2 className="text-lg font-semibold text-text-primary">{t("filters")}</h2>
+                {hasFilters && (
+                  <button type="button" onClick={reset} className="text-sm text-text-muted transition-colors hover:text-text-primary">
+                    {t("clearFilters")}
+                  </button>
+                )}
+              </div>
+              {filters}
+            </div>
           </motion.aside>
           <section aria-live="polite">
             {isLoading ? (
@@ -240,5 +237,52 @@ function SchemeRow({ scheme }: { scheme: SchemeSummary }) {
         </div>
       </Link>
     </li>
+  );
+}
+
+function FilterGroup({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <div role="group" aria-label={title}>
+      <h3 className="mb-2 text-sm font-medium text-text-primary">{title}</h3>
+      <div className="-mx-3 space-y-0.5">{children}</div>
+    </div>
+  );
+}
+
+function FilterRow({ label, count, active, onClick }: { label: string; count: number; active: boolean; onClick: () => void }) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      aria-pressed={active}
+      className={cn(
+        "flex h-8 w-full items-center justify-between gap-3 rounded-lg px-3 text-left text-sm transition-colors",
+        active ? "bg-accent-primary/15 font-medium text-accent-primary" : "text-text-secondary hover:bg-bg-secondary hover:text-text-primary",
+      )}
+    >
+      <span className="truncate">{label}</span>
+      <span className={cn("text-xs tabular-nums", active ? "text-accent-primary" : "text-text-muted")}>{count}</span>
+    </button>
+  );
+}
+
+function FilterSelect({ id, label, value, onChange, children }: { id: string; label: string; value: string; onChange: (value: string) => void; children: ReactNode }) {
+  return (
+    <div>
+      <label htmlFor={id} className="mb-2 block text-sm font-medium text-text-primary">
+        {label}
+      </label>
+      <div className="relative">
+        <select
+          id={id}
+          value={value}
+          onChange={(e) => onChange(e.target.value)}
+          className="h-9 w-full appearance-none rounded-lg border border-border-light bg-bg-card pl-3 pr-10 text-sm text-text-secondary transition-colors hover:bg-bg-secondary focus:border-accent-primary focus:outline-none"
+        >
+          {children}
+        </select>
+        <Icon name="chevron-down" size={16} className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-text-muted" />
+      </div>
+    </div>
   );
 }
