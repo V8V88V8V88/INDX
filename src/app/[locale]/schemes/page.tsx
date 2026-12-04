@@ -37,6 +37,7 @@ export default function SchemesPage() {
   const [status, setStatus] = useUrlParam<"all" | SchemeStatus>("status", "all", isStatus);
   const scope = SCOPES[scopeKey];
   const [searchOpen, setSearchOpen] = useState(false);
+  const [filtersOpen, setFiltersOpen] = useState(false);
 
   const stateOptions = useMemo(() => {
     const ids = new Set(all.flatMap((s) => (s.stateId && (!scope || s.scope === scope) ? [s.stateId] : [])));
@@ -66,14 +67,14 @@ export default function SchemesPage() {
     return counts;
   }, [matchingByOtherFilters]);
 
-  const hasFilters = search || scope || stateId !== "all" || category !== "all" || status !== "all";
-  const reset = () => setUrlParams({ q: null, level: null, state: null, category: null, status: null });
+  const hasFilters = Boolean(scope || stateId !== "all" || category !== "all" || status !== "all");
+  const reset = () => setUrlParams({ level: null, state: null, category: null, status: null });
 
   const scopeCount = (key: ScopeKey) => (SCOPES[key] ? all.filter((s) => s.scope === SCOPES[key]).length : all.length);
   const visibleCategories = SCHEME_CATEGORY_ORDER.filter((c) => c === category || categoryCounts.has(c));
 
   const filters = (
-    <div className="space-y-6">
+    <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_2fr] lg:gap-8">
       <FilterGroup title={t("levelOfGovernment")}>
         {SCOPE_KEYS.map((key) => (
           <FilterRow
@@ -85,25 +86,27 @@ export default function SchemesPage() {
           />
         ))}
       </FilterGroup>
-      {scope !== "central" && stateOptions.length > 0 && (
-        <FilterSelect id="state-filter" label={t("stateOrUt")} value={stateId} onChange={setStateId}>
-          <option value="all">{tCommon("india")}</option>
-          {stateOptions.map((s) => (
-            <option key={s.id} value={s.id}>
-              {s.name}
+      <div className="space-y-6">
+        {scope !== "central" && stateOptions.length > 0 && (
+          <FilterSelect id="state-filter" label={t("stateOrUt")} value={stateId} onChange={setStateId}>
+            <option value="all">{tCommon("india")}</option>
+            {stateOptions.map((s) => (
+              <option key={s.id} value={s.id}>
+                {s.name}
+              </option>
+            ))}
+          </FilterSelect>
+        )}
+        <FilterSelect id="status-filter" label={t("status")} value={status} onChange={(v) => setStatus(v as SchemeStatus)}>
+          <option value="all">{t("anyStatus")}</option>
+          {SCHEME_STATUS_ORDER.map((s) => (
+            <option key={s} value={s}>
+              {t(`statuses.${s}`)}
             </option>
           ))}
         </FilterSelect>
-      )}
-      <FilterSelect id="status-filter" label={t("status")} value={status} onChange={(v) => setStatus(v as SchemeStatus)}>
-        <option value="all">{t("anyStatus")}</option>
-        {SCHEME_STATUS_ORDER.map((s) => (
-          <option key={s} value={s}>
-            {t(`statuses.${s}`)}
-          </option>
-        ))}
-      </FilterSelect>
-      <FilterGroup title={t("category")}>
+      </div>
+      <FilterGroup title={t("category")} className="sm:col-span-2 lg:col-span-1" columns>
         {visibleCategories.map((c) => (
           <FilterRow
             key={c}
@@ -134,7 +137,7 @@ export default function SchemesPage() {
               })}
             </p>
           </div>
-          <div className="flex lg:w-96 lg:shrink-0 lg:justify-end">
+          <div className="flex items-center gap-1 lg:w-96 lg:shrink-0 lg:justify-end">
             {searchOpen || search ? (
               <SearchInput
                 value={search}
@@ -147,62 +150,69 @@ export default function SchemesPage() {
                 className="w-full rounded-full border border-border-light bg-bg-card shadow-sm transition-colors focus-within:border-accent-primary focus-within:ring-2 focus-within:ring-accent-primary/20"
               />
             ) : (
-              <Button iconOnly onClick={() => setSearchOpen(true)} aria-label={t("searchPlaceholder")} title={t("searchPlaceholder")}>
+              <Button variant="ghost" iconOnly onClick={() => setSearchOpen(true)} aria-label={t("searchPlaceholder")} title={t("searchPlaceholder")}>
                 <Icon name="search" size={18} />
               </Button>
             )}
+            <Button
+              variant="ghost"
+              iconOnly
+              onClick={() => setFiltersOpen((o) => !o)}
+              aria-expanded={filtersOpen}
+              aria-controls="scheme-filters"
+              aria-label={t("filters")}
+              title={t("filters")}
+              className={cn("relative", filtersOpen && "text-text-primary")}
+            >
+              <Icon name="filter" size={18} />
+              {hasFilters && <span className="absolute right-1.5 top-1.5 h-2 w-2 rounded-full bg-accent-primary" aria-hidden="true" />}
+            </Button>
           </div>
         </motion.section>
-        <div className="grid gap-8 lg:grid-cols-[17rem_1fr]">
-          <motion.aside {...reveal(reduceMotion, 0.08)}>
-            <details className="card p-4 lg:hidden">
-              <summary className="cursor-pointer text-sm font-medium text-text-primary">{t("filters")}</summary>
-              <div className="mt-4">{filters}</div>
-            </details>
-            <div className="hidden lg:block">
-              <div className="mb-4 flex h-8 items-center justify-between">
-                <h2 className="text-lg font-semibold text-text-primary">{t("filters")}</h2>
-                {hasFilters && (
-                  <button type="button" onClick={reset} className="text-sm text-text-muted transition-colors hover:text-text-primary">
-                    {t("clearFilters")}
-                  </button>
-                )}
-              </div>
-              {filters}
-            </div>
-          </motion.aside>
-          <section aria-live="polite">
-            {isLoading ? (
-              <div className="space-y-3" aria-busy="true">
-                <span className="sr-only">{t("loading")}</span>
-                {Array.from({ length: 6 }, (_, i) => (
-                  <div key={i} className="card h-24 animate-pulse" />
-                ))}
-              </div>
-            ) : error ? (
-              <div className="card p-6">
-                <p className="font-medium text-text-primary">{t("loadError")}</p>
-                <p className="mt-1 text-sm text-text-muted">{t("loadErrorHint")}</p>
-              </div>
-            ) : filtered.length === 0 ? (
-              <div className="card p-6">
-                <p className="font-medium text-text-primary">{t("noResults")}</p>
-                <Button variant="ghost" size="sm" onClick={reset} className="mt-2 -ml-3">
+        {filtersOpen && (
+          <motion.div {...reveal(reduceMotion)} id="scheme-filters" className="card mb-6 p-5 sm:p-6">
+            <div className="mb-5 flex h-8 items-center justify-between">
+              <h2 className="text-lg font-semibold text-text-primary">{t("filters")}</h2>
+              {hasFilters && (
+                <button type="button" onClick={reset} className="text-sm text-text-muted transition-colors hover:text-text-primary">
                   {t("clearFilters")}
-                </Button>
-              </div>
-            ) : (
-              <motion.div {...reveal(reduceMotion, 0.12)}>
-                <p className="mb-3 text-sm text-text-muted">{t("showing", { shown: filtered.length, total: all.length })}</p>
-                <ul className="space-y-3">
-                  {filtered.map((scheme) => (
-                    <SchemeRow key={scheme.id} scheme={scheme} />
-                  ))}
-                </ul>
-              </motion.div>
-            )}
-          </section>
-        </div>
+                </button>
+              )}
+            </div>
+            {filters}
+          </motion.div>
+        )}
+        <section aria-live="polite">
+          {isLoading ? (
+            <div className="space-y-3" aria-busy="true">
+              <span className="sr-only">{t("loading")}</span>
+              {Array.from({ length: 6 }, (_, i) => (
+                <div key={i} className="card h-24 animate-pulse" />
+              ))}
+            </div>
+          ) : error ? (
+            <div className="card p-6">
+              <p className="font-medium text-text-primary">{t("loadError")}</p>
+              <p className="mt-1 text-sm text-text-muted">{t("loadErrorHint")}</p>
+            </div>
+          ) : filtered.length === 0 ? (
+            <div className="card p-6">
+              <p className="font-medium text-text-primary">{t("noResults")}</p>
+              <Button variant="ghost" size="sm" onClick={reset} className="mt-2 -ml-3">
+                {t("clearFilters")}
+              </Button>
+            </div>
+          ) : (
+            <motion.div {...reveal(reduceMotion, 0.12)}>
+              <p className="mb-3 text-sm text-text-muted">{t("showing", { shown: filtered.length, total: all.length })}</p>
+              <ul className="space-y-3">
+                {filtered.map((scheme) => (
+                  <SchemeRow key={scheme.id} scheme={scheme} />
+                ))}
+              </ul>
+            </motion.div>
+          )}
+        </section>
       </main>
       <Footer />
     </div>
@@ -232,7 +242,7 @@ function SchemeRow({ scheme }: { scheme: SchemeSummary }) {
           </div>
         </div>
         <div className="flex shrink-0 items-center gap-3 sm:flex-col sm:items-end sm:gap-1.5">
-          <Badge variant={scheme.status === "active" ? "soft" : "neutral"}>{t(`statuses.${scheme.status}`)}</Badge>
+          <Badge variant={scheme.status === "active" ? "accent" : "neutral"}>{t(`statuses.${scheme.status}`)}</Badge>
           {scheme.launchYear && <span className="text-xs text-text-muted">{t("since", { year: scheme.launchYear })}</span>}
         </div>
       </Link>
@@ -240,11 +250,11 @@ function SchemeRow({ scheme }: { scheme: SchemeSummary }) {
   );
 }
 
-function FilterGroup({ title, children }: { title: string; children: ReactNode }) {
+function FilterGroup({ title, className, columns, children }: { title: string; className?: string; columns?: boolean; children: ReactNode }) {
   return (
-    <div role="group" aria-label={title}>
+    <div role="group" aria-label={title} className={className}>
       <h3 className="mb-2 text-sm font-medium text-text-primary">{title}</h3>
-      <div className="-mx-3 space-y-0.5">{children}</div>
+      <div className={cn("-mx-3 grid gap-0.5", columns && "sm:grid-cols-2 sm:gap-x-4")}>{children}</div>
     </div>
   );
 }
@@ -257,11 +267,11 @@ function FilterRow({ label, count, active, onClick }: { label: string; count: nu
       aria-pressed={active}
       className={cn(
         "flex h-8 w-full items-center justify-between gap-3 rounded-lg px-3 text-left text-sm transition-colors",
-        active ? "bg-accent-primary/15 font-medium text-accent-primary" : "text-text-secondary hover:bg-bg-secondary hover:text-text-primary",
+        active ? "bg-accent-primary font-medium text-white shadow-sm" : "text-text-secondary hover:bg-bg-secondary hover:text-text-primary",
       )}
     >
       <span className="truncate">{label}</span>
-      <span className={cn("text-xs tabular-nums", active ? "text-accent-primary" : "text-text-muted")}>{count}</span>
+      <span className={cn("text-xs tabular-nums", active ? "text-white/80" : "text-text-muted")}>{count}</span>
     </button>
   );
 }

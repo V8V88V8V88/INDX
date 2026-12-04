@@ -40,7 +40,7 @@ export function SchemePage({ scheme, successors }: SchemePageProps) {
         </div>
 
         <Card className="mb-8">
-          <Badge variant={scheme.status === "active" ? "soft" : "neutral"} className="mb-3">
+          <Badge variant={scheme.status === "active" ? "accent" : "neutral"} className="mb-3">
             {t(`statuses.${scheme.status}`)}
           </Badge>
           <h1 className="text-display mb-2 break-words text-text-primary">{scheme.name}</h1>
