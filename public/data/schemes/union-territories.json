@@ -1,5 +1,99 @@
 [
   {
+    "id": "an-old-age-pension",
+    "name": "Andaman & Nicobar Old Age Pension",
+    "scope": "Union Territories",
+    "stateId": "AN",
+    "government": "Andaman and Nicobar Administration",
+    "ministry": "Directorate of Social Welfare, Andaman and Nicobar Islands",
+    "categories": [
+      "senior-citizens",
+      "social-security"
+    ],
+    "objectives": "Monthly pension for elderly residents of the Andaman and Nicobar Islands with little or no income.",
+    "targetBeneficiaries": [
+      "Senior citizens"
+    ],
+    "eligibility": [
+      {
+        "appliesTo": "Andaman and Nicobar Islands",
+        "criteria": "Resident with a domicile certificate or local book, age proof, and a monthly income of no more than ₹4,000 certified by the Revenue authorities."
+      }
+    ],
+    "benefits": [
+      {
+        "summary": "₹2,500 a month up to age 79",
+        "details": "₹3,000 a month from age 80, at rates in force since April 2018."
+      }
+    ],
+    "application": [
+      {
+        "channel": "Offline",
+        "steps": "Submit the prescribed application form with the documents to the Directorate of Social Welfare or the nearest anganwadi centre. Applications are decided within 45 days."
+      }
+    ],
+    "officialUrls": [
+      "https://andamannicobar.gov.in"
+    ],
+    "sources": [
+      {
+        "title": "Directorate of Social Welfare, citizen services (suo motu disclosure)",
+        "url": "https://andamannicobar.gov.in/pdf/SUO%20Moto%20socialwafare.pdf",
+        "accessed": "2026-12-04"
+      }
+    ],
+    "status": "active",
+    "lastUpdated": "2026-12-04",
+    "verified": false
+  },
+  {
+    "id": "an-widow-pension",
+    "name": "Andaman & Nicobar Widow Pension",
+    "scope": "Union Territories",
+    "stateId": "AN",
+    "government": "Andaman and Nicobar Administration",
+    "ministry": "Directorate of Social Welfare, Andaman and Nicobar Islands",
+    "categories": [
+      "women-child",
+      "social-security"
+    ],
+    "objectives": "Monthly pension for widows in the Andaman and Nicobar Islands with little or no income.",
+    "targetBeneficiaries": [
+      "Widows"
+    ],
+    "eligibility": [
+      {
+        "appliesTo": "Andaman and Nicobar Islands",
+        "criteria": "Widow with a domicile certificate or Islander identity card and a monthly income of no more than ₹4,000. Needs the husband's death certificate, or a court certificate if he has been missing for over seven years."
+      }
+    ],
+    "benefits": [
+      {
+        "summary": "₹2,500 a month",
+        "details": "Rate in force since April 2018."
+      }
+    ],
+    "application": [
+      {
+        "channel": "Offline",
+        "steps": "Submit the prescribed application form with the documents to the Welfare Officer (Women), Directorate of Social Welfare. Applications are decided within 45 days."
+      }
+    ],
+    "officialUrls": [
+      "https://andamannicobar.gov.in"
+    ],
+    "sources": [
+      {
+        "title": "Directorate of Social Welfare, citizen services (suo motu disclosure)",
+        "url": "https://andamannicobar.gov.in/pdf/SUO%20Moto%20socialwafare.pdf",
+        "accessed": "2026-12-04"
+      }
+    ],
+    "status": "active",
+    "lastUpdated": "2026-12-04",
+    "verified": false
+  },
+  {
     "id": "ch-destitute-women",
     "name": "Financial Assistance to Destitute Women (Chandigarh)",
     "aliases": [
@@ -48,7 +142,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ch-old-age-samman",
@@ -99,7 +194,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "dl-ayushman-pmjay",
@@ -151,7 +247,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "dl-electricity-subsidy",
@@ -202,7 +299,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "dl-farishtey",
@@ -252,7 +350,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "dl-free-bus-travel-women",
@@ -304,7 +403,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "dl-free-water",
@@ -355,7 +455,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "dl-jai-bhim-pratibha",
@@ -407,7 +508,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "dl-ladli",
@@ -458,7 +560,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "dl-lakshmi-yojana",
@@ -516,7 +619,8 @@
     ],
     "status": "active",
     "statusNote": "Announced as Mahila Samriddhi Yojana; launched under the current name on 2026-08-26.",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "dl-mohalla-clinic",
@@ -567,7 +671,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "dl-old-age-pension",
@@ -618,7 +723,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "dl-tirth-yatra",
@@ -669,7 +775,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "jk-back-to-village",
@@ -719,7 +826,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "jk-hadp",
@@ -769,7 +877,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "jk-health-scheme",
@@ -821,7 +930,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "jk-himayat",
@@ -872,7 +982,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "jk-iss-pension",
@@ -923,7 +1034,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "jk-ladli-beti",
@@ -974,7 +1086,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "jk-mission-youth",
@@ -1025,7 +1138,205 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
+  },
+  {
+    "id": "la-isss-disability-pension",
+    "name": "Integrated Social Security Scheme: Physically Challenged Persons",
+    "scope": "Union Territories",
+    "stateId": "LA",
+    "government": "Administration of Ladakh",
+    "ministry": "Social Welfare & Tribal Welfare Department, Ladakh",
+    "categories": [
+      "social-security"
+    ],
+    "objectives": "Monthly pension for persons with disabilities who have no source of income, under Ladakh's Integrated Social Security Scheme.",
+    "targetBeneficiaries": [
+      "Persons with disabilities"
+    ],
+    "eligibility": [
+      {
+        "appliesTo": "Ladakh",
+        "criteria": "Member of a BPL household with a disability of 40% or more, shown on a UDID certificate."
+      }
+    ],
+    "benefits": [
+      {
+        "summary": "₹1,000 a month",
+        "details": "Paid as a monthly pension to the beneficiary's bank account."
+      }
+    ],
+    "application": [
+      {
+        "channel": "Online",
+        "steps": "Apply on the Ladakh e-Services portal with a photo, Aadhaar, BPL ration card, UDID certificate and bank details.",
+        "url": "https://eseva.ladakh.gov.in/ladakheservices"
+      }
+    ],
+    "officialUrls": [
+      "https://helphub.ladakh.gov.in/landing/national-family-benefit-scheme",
+      "https://eseva.ladakh.gov.in/ladakheservices"
+    ],
+    "sources": [
+      {
+        "title": "Ladakh Citizens Help Hub, Social Welfare & Tribal Welfare Department",
+        "url": "https://helphub.ladakh.gov.in/landing/national-family-benefit-scheme",
+        "accessed": "2026-12-04"
+      }
+    ],
+    "status": "active",
+    "lastUpdated": "2026-12-04",
+    "verified": false
+  },
+  {
+    "id": "la-isss-women-in-distress",
+    "name": "Integrated Social Security Scheme: Women in Distress",
+    "aliases": [
+      "ISSS Ladakh"
+    ],
+    "scope": "Union Territories",
+    "stateId": "LA",
+    "government": "Administration of Ladakh",
+    "ministry": "Social Welfare & Tribal Welfare Department, Ladakh",
+    "categories": [
+      "women-child",
+      "social-security"
+    ],
+    "objectives": "Monthly pension for women in distress, including separated, divorced or widowed women, under Ladakh's Integrated Social Security Scheme.",
+    "targetBeneficiaries": [
+      "Widows",
+      "Divorced or separated women"
+    ],
+    "eligibility": [
+      {
+        "appliesTo": "Ladakh",
+        "criteria": "Woman aged 40 or above from a BPL household who is widowed, divorced or separated."
+      }
+    ],
+    "benefits": [
+      {
+        "summary": "₹1,000 a month",
+        "details": "Paid as a monthly pension to the beneficiary's bank account."
+      }
+    ],
+    "application": [
+      {
+        "channel": "Online",
+        "steps": "Apply on the Ladakh e-Services portal with a photo, Aadhaar, BPL ration card, widow/divorce/separation certificate and bank details.",
+        "url": "https://eseva.ladakh.gov.in/ladakheservices"
+      }
+    ],
+    "officialUrls": [
+      "https://helphub.ladakh.gov.in/landing/national-family-benefit-scheme",
+      "https://eseva.ladakh.gov.in/ladakheservices"
+    ],
+    "sources": [
+      {
+        "title": "Ladakh Citizens Help Hub, Social Welfare & Tribal Welfare Department",
+        "url": "https://helphub.ladakh.gov.in/landing/national-family-benefit-scheme",
+        "accessed": "2026-12-04"
+      }
+    ],
+    "status": "active",
+    "lastUpdated": "2026-12-04",
+    "verified": false
+  },
+  {
+    "id": "ld-pwd-marriage-allowance",
+    "name": "Marriage Allowance for Persons with Disabilities",
+    "scope": "Union Territories",
+    "stateId": "LD",
+    "government": "Lakshadweep Administration",
+    "ministry": "Social Welfare & Tribal Affairs, Lakshadweep",
+    "categories": [
+      "social-security"
+    ],
+    "objectives": "One-time help with marriage expenses for persons with disabilities in Lakshadweep.",
+    "targetBeneficiaries": [
+      "Persons with disabilities"
+    ],
+    "eligibility": [
+      {
+        "appliesTo": "Lakshadweep",
+        "criteria": "Persons with disabilities resident in Lakshadweep who are getting married."
+      }
+    ],
+    "benefits": [
+      {
+        "summary": "₹30,000 one time",
+        "details": "Towards marriage-related expenses."
+      }
+    ],
+    "application": [
+      {
+        "channel": "Offline",
+        "steps": "Apply to the Directorate of Social Welfare & Tribal Affairs, Kavaratti."
+      }
+    ],
+    "officialUrls": [
+      "https://lakshadweep.gov.in/departments/social-welfare-and-tribal-affairs/"
+    ],
+    "sources": [
+      {
+        "title": "Social Welfare & Tribal Affairs, Lakshadweep Administration",
+        "url": "https://lakshadweep.gov.in/departments/social-welfare-and-tribal-affairs/",
+        "accessed": "2026-12-04"
+      }
+    ],
+    "status": "active",
+    "lastUpdated": "2026-12-04",
+    "verified": false
+  },
+  {
+    "id": "ld-utl-state-pension",
+    "name": "UTL State Pension Scheme",
+    "scope": "Union Territories",
+    "stateId": "LD",
+    "government": "Lakshadweep Administration",
+    "ministry": "Social Welfare & Tribal Affairs, Lakshadweep",
+    "categories": [
+      "social-security",
+      "senior-citizens"
+    ],
+    "objectives": "Monthly pension for elderly people, widows, abandoned individuals and persons with disabilities in Lakshadweep.",
+    "targetBeneficiaries": [
+      "Senior citizens",
+      "Widows",
+      "Abandoned women",
+      "Persons with disabilities"
+    ],
+    "eligibility": [
+      {
+        "appliesTo": "Lakshadweep",
+        "criteria": "Residents in one of the eligible categories: old age, widows, abandoned individuals or persons with disabilities."
+      }
+    ],
+    "benefits": [
+      {
+        "summary": "₹1,500 a month",
+        "details": "3,481 beneficiaries as of May 2025."
+      }
+    ],
+    "application": [
+      {
+        "channel": "Offline",
+        "steps": "Apply through the Directorate of Social Welfare & Tribal Affairs, Kavaratti, or your island's panchayat."
+      }
+    ],
+    "officialUrls": [
+      "https://lakshadweep.gov.in/departments/social-welfare-and-tribal-affairs/"
+    ],
+    "sources": [
+      {
+        "title": "Social Welfare & Tribal Affairs, Lakshadweep Administration",
+        "url": "https://lakshadweep.gov.in/departments/social-welfare-and-tribal-affairs/",
+        "accessed": "2026-12-04"
+      }
+    ],
+    "status": "active",
+    "lastUpdated": "2026-12-04",
+    "verified": false
   },
   {
     "id": "py-girl-child",
@@ -1076,7 +1387,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "py-old-age-pension",
@@ -1127,7 +1439,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "py-widow-pension",
@@ -1178,7 +1491,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "py-women-head-1000",
@@ -1229,6 +1543,7 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   }
 ]

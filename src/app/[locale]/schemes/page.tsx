@@ -1,54 +1,60 @@
 "use client";
 
-import { useMemo, useState } from "react";
-import { motion } from "framer-motion";
-import { Link } from "@/i18n/navigation";
-import { Header } from "@/components";
+import { useMemo } from "react";
+import { motion, useReducedMotion } from "framer-motion";
+import { useLocale, useTranslations } from "next-intl";
+import { Footer, Header } from "@/components";
+import { SearchInput } from "@/components/SearchResults";
+import { Badge, Button, buttonStyles, Icon, SegmentedControl } from "@/components/ui";
+import { usePlaceNames } from "@/hooks/usePlaceNames";
 import { useSchemeIndex } from "@/hooks/useSchemes";
-import { useTranslations } from "next-intl";
-import { states } from "@/data/india";
-import { Footer } from "@/components";
-import { SCHEME_CATEGORY_ORDER, SCHEME_STATUS_ORDER, SCHEME_STATUS_STYLES } from "@/lib/schemes";
-import type { SchemeCategory, SchemeScope, SchemeStatus, SchemeSummary } from "@/types/index";
+import { setUrlParams, useUrlParam } from "@/hooks/useUrlParam";
+import { Link } from "@/i18n/navigation";
+import { reveal } from "@/lib/motion";
+import { SCHEME_CATEGORY_ORDER, SCHEME_STATUS_ORDER } from "@/lib/schemes";
+import type { SchemeCategory, SchemeScope, SchemeStatus, SchemeSummary } from "@/types";
 
-type ScopeFilter = "all" | SchemeScope;
-type StatusFilter = "all" | SchemeStatus;
+const SCOPES = { all: null, central: "central", state: "state", ut: "Union Territories" } as const satisfies Record<string, SchemeScope | null>;
+type ScopeKey = keyof typeof SCOPES;
+const SCOPE_KEYS = Object.keys(SCOPES) as ScopeKey[];
 
-const stateNameById = new Map(states.map((s) => [s.id, s.name]));
-const SCOPES: { value: ScopeFilter; key: "all" | "central" | "state" | "ut"; bar: string }[] = [
-  { value: "all", key: "all", bar: "bg-text-muted" },
-  { value: "central", key: "central", bar: "bg-accent-primary" },
-  { value: "state", key: "state", bar: "bg-emerald-500" },
-  { value: "Union Territories", key: "ut", bar: "bg-amber-500" },
-];
-const barFor = (scope: SchemeScope) => SCOPES.find((s) => s.value === scope)?.bar ?? "bg-text-muted";
-const selectCls =
-  "w-full rounded-lg border border-border-light bg-bg-card px-3 py-2 text-sm text-text-secondary focus:border-accent-primary focus:outline-none";
+const isScope = (v: string) => v in SCOPES;
+const isCategory = (v: string) => SCHEME_CATEGORY_ORDER.includes(v as SchemeCategory);
+const isStatus = (v: string) => SCHEME_STATUS_ORDER.includes(v as SchemeStatus);
+const selectCls = buttonStyles({ className: "w-full justify-start pr-8 focus:border-accent-primary focus:outline-none" });
 
 export default function SchemesPage() {
   const t = useTranslations("Schemes");
-  const { data: schemes, isLoading, error } = useSchemeIndex();
-  const [search, setSearch] = useState("");
-  const [scope, setScope] = useState<ScopeFilter>("all");
-  const [stateId, setStateId] = useState("all");
-  const [category, setCategory] = useState<"all" | SchemeCategory>("all");
-  const [status, setStatus] = useState<StatusFilter>("all");
-  const all = useMemo(() => schemes ?? [], [schemes]);
+  const locale = useLocale();
+  const reduceMotion = useReducedMotion();
+  const { stateName } = usePlaceNames();
+  const { data: all = [], isLoading, error } = useSchemeIndex();
+  const [search, setSearch] = useUrlParam<string>("q", "");
+  const [scopeKey] = useUrlParam<ScopeKey>("level", "all", isScope);
+  const [stateId, setStateId] = useUrlParam<string>("state", "all");
+  const [category, setCategory] = useUrlParam<"all" | SchemeCategory>("category", "all", isCategory);
+  const [status, setStatus] = useUrlParam<"all" | SchemeStatus>("status", "all", isStatus);
+  const scope = SCOPES[scopeKey];
+
   const stateOptions = useMemo(() => {
-    const ids = new Set(all.map((s) => s.stateId).filter((v): v is string => Boolean(v)));
-    return Array.from(ids).map((id) => ({ id, name: stateNameById.get(id) ?? id })).sort((a, b) => a.name.localeCompare(b.name));
-  }, [all]);
-  const matchingByOtherFilters = useMemo(() => all.filter((s) => {
+    const ids = new Set(all.flatMap((s) => (s.stateId && (!scope || s.scope === scope) ? [s.stateId] : [])));
+    return [...ids].map((id) => ({ id, name: stateName(id) })).sort((a, b) => a.name.localeCompare(b.name, locale));
+  }, [all, scope, stateName, locale]);
+
+  const matchingByOtherFilters = useMemo(() => {
     const term = search.trim().toLowerCase();
-    if (scope !== "all" && s.scope !== scope) return false;
-    if (stateId !== "all" && s.stateId !== stateId) return false;
-    if (status !== "all" && s.status !== status) return false;
-    if (!term) return true;
-    return [s.name, ...(s.aliases ?? []), s.ministry ?? "", s.government].join(" ").toLowerCase().includes(term);
-  }), [all, search, scope, stateId, status]);
+    return all.filter((s) => {
+      if (scope && s.scope !== scope) return false;
+      if (stateId !== "all" && s.stateId !== stateId) return false;
+      if (status !== "all" && s.status !== status) return false;
+      if (!term) return true;
+      const place = s.stateId ? stateName(s.stateId) : "";
+      return [s.name, ...(s.aliases ?? []), s.ministry ?? "", s.government, place].join(" ").toLowerCase().includes(term);
+    });
+  }, [all, search, scope, stateId, status, stateName]);
 
   const filtered = useMemo(
-    () => matchingByOtherFilters.filter((s) => category === "all" || s.categories.includes(category)),
+    () => (category === "all" ? matchingByOtherFilters : matchingByOtherFilters.filter((s) => s.categories.includes(category))),
     [matchingByOtherFilters, category],
   );
 
@@ -58,37 +64,34 @@ export default function SchemesPage() {
     return counts;
   }, [matchingByOtherFilters]);
 
-  const scopeCount = (v: ScopeFilter) => (v === "all" ? all.length : all.filter((s) => s.scope === v).length);
-  const hasFilters = search || scope !== "all" || stateId !== "all" || category !== "all" || status !== "all";
-  const reset = () => (setSearch(""), setScope("all"), setStateId("all"), setCategory("all"), setStatus("all"));
+  const scopeCount = (key: ScopeKey) => (SCOPES[key] ? all.filter((s) => s.scope === SCOPES[key]).length : all.length);
+  const hasFilters = search || scope || stateId !== "all" || category !== "all" || status !== "all";
+  const reset = () => setUrlParams({ q: null, level: null, state: null, category: null, status: null });
 
   const filters = (
     <div className="space-y-6">
       <div>
         <p className="mb-2 text-sm font-semibold text-text-primary">{t("levelOfGovernment")}</p>
-        <div className="space-y-1">
-          {SCOPES.map((s) => (
-            <button
-              key={s.value}
-              onClick={() => (setScope(s.value), setStateId("all"))}
-              aria-pressed={scope === s.value}
-              className={`flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm transition-colors ${
-                scope === s.value ? "bg-accent-primary/10 font-semibold text-accent-primary" : "text-text-secondary hover:bg-bg-secondary"
-              }`}
-            >
-              <span className="flex items-center gap-2"><span className={`h-2.5 w-2.5 rounded-full ${s.bar}`} />{t(`scope.${s.key}`)}</span>
-              <span className="text-xs text-text-muted">{scopeCount(s.value)}</span>
-            </button>
-          ))}
-        </div>
+        <SegmentedControl
+          label={t("levelOfGovernment")}
+          size="sm"
+          value={scopeKey}
+          onChange={(key) => setUrlParams({ level: key === "all" ? null : key, state: null })}
+          scrollable
+          options={SCOPE_KEYS.map((key) => ({ value: key, label: t(`scope.${key}`) }))}
+        />
       </div>
       {scope !== "central" && stateOptions.length > 0 && (
         <div>
-          <label htmlFor="state-filter" className="mb-2 block text-sm font-semibold text-text-primary">{t("stateOrUt")}</label>
+          <label htmlFor="state-filter" className="mb-2 block text-sm font-semibold text-text-primary">
+            {t("stateOrUt")}
+          </label>
           <select id="state-filter" value={stateId} onChange={(e) => setStateId(e.target.value)} className={selectCls}>
             <option value="all">{t("everywhere")}</option>
             {stateOptions.map((s) => (
-              <option key={s.id} value={s.id}>{s.name}</option>
+              <option key={s.id} value={s.id}>
+                {s.name}
+              </option>
             ))}
           </select>
         </div>
@@ -100,32 +103,29 @@ export default function SchemesPage() {
             const active = category === c;
             const count = categoryCounts.get(c) ?? 0;
             return (
-              <button
-                key={c}
-                onClick={() => setCategory(active ? "all" : c)}
-                disabled={!active && count === 0}
-                aria-pressed={active}
-                className={`rounded-full border px-3 py-1 text-xs font-medium transition-colors disabled:opacity-40 ${
-                  active ? "border-accent-primary bg-accent-primary text-white" : "border-border-light bg-bg-card text-text-secondary hover:border-accent-primary/50"
-                }`}
-              >
-                {t(`categories.${c}`)} <span className="opacity-70">{count}</span>
-              </button>
+              <Button key={c} size="sm" pressed={active} disabled={!active && count === 0} onClick={() => setCategory(active ? "all" : c)}>
+                {t(`categories.${c}`)}
+                <span className="opacity-70">{count}</span>
+              </Button>
             );
           })}
         </div>
       </div>
       <div>
-        <label htmlFor="status-filter" className="mb-2 block text-sm font-semibold text-text-primary">{t("status")}</label>
-        <select id="status-filter" value={status} onChange={(e) => setStatus(e.target.value as StatusFilter)} className={selectCls}>
-          <option value="all">{t("anyStatus")}</option>
+        <p className="mb-2 text-sm font-semibold text-text-primary">{t("status")}</p>
+        <div className="flex flex-wrap gap-1.5">
           {SCHEME_STATUS_ORDER.map((s) => (
-            <option key={s} value={s}>{t(`statuses.${s}`)}</option>
+            <Button key={s} size="sm" pressed={status === s} onClick={() => setStatus(status === s ? "all" : s)}>
+              {t(`statuses.${s}`)}
+            </Button>
           ))}
-        </select>
+        </div>
       </div>
       {hasFilters && (
-        <button onClick={reset} className="text-sm font-medium text-accent-primary hover:underline">{t("clearFilters")}</button>
+        <Button variant="ghost" size="sm" onClick={reset}>
+          <Icon name="reset" />
+          {t("clearFilters")}
+        </Button>
       )}
     </div>
   );
@@ -133,8 +133,8 @@ export default function SchemesPage() {
   return (
     <div className="min-h-screen bg-bg-primary">
       <Header breadcrumbs={[{ label: t("breadcrumb"), href: "/schemes" }]} />
-      <main className="mx-auto max-w-7xl px-6 py-8">
-        <section className="mb-8 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+      <main id="main" className="mx-auto max-w-7xl px-4 py-6 sm:px-6 sm:py-8">
+        <motion.section {...reveal(reduceMotion)} className="mb-8 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <h1 className="text-display mb-3 text-text-primary">{t("title")}</h1>
             <p className="max-w-xl text-lg text-text-tertiary">
@@ -148,94 +148,94 @@ export default function SchemesPage() {
             </p>
           </div>
           <div className="flex gap-6 text-sm text-text-muted">
-            {SCOPES.slice(1).map((s) => (
-              <div key={s.value}><p className="text-2xl font-semibold text-text-primary">{scopeCount(s.value)}</p><p>{t(`scope.${s.key}`)}</p></div>
+            {SCOPE_KEYS.slice(1).map((key) => (
+              <div key={key}>
+                <p className="text-2xl font-semibold text-text-primary">{scopeCount(key)}</p>
+                <p>{t(`scope.${key}`)}</p>
+              </div>
             ))}
           </div>
-        </section>
-        <div className="mb-6 flex items-center gap-3 rounded-xl border border-border-light bg-bg-card px-4 py-3 shadow-sm focus-within:border-accent-primary focus-within:ring-2 focus-within:ring-accent-primary/20">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" className="flex-shrink-0 text-text-muted" aria-hidden="true"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.35-4.35" /></svg>
-          <input
-            type="text"
+        </motion.section>
+        <motion.div {...reveal(reduceMotion, 0.04)} className="mb-6">
+          <SearchInput
             value={search}
-            onChange={(e) => setSearch(e.target.value)}
+            onValueChange={setSearch}
+            onClear={() => setSearch("")}
             placeholder={t("searchPlaceholder")}
-            aria-label={t("searchAria")}
-            className="flex-1 bg-transparent text-base text-text-primary placeholder:text-text-muted focus:outline-none"
+            className="rounded-full border border-border-light bg-bg-card shadow-sm transition-colors focus-within:border-accent-primary focus-within:ring-2 focus-within:ring-accent-primary/20"
           />
-          {search && (
-            <button onClick={() => setSearch("")} className="text-sm text-text-muted hover:text-text-primary" aria-label={t("clearSearch")}>{t("clear")}</button>
-          )}
-        </div>
+        </motion.div>
         <div className="grid gap-8 lg:grid-cols-[17rem_1fr]">
-          <aside className="lg:sticky lg:top-6 lg:self-start">
-            <details className="rounded-xl border border-border-light bg-bg-card p-4 lg:hidden">
+          <motion.aside {...reveal(reduceMotion, 0.08)} className="lg:sticky lg:top-16 lg:self-start">
+            <details className="card p-4 lg:hidden">
               <summary className="cursor-pointer text-sm font-semibold text-text-primary">{t("filters")}</summary>
               <div className="mt-4">{filters}</div>
             </details>
             <div className="hidden lg:block">{filters}</div>
-          </aside>
+          </motion.aside>
           <section aria-live="polite">
             {isLoading ? (
               <div className="space-y-3" aria-busy="true">
                 <span className="sr-only">{t("loading")}</span>
-                {Array.from({ length: 6 }).map((_, i) => <div key={i} className="card h-24 animate-pulse" />)}
+                {Array.from({ length: 6 }, (_, i) => (
+                  <div key={i} className="card h-24 animate-pulse" />
+                ))}
               </div>
             ) : error ? (
               <div className="card p-6">
                 <p className="font-medium text-text-primary">{t("loadError")}</p>
-                <p className="mt-1 text-sm text-text-muted">
-                  {error instanceof Error ? error.message : t("loadErrorHint")}
-                </p>
+                <p className="mt-1 text-sm text-text-muted">{t("loadErrorHint")}</p>
               </div>
             ) : filtered.length === 0 ? (
               <div className="card p-6">
                 <p className="font-medium text-text-primary">{t("noResults")}</p>
-                <button onClick={reset} className="mt-2 text-sm text-accent-primary hover:underline">{t("clearFilters")}</button>
+                <Button variant="ghost" size="sm" onClick={reset} className="mt-2 -ml-3">
+                  {t("clearFilters")}
+                </Button>
               </div>
             ) : (
-              <>
+              <motion.div {...reveal(reduceMotion, 0.12)}>
                 <p className="mb-3 text-sm text-text-muted">{t("showing", { shown: filtered.length, total: all.length })}</p>
-                <div className="max-h-[65vh] overflow-y-auto overscroll-contain rounded-xl border border-border-light bg-bg-secondary/30 p-3 lg:max-h-[calc(100vh-16rem)]">
-                  <motion.ul initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.3 }} className="space-y-3">
-                    {filtered.map((scheme) => <SchemeRow key={scheme.id} scheme={scheme} />)}
-                  </motion.ul>
-                </div>
-              </>
+                <ul className="space-y-3">
+                  {filtered.map((scheme) => (
+                    <SchemeRow key={scheme.id} scheme={scheme} />
+                  ))}
+                </ul>
+              </motion.div>
             )}
           </section>
-
         </div>
-          <Footer />
       </main>
+      <Footer />
     </div>
   );
 }
 
 function SchemeRow({ scheme }: { scheme: SchemeSummary }) {
   const t = useTranslations("Schemes");
-  const place = scheme.scope === "central"
-    ? t("centralGovernment")
-    : stateNameById.get(scheme.stateId ?? "") ?? scheme.stateId ?? t("scope.state");
+  const { stateName } = usePlaceNames();
+  const place = scheme.stateId ? stateName(scheme.stateId) : t("centralGovernment");
   return (
     <li>
-      <Link href={`/schemes/${scheme.id}`} className="card card-interactive relative flex flex-col gap-3 overflow-hidden py-4 pl-6 pr-5 sm:flex-row sm:items-center sm:justify-between">
-        <span className={`absolute inset-y-0 left-0 w-1.5 ${barFor(scheme.scope)}`} aria-hidden="true" />
+      <Link
+        href={`/schemes/${scheme.id}`}
+        className="card card-interactive flex flex-col gap-3 px-5 py-4 sm:flex-row sm:items-center sm:justify-between"
+      >
         <div className="min-w-0">
-          <h3 className="text-lg font-semibold text-text-primary">{scheme.name}</h3>
+          <h2 className="text-lg font-semibold text-text-primary">{scheme.name}</h2>
           <p className="mt-0.5 text-sm text-text-tertiary">
             {place}
             {scheme.ministry ? `, ${scheme.ministry}` : ""}
           </p>
           <div className="mt-2 flex flex-wrap gap-1.5">
             {scheme.categories.map((c) => (
-              <span key={c} className="rounded-md bg-bg-secondary px-2 py-0.5 text-xs text-text-secondary">{t(`categories.${c}`)}</span>
+              <Badge key={c}>{t(`categories.${c}`)}</Badge>
             ))}
           </div>
         </div>
-        <div className="flex flex-shrink-0 items-center gap-3 sm:flex-col sm:items-end sm:gap-1.5">
-          <span className={`rounded-full border px-2.5 py-0.5 text-xs font-semibold ${SCHEME_STATUS_STYLES[scheme.status]}`}>{t(`statuses.${scheme.status}`)}</span>
-          <span className="text-xs text-text-muted">{t("since", { year: scheme.launchYear })}</span>
+        <div className="flex shrink-0 items-center gap-3 sm:flex-col sm:items-end sm:gap-1.5">
+          <Badge variant={scheme.status === "active" ? "soft" : "neutral"}>{t(`statuses.${scheme.status}`)}</Badge>
+          {scheme.launchYear && <span className="text-xs text-text-muted">{t("since", { year: scheme.launchYear })}</span>}
         </div>
       </Link>
     </li>

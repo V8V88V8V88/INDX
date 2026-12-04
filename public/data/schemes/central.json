@@ -49,7 +49,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "agriculture-infrastructure-fund",
@@ -104,7 +105,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ahidf",
@@ -157,7 +159,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "amrut-2",
@@ -208,7 +211,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "atal-pension-yojana",
@@ -261,7 +265,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "ayushman-bharat-pmjay",
@@ -315,7 +320,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "ayushman-vay-vandana",
@@ -369,7 +375,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "beti-bachao-beti-padhao",
@@ -421,7 +428,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "cgtmse",
@@ -471,7 +479,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "dajgua",
@@ -523,7 +532,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "day-nrlm",
@@ -578,7 +588,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ddu-gky",
@@ -629,7 +640,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ddugjy",
@@ -684,7 +696,8 @@
     "supersededBy": [
       "rdss"
     ],
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "digital-india",
@@ -734,7 +747,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "e-nam",
@@ -787,7 +801,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "e-shram",
@@ -840,7 +855,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "eklavya-model-residential-schools",
@@ -891,7 +907,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "esanjeevani",
@@ -940,7 +957,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "icds",
@@ -997,7 +1015,8 @@
     "supersededBy": [
       "poshan-2"
     ],
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "indira-awaas-yojana",
@@ -1049,7 +1068,8 @@
     "status": "renamed",
     "statusNote": "Renamed PMAY-Gramin from 2016.",
     "renamedTo": "pmay-gramin",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "industrial-development-scheme-jk",
@@ -1101,7 +1121,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "jal-jeevan-mission",
@@ -1155,7 +1176,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "janani-suraksha-yojana",
@@ -1206,7 +1228,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "jssk",
@@ -1258,7 +1281,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "kisan-credit-card",
@@ -1312,7 +1336,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "lakhpati-didi",
@@ -1370,7 +1395,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "mahila-samman-savings-certificate",
@@ -1422,7 +1448,8 @@
     ],
     "status": "closed",
     "statusNote": "Subscription window ended on 31 March 2025.",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "mgnrega",
@@ -1485,7 +1512,8 @@
     "supersededBy": [
       "vb-g-ram-g"
     ],
-    "statusNote": "Repealed and replaced by the VB-G RAM G Act with effect from 2026-07-01 (125 days, 60:40 cost sharing)."
+    "statusNote": "Repealed and replaced by the VB-G RAM G Act with effect from 2026-07-01 (125 days, 60:40 cost sharing).",
+    "verified": false
   },
   {
     "id": "mission-indradhanush",
@@ -1537,7 +1565,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "mission-shakti",
@@ -1589,7 +1618,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "namo-drone-didi",
@@ -1641,7 +1671,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "naps",
@@ -1693,7 +1724,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "national-health-mission",
@@ -1747,7 +1779,8 @@
     ],
     "status": "active",
     "statusNote": "Combines the National Rural Health Mission (2005) and National Urban Health Mission (2013).",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "national-pension-system",
@@ -1801,7 +1834,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "national-social-assistance-programme",
@@ -1857,7 +1891,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "nfsa",
@@ -1911,7 +1946,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ni-kshay-poshan-yojana",
@@ -1962,7 +1998,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "nipun-bharat",
@@ -2012,7 +2049,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "nmms",
@@ -2062,7 +2100,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "nps-vatsalya",
@@ -2115,7 +2154,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "odop",
@@ -2167,7 +2207,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "one-nation-one-ration-card",
@@ -2222,7 +2263,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "pahal-dbtl",
@@ -2274,7 +2316,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pkvy",
@@ -2323,7 +2366,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pm-aasha",
@@ -2374,7 +2418,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pm-abhim",
@@ -2425,7 +2470,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pm-ajay",
@@ -2476,7 +2522,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pm-daksh",
@@ -2526,7 +2573,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pm-dhan-dhaanya",
@@ -2577,7 +2625,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pm-e-drive",
@@ -2629,7 +2678,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pm-e-vidya",
@@ -2680,7 +2730,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pm-ebus-sewa",
@@ -2731,7 +2782,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pm-garib-kalyan-anna-yojana",
@@ -2786,7 +2838,8 @@
     ],
     "status": "active",
     "statusNote": "Extended for a further five years from 2024 under the free-foodgrain phase.",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "pm-internship-scheme",
@@ -2838,7 +2891,8 @@
     ],
     "status": "active",
     "statusNote": "Launched as a pilot in October 2024; check the portal for the current full-scale rollout status.",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pm-janman",
@@ -2891,7 +2945,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pm-kisan",
@@ -2949,7 +3004,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "pm-kmy",
@@ -3003,7 +3059,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "pm-kusum",
@@ -3056,7 +3113,8 @@
     ],
     "status": "active",
     "statusNote": "Original scheme period ended March 2026; check for extension or successor.",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pm-mudra-yojana",
@@ -3112,7 +3170,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "pm-national-dialysis",
@@ -3161,7 +3220,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pm-poshan",
@@ -3217,7 +3277,8 @@
     ],
     "status": "active",
     "statusNote": "The erstwhile Mid-Day Meal Scheme was renamed PM POSHAN in 2021.",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "pm-shri",
@@ -3269,7 +3330,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pm-surya-ghar",
@@ -3322,7 +3384,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pm-svanidhi",
@@ -3375,7 +3438,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "pm-sym",
@@ -3427,7 +3491,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pm-usha",
@@ -3478,7 +3543,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pm-vbry",
@@ -3531,7 +3597,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pm-vidyalaxmi",
@@ -3583,7 +3650,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pm-vikas",
@@ -3634,7 +3702,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pm-vishwakarma",
@@ -3686,7 +3755,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "pm-wani",
@@ -3737,7 +3807,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pm-yasasvi",
@@ -3788,7 +3859,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pmay-gramin",
@@ -3842,7 +3914,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "pmay-urban",
@@ -3901,7 +3974,8 @@
     "supersededBy": [
       "pmay-urban-2"
     ],
-    "statusNote": "Succeeded by PMAY-U 2.0 (2024-2029)."
+    "statusNote": "Succeeded by PMAY-U 2.0 (2024-2029).",
+    "verified": false
   },
   {
     "id": "pmay-urban-2",
@@ -3955,7 +4029,8 @@
     "supersedes": [
       "pmay-urban"
     ],
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pmbjp",
@@ -4006,7 +4081,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pmdp-jk",
@@ -4057,7 +4133,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pmegp",
@@ -4110,7 +4187,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "pmfby",
@@ -4162,7 +4240,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "pmfme",
@@ -4215,7 +4294,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pmgsy",
@@ -4266,7 +4346,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pmjdy",
@@ -4318,7 +4399,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "pmjjby",
@@ -4370,7 +4452,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "pmksy",
@@ -4423,7 +4506,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pmkvy",
@@ -4475,7 +4559,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "pmmsy",
@@ -4528,7 +4613,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pmmvy",
@@ -4581,7 +4667,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "pmsby",
@@ -4633,7 +4720,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "pmuy",
@@ -4685,7 +4773,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "pmvvy",
@@ -4737,7 +4826,8 @@
     ],
     "status": "closed",
     "statusNote": "Subscription closed on 31 March 2023 without extension.",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "poshan-2",
@@ -4793,7 +4883,8 @@
       "icds",
       "poshan-abhiyaan"
     ],
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "poshan-abhiyaan",
@@ -4849,7 +4940,8 @@
     "supersededBy": [
       "poshan-2"
     ],
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "post-matric-scholarship-sc",
@@ -4900,7 +4992,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ppf",
@@ -4950,7 +5043,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "rashtriya-gokul-mission",
@@ -5002,7 +5096,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "rashtriya-gram-swaraj-abhiyan",
@@ -5052,7 +5147,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "rashtriya-swasthya-bima-yojana",
@@ -5107,7 +5203,8 @@
     "supersededBy": [
       "ayushman-bharat-pmjay"
     ],
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "rashtriya-vayoshri-yojana",
@@ -5158,7 +5255,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "rdss",
@@ -5212,7 +5310,8 @@
     "supersedes": [
       "ddugjy"
     ],
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "rkvy",
@@ -5263,7 +5362,8 @@
     ],
     "status": "active",
     "statusNote": "Restructured into umbrella schemes (PM-RKVY and Krishonnati Yojana).",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "samagra-shiksha",
@@ -5315,7 +5415,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "sarva-shiksha-abhiyan",
@@ -5368,7 +5469,8 @@
     "supersededBy": [
       "samagra-shiksha"
     ],
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "saubhagya",
@@ -5420,7 +5522,8 @@
     ],
     "status": "closed",
     "statusNote": "Closed in 2022 after claimed universal household electrification.",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "scss",
@@ -5472,7 +5575,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "smart-cities-mission",
@@ -5524,7 +5628,8 @@
     ],
     "status": "closed",
     "statusNote": "Mission period ended on 31 March 2025.",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "soil-health-card",
@@ -5574,7 +5679,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "stand-up-india",
@@ -5629,7 +5735,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "startup-india",
@@ -5682,7 +5789,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "sugamya-bharat-abhiyan",
@@ -5734,7 +5842,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "sukanya-samriddhi",
@@ -5786,7 +5895,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "svamitva",
@@ -5836,7 +5946,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "swachh-bharat-mission-gramin",
@@ -5888,7 +5999,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "swachh-bharat-mission-urban-2",
@@ -5940,7 +6052,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "unified-pension-scheme",
@@ -5992,7 +6105,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "vb-g-ram-g",
@@ -6061,7 +6175,8 @@
     "supersedes": [
       "mgnrega"
     ],
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "vibrant-villages-programme",
@@ -6112,6 +6227,7 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   }
 ]

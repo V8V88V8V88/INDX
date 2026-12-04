@@ -6,15 +6,15 @@ import type { SearchResult } from "@/hooks/useSearch";
 import { cn } from "@/lib/cn";
 import { Icon, Kbd } from "./ui";
 
-const typeIcon = { page: "globe", state: "state", city: "city", district: "district" } as const;
+const typeIcon = { page: "globe", scheme: "tag", state: "state", city: "city", district: "district" } as const;
 
 interface SearchInputProps extends Omit<InputHTMLAttributes<HTMLInputElement>, "value" | "onChange"> {
   value: string;
   onValueChange: (value: string) => void;
   onClear: () => void;
-  listboxId: string;
+  listboxId?: string;
   activeOptionId?: string;
-  expanded: boolean;
+  expanded?: boolean;
   trailing?: ReactNode;
   className?: string;
 }
@@ -43,11 +43,13 @@ export function SearchInput({
         onChange={(e) => onValueChange(e.target.value)}
         placeholder={label}
         aria-label={label}
-        role="combobox"
-        aria-expanded={expanded}
-        aria-controls={listboxId}
-        aria-autocomplete="list"
-        aria-activedescendant={expanded ? activeOptionId : undefined}
+        {...(listboxId && {
+          role: "combobox",
+          "aria-expanded": expanded,
+          "aria-controls": listboxId,
+          "aria-autocomplete": "list",
+          "aria-activedescendant": expanded ? activeOptionId : undefined,
+        })}
         className="min-w-0 flex-1 bg-transparent text-base text-text-primary placeholder:text-text-muted focus:outline-none"
         {...props}
       />
@@ -113,7 +115,7 @@ export function SearchResults({ query, results, activeIndex, listboxId, onSelect
                 <span className={cn("block truncate font-medium", active ? "text-accent-primary" : "text-text-primary")}>
                   {result.name}
                 </span>
-                {result.state && result.type !== "state" && (
+                {result.stateName && result.type !== "state" && (
                   <span className="mt-0.5 block truncate text-xs text-text-muted">{result.stateName}</span>
                 )}
               </span>

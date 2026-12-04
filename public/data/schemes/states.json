@@ -49,7 +49,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ap-deepam-2",
@@ -102,7 +103,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ap-ntr-bharosa-pension",
@@ -156,7 +158,8 @@
     ],
     "status": "active",
     "statusNote": "Successor to the YSR Pension Kanuka scheme (2019).",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ap-stree-shakti",
@@ -208,7 +211,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ap-talliki-vandanam",
@@ -260,7 +264,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ar-cm-arogya-arunachal",
@@ -311,7 +316,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "as-orunodoi",
@@ -364,7 +370,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "br-balika-cycle",
@@ -415,7 +422,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "br-jeevika",
@@ -468,7 +476,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "br-kanya-utthan",
@@ -520,7 +529,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "br-mahila-rozgar",
@@ -573,7 +583,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "br-student-credit-card",
@@ -626,7 +637,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "cg-godhan-nyay",
@@ -678,7 +690,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "cg-krishak-unnati",
@@ -730,7 +743,8 @@
     ],
     "status": "active",
     "statusNote": "Check the current procurement-year rates.",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "cg-mahtari-vandan",
@@ -782,7 +796,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ga-dayanand-social-security",
@@ -833,7 +848,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ga-griha-aadhar",
@@ -884,7 +900,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ga-ladli-laxmi",
@@ -935,7 +952,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "gj-kisan-suryodaya",
@@ -987,7 +1005,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "gj-ma-vatsalya",
@@ -1039,7 +1058,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "gj-namo-lakshmi",
@@ -1091,7 +1111,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "gj-namo-saraswati",
@@ -1142,7 +1163,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "gj-vahali-dikri",
@@ -1193,7 +1215,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "hp-natural-farming",
@@ -1243,7 +1266,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "hp-sukh-aashray",
@@ -1294,7 +1318,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "hr-bhavantar-bharpai",
@@ -1345,7 +1370,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "hr-lado-lakshmi",
@@ -1397,7 +1423,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "hr-meri-fasal-mera-byora",
@@ -1447,7 +1474,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "jh-fasal-rahat",
@@ -1498,7 +1526,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "jh-maiyan-samman",
@@ -1550,7 +1579,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "jh-sarvjan-pension",
@@ -1601,7 +1631,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "jh-savitribai-phule-kishori",
@@ -1653,7 +1684,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ka-anna-bhagya",
@@ -1705,7 +1737,8 @@
     ],
     "status": "active",
     "statusNote": "Relaunched on 2023-07-10.",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ka-gruha-jyothi",
@@ -1757,7 +1790,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ka-gruha-lakshmi",
@@ -1809,7 +1843,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ka-shakti",
@@ -1861,7 +1896,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "ka-yuva-nidhi",
@@ -1914,7 +1950,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "kl-kasp",
@@ -1967,7 +2004,8 @@
     ],
     "status": "active",
     "statusNote": "Kerala government changed in May 2026; verify continuation.",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "kl-kudumbashree",
@@ -2022,7 +2060,8 @@
     ],
     "status": "active",
     "statusNote": "Verify under the new government (May 2026).",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "kl-life-mission",
@@ -2073,7 +2112,8 @@
     ],
     "status": "active",
     "statusNote": "Verify under the new government (May 2026).",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "mh-ladki-bahin",
@@ -2125,7 +2165,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "mh-lek-ladki",
@@ -2176,7 +2217,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "mh-mjpjay",
@@ -2228,7 +2270,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "mh-namo-shetkari",
@@ -2279,7 +2322,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "mh-vayoshri",
@@ -2330,7 +2374,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "mh-yuva-karya-prashikshan",
@@ -2381,7 +2426,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ml-cm-elevate",
@@ -2432,7 +2478,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ml-mhis",
@@ -2483,7 +2530,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "mn-cmht",
@@ -2534,7 +2582,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "mp-kisan-kalyan",
@@ -2585,7 +2634,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "mp-ladli-behna",
@@ -2637,7 +2687,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-11"
+    "lastUpdated": "2026-10-11",
+    "verified": false
   },
   {
     "id": "mp-ladli-laxmi",
@@ -2689,7 +2740,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "mp-teerth-darshan",
@@ -2740,7 +2792,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "mz-mshcs",
@@ -2791,7 +2844,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "mz-nlup",
@@ -2842,7 +2896,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "nl-nhis",
@@ -2893,7 +2948,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "od-bsky",
@@ -2949,7 +3005,8 @@
     "supersededBy": [
       "od-gopabandhu-jan-arogya"
     ],
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "od-gopabandhu-jan-arogya",
@@ -3003,7 +3060,8 @@
     "supersedes": [
       "od-bsky"
     ],
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "od-mission-shakti",
@@ -3055,7 +3113,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "od-subhadra",
@@ -3107,7 +3166,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pb-aam-aadmi-clinic",
@@ -3158,7 +3218,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pb-ashirwad",
@@ -3211,7 +3272,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pb-mukh-mantri-sehat",
@@ -3271,7 +3333,8 @@
     "supersedes": [
       "pb-sarbat-sehat-bima"
     ],
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "pb-sarbat-sehat-bima",
@@ -3326,7 +3389,8 @@
     "supersededBy": [
       "pb-mukh-mantri-sehat"
     ],
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "rj-chiranjeevi",
@@ -3382,7 +3446,8 @@
     "supersededBy": [
       "rj-maa-yojana"
     ],
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "rj-maa-yojana",
@@ -3436,7 +3501,8 @@
     "supersedes": [
       "rj-chiranjeevi"
     ],
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "rj-palanhar",
@@ -3487,7 +3553,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "rj-rajshri",
@@ -3539,7 +3606,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "sk-cmses",
@@ -3591,7 +3659,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "tn-cmchis",
@@ -3642,7 +3711,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "tn-kaalai-unavu",
@@ -3695,7 +3765,8 @@
     ],
     "status": "active",
     "statusNote": "Verify under the new government (May 2026).",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "tn-kmut",
@@ -3754,7 +3825,8 @@
     ],
     "status": "active",
     "statusNote": "Being restructured by the TVK government since May 2026.",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "tn-makkalai-thedi-maruthuvam",
@@ -3806,7 +3878,8 @@
     ],
     "status": "active",
     "statusNote": "Verify under the new government (May 2026).",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "tn-naan-mudhalvan",
@@ -3859,7 +3932,8 @@
     ],
     "status": "active",
     "statusNote": "Verify under the new government (May 2026).",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "tn-pudhumai-penn",
@@ -3913,7 +3987,8 @@
     ],
     "status": "active",
     "lastUpdated": "2026-10-24",
-    "statusNote": "Continued by the TVK government (May 2026)."
+    "statusNote": "Continued by the TVK government (May 2026).",
+    "verified": false
   },
   {
     "id": "tn-tamil-pudhalvan",
@@ -3970,7 +4045,8 @@
     ],
     "status": "active",
     "statusNote": "Continued by the new government (May 2026).",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "tr-mmjay",
@@ -4021,7 +4097,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ts-aarogyasri",
@@ -4072,7 +4149,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ts-gruha-jyothi",
@@ -4124,7 +4202,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ts-indiramma-indlu",
@@ -4175,7 +4254,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ts-kalyana-lakshmi",
@@ -4228,7 +4308,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ts-mahalakshmi",
@@ -4280,7 +4361,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ts-rythu-bandhu",
@@ -4336,7 +4418,8 @@
     "supersededBy": [
       "ts-rythu-bharosa"
     ],
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "ts-rythu-bharosa",
@@ -4391,7 +4474,8 @@
     "supersedes": [
       "ts-rythu-bandhu"
     ],
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "uk-atal-ayushman",
@@ -4442,7 +4526,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "uk-nanda-gaura",
@@ -4493,7 +4578,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "uk-swarojgar",
@@ -4544,7 +4630,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "up-bal-seva",
@@ -4595,7 +4682,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "up-cm-yuva",
@@ -4647,7 +4735,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "up-kanya-sumangala",
@@ -4699,7 +4788,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "up-samuhik-vivah",
@@ -4750,7 +4840,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "wb-annapurna-bhandar",
@@ -4811,7 +4902,8 @@
     "supersedes": [
       "wb-lakshmir-bhandar"
     ],
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "wb-free-bus-women",
@@ -4868,7 +4960,8 @@
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "wb-kanyashree",
@@ -4921,7 +5014,8 @@
     ],
     "status": "active",
     "statusNote": "Government change in 2026; verify.",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "wb-krishak-bandhu",
@@ -4973,7 +5067,8 @@
     ],
     "status": "active",
     "statusNote": "Government change in 2026; verify.",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "wb-lakshmir-bhandar",
@@ -5033,7 +5128,8 @@
     "supersededBy": [
       "wb-annapurna-bhandar"
     ],
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   },
   {
     "id": "wb-swasthya-sathi",
@@ -5091,6 +5187,7 @@
     ],
     "status": "active",
     "statusNote": "Future uncertain; the new government is rolling out Ayushman Bharat from 1 June 2026.",
-    "lastUpdated": "2026-10-24"
+    "lastUpdated": "2026-10-24",
+    "verified": false
   }
 ]

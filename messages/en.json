@@ -6,6 +6,8 @@
     "stateDescription": "Districts, population, GDP, literacy and HDI of {name}, mapped and ranked.",
     "tagline": "India, mapped and indexed",
     "mapDescription": "Full-screen map of India's states and districts, coloured by population, GDP, literacy, HDI and more.",
+    "schemesDescription": "Search central, state and union territory government schemes in India: who can apply, what you get and where to register.",
+    "schemeDescription": "{name}: who can apply, the benefits and how to apply.",
     "compareDescription": "Compare any two Indian states, cities or districts side by side: population, area, GDP, literacy, HDI and more.",
     "aboutDescription": "Why INDX exists, where its numbers come from, and how to reuse its open data."
   },
@@ -34,8 +36,8 @@
   },
   "Nav": {
     "map": "Map",
+    "schemes": "Schemes",
     "compare": "Compare",
-    "scheme": "Scheme",
     "about": "About",
     "settings": "Settings",
     "search": "Search",
@@ -293,12 +295,14 @@
     "select": "select",
     "type": {
       "page": "Page",
+      "scheme": "Scheme",
       "state": "State",
       "city": "City",
       "district": "District"
     },
     "pages": {
-      "map": "India Map"
+      "map": "India Map",
+      "schemes": "Government schemes"
     }
   },
   "Settings": {
@@ -424,12 +428,8 @@
     "everywhere": "Everywhere",
     "category": "Category",
     "status": "Status",
-    "anyStatus": "Any status",
     "clearFilters": "Clear all filters",
     "searchPlaceholder": "Search by name, ministry or short form, for example PM-KISAN",
-    "searchAria": "Search schemes",
-    "clearSearch": "Clear search",
-    "clear": "Clear",
     "loading": "Loading schemes",
     "loadError": "Couldn't load schemes",
     "loadErrorHint": "Check your connection and reload the page.",
@@ -471,29 +471,27 @@
     }
   },
   "SchemeDetail": {
-    "loadError": "Couldn't load this scheme",
-    "loadErrorHint": "Failed to fetch scheme data",
     "governmentOf": "Government of {state}",
-    "allSchemes": "← All schemes",
+    "allSchemes": "All schemes",
     "level": "Level",
     "implementedBy": "Implemented by",
     "launched": "Launched",
     "alsoKnownAs": "Also known as: {aliases}",
     "atAGlance": "At a glance",
-    "apply": "Apply on official portal →",
+    "apply": "Apply on official portal",
     "officialLinks": "Official links",
-    "noOfficialLinks": "No official links added yet.",
     "sources": "Sources",
     "checked": "checked {date}",
     "about": "About the scheme",
     "benefits": "Benefits",
-    "criteria": "Criteria",
     "eligibility": "Eligibility criteria",
     "howToApply": "How to apply",
-    "noBenefits": "No benefit summary is currently published.",
-    "noEligibility": "Eligibility details are not yet specified.",
-    "noApplication": "Registration steps are not yet published.",
-    "goToPortal": "Go to application portal →",
-    "sinceLabel": "Since"
+    "goToPortal": "Go to application portal",
+    "successor": {
+      "merged": "Merged into",
+      "replaced": "Replaced by",
+      "renamed": "Renamed to"
+    },
+    "unverified": "Not yet checked by a person against the sources."
   }
 }

@@ -352,7 +352,7 @@ export default function ComparePage() {
                   key={label}
                   defaultValue={label}
                   placeholder={slot.placeholder}
-                  onSelect={(result) => result.type !== "page" && slot.set(toRef(toCompareItem(result)))}
+                  onSelect={(result) => result.state && slot.set(toRef(toCompareItem(result)))}
                   onClear={() => slot.set("")}
                 />
               </div>

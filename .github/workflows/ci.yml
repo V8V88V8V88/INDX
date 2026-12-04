@@ -40,6 +40,7 @@ jobs:
           bun run check:data
           bun run check:districts
           bun run check:i18n
+          bun scripts/check-scheme.ts --check
 
       - name: Build
         run: bun run build

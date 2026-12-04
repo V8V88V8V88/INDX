@@ -28,8 +28,8 @@ export function pageMetadata({ locale, href, title, description, image }: PageMe
   };
 }
 
-type NavPage = "map" | "compare" | "about" | "settings";
-type DescriptionKey = "description" | "mapDescription" | "compareDescription" | "aboutDescription";
+type NavPage = "map" | "schemes" | "compare" | "about" | "settings";
+type DescriptionKey = "description" | "mapDescription" | "schemesDescription" | "compareDescription" | "aboutDescription";
 
 export async function routeMetadata(params: Promise<{ locale: string }>, href: string, page: NavPage | null, descriptionKey: DescriptionKey) {
   const locale = (await params).locale as Locale;

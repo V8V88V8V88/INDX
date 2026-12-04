@@ -4008,6 +4008,36 @@
     "file": "states"
   },
   {
+    "id": "an-old-age-pension",
+    "name": "Andaman & Nicobar Old Age Pension",
+    "scope": "Union Territories",
+    "stateId": "AN",
+    "government": "Andaman and Nicobar Administration",
+    "ministry": "Directorate of Social Welfare, Andaman and Nicobar Islands",
+    "categories": [
+      "senior-citizens",
+      "social-security"
+    ],
+    "status": "active",
+    "officialUrl": "https://andamannicobar.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "an-widow-pension",
+    "name": "Andaman & Nicobar Widow Pension",
+    "scope": "Union Territories",
+    "stateId": "AN",
+    "government": "Andaman and Nicobar Administration",
+    "ministry": "Directorate of Social Welfare, Andaman and Nicobar Islands",
+    "categories": [
+      "women-child",
+      "social-security"
+    ],
+    "status": "active",
+    "officialUrl": "https://andamannicobar.gov.in",
+    "file": "union-territories"
+  },
+  {
     "id": "ch-destitute-women",
     "name": "Financial Assistance to Destitute Women (Chandigarh)",
     "aliases": [
@@ -4383,6 +4413,67 @@
     "launchYear": 2022,
     "status": "active",
     "officialUrl": "https://jk.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "la-isss-disability-pension",
+    "name": "Integrated Social Security Scheme: Physically Challenged Persons",
+    "scope": "Union Territories",
+    "stateId": "LA",
+    "government": "Administration of Ladakh",
+    "ministry": "Social Welfare & Tribal Welfare Department, Ladakh",
+    "categories": [
+      "social-security"
+    ],
+    "status": "active",
+    "officialUrl": "https://helphub.ladakh.gov.in/landing/national-family-benefit-scheme",
+    "file": "union-territories"
+  },
+  {
+    "id": "la-isss-women-in-distress",
+    "name": "Integrated Social Security Scheme: Women in Distress",
+    "aliases": [
+      "ISSS Ladakh"
+    ],
+    "scope": "Union Territories",
+    "stateId": "LA",
+    "government": "Administration of Ladakh",
+    "ministry": "Social Welfare & Tribal Welfare Department, Ladakh",
+    "categories": [
+      "women-child",
+      "social-security"
+    ],
+    "status": "active",
+    "officialUrl": "https://helphub.ladakh.gov.in/landing/national-family-benefit-scheme",
+    "file": "union-territories"
+  },
+  {
+    "id": "ld-pwd-marriage-allowance",
+    "name": "Marriage Allowance for Persons with Disabilities",
+    "scope": "Union Territories",
+    "stateId": "LD",
+    "government": "Lakshadweep Administration",
+    "ministry": "Social Welfare & Tribal Affairs, Lakshadweep",
+    "categories": [
+      "social-security"
+    ],
+    "status": "active",
+    "officialUrl": "https://lakshadweep.gov.in/departments/social-welfare-and-tribal-affairs/",
+    "file": "union-territories"
+  },
+  {
+    "id": "ld-utl-state-pension",
+    "name": "UTL State Pension Scheme",
+    "scope": "Union Territories",
+    "stateId": "LD",
+    "government": "Lakshadweep Administration",
+    "ministry": "Social Welfare & Tribal Affairs, Lakshadweep",
+    "categories": [
+      "social-security",
+      "senior-citizens"
+    ],
+    "status": "active",
+    "officialUrl": "https://lakshadweep.gov.in/departments/social-welfare-and-tribal-affairs/",
     "file": "union-territories"
   },
   {
