@@ -137,7 +137,7 @@ export default function SchemesPage() {
               })}
             </p>
           </div>
-          <div className="flex items-center gap-1 lg:w-96 lg:shrink-0 lg:justify-end">
+          <div className="flex items-center justify-end gap-1 lg:w-96 lg:shrink-0">
             {searchOpen || search ? (
               <SearchInput
                 value={search}
