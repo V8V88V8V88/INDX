@@ -4076,6 +4076,50 @@
     "file": "union-territories"
   },
   {
+    "id": "dd-divyangjan-pension",
+    "name": "Pension Scheme to Disabled Persons (Divyangjan)",
+    "scope": "Union Territories",
+    "stateId": "DD",
+    "government": "U.T. Administration of Dadra and Nagar Haveli and Daman and Diu",
+    "ministry": "Social Welfare Department, DNH & DD",
+    "categories": [
+      "social-security"
+    ],
+    "status": "active",
+    "officialUrl": "https://ddd.gov.in/social-welfare-department-2/",
+    "file": "union-territories"
+  },
+  {
+    "id": "dd-old-age-pension",
+    "name": "Pension Scheme to Old Age Persons (Senior Citizen)",
+    "scope": "Union Territories",
+    "stateId": "DD",
+    "government": "U.T. Administration of Dadra and Nagar Haveli and Daman and Diu",
+    "ministry": "Social Welfare Department, DNH & DD",
+    "categories": [
+      "senior-citizens",
+      "social-security"
+    ],
+    "status": "active",
+    "officialUrl": "https://ddd.gov.in/social-welfare-department-2/",
+    "file": "union-territories"
+  },
+  {
+    "id": "dd-widow-pension",
+    "name": "Pension Scheme to Widow",
+    "scope": "Union Territories",
+    "stateId": "DD",
+    "government": "U.T. Administration of Dadra and Nagar Haveli and Daman and Diu",
+    "ministry": "Social Welfare Department, DNH & DD",
+    "categories": [
+      "women-child",
+      "social-security"
+    ],
+    "status": "active",
+    "officialUrl": "https://ddd.gov.in/social-welfare-department-2/",
+    "file": "union-territories"
+  },
+  {
     "id": "dl-mohalla-clinic",
     "name": "Aam Aadmi Mohalla Clinics",
     "aliases": [

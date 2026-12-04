@@ -198,6 +198,146 @@
     "verified": false
   },
   {
+    "id": "dd-divyangjan-pension",
+    "name": "Pension Scheme to Disabled Persons (Divyangjan)",
+    "scope": "Union Territories",
+    "stateId": "DD",
+    "government": "U.T. Administration of Dadra and Nagar Haveli and Daman and Diu",
+    "ministry": "Social Welfare Department, DNH & DD",
+    "categories": [
+      "social-security"
+    ],
+    "objectives": "Pension for persons with disabilities in Dadra and Nagar Haveli and Daman and Diu.",
+    "targetBeneficiaries": [
+      "Persons with disabilities"
+    ],
+    "eligibility": [
+      {
+        "appliesTo": "Dadra and Nagar Haveli and Daman and Diu",
+        "criteria": "Persons with disabilities (Divyangjan), with Aadhaar."
+      }
+    ],
+    "benefits": [
+      {
+        "summary": "₹1,000",
+        "details": "Paid through the Municipal Councils and District Panchayats under the scheme guidelines."
+      }
+    ],
+    "application": [
+      {
+        "channel": "Offline",
+        "steps": "Apply through your Municipal Council or District Panchayat with proof of Aadhaar. The benefit is paid by Direct Benefit Transfer."
+      }
+    ],
+    "officialUrls": [
+      "https://ddd.gov.in/social-welfare-department-2/"
+    ],
+    "sources": [
+      {
+        "title": "Gazette of DNH & DD, Series II No. 26 (13 Sep 2024), Social Welfare Department notifications",
+        "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2024/10/202410091042042279.pdf",
+        "accessed": "2026-12-04"
+      }
+    ],
+    "status": "active",
+    "lastUpdated": "2026-12-04",
+    "verified": false
+  },
+  {
+    "id": "dd-old-age-pension",
+    "name": "Pension Scheme to Old Age Persons (Senior Citizen)",
+    "scope": "Union Territories",
+    "stateId": "DD",
+    "government": "U.T. Administration of Dadra and Nagar Haveli and Daman and Diu",
+    "ministry": "Social Welfare Department, DNH & DD",
+    "categories": [
+      "senior-citizens",
+      "social-security"
+    ],
+    "objectives": "Pension for senior citizens in Dadra and Nagar Haveli and Daman and Diu.",
+    "targetBeneficiaries": [
+      "Senior citizens"
+    ],
+    "eligibility": [
+      {
+        "appliesTo": "Dadra and Nagar Haveli and Daman and Diu",
+        "criteria": "Senior citizens aged 60 or above, with Aadhaar."
+      }
+    ],
+    "benefits": [
+      {
+        "summary": "₹1,500 for ages 60 to 69, ₹2,000 from 70",
+        "details": "Paid through the Municipal Councils and District Panchayats under the scheme guidelines."
+      }
+    ],
+    "application": [
+      {
+        "channel": "Offline",
+        "steps": "Apply through your Municipal Council or District Panchayat with proof of Aadhaar. The benefit is paid by Direct Benefit Transfer."
+      }
+    ],
+    "officialUrls": [
+      "https://ddd.gov.in/social-welfare-department-2/"
+    ],
+    "sources": [
+      {
+        "title": "Gazette of DNH & DD, Series II No. 26 (13 Sep 2024), Social Welfare Department notifications",
+        "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2024/10/202410091042042279.pdf",
+        "accessed": "2026-12-04"
+      }
+    ],
+    "status": "active",
+    "lastUpdated": "2026-12-04",
+    "verified": false
+  },
+  {
+    "id": "dd-widow-pension",
+    "name": "Pension Scheme to Widow",
+    "scope": "Union Territories",
+    "stateId": "DD",
+    "government": "U.T. Administration of Dadra and Nagar Haveli and Daman and Diu",
+    "ministry": "Social Welfare Department, DNH & DD",
+    "categories": [
+      "women-child",
+      "social-security"
+    ],
+    "objectives": "Pension for widows in Dadra and Nagar Haveli and Daman and Diu.",
+    "targetBeneficiaries": [
+      "Widows"
+    ],
+    "eligibility": [
+      {
+        "appliesTo": "Dadra and Nagar Haveli and Daman and Diu",
+        "criteria": "Widowed women, with Aadhaar."
+      }
+    ],
+    "benefits": [
+      {
+        "summary": "₹1,000",
+        "details": "Paid through the Municipal Councils and District Panchayats under the scheme guidelines."
+      }
+    ],
+    "application": [
+      {
+        "channel": "Offline",
+        "steps": "Apply through your Municipal Council or District Panchayat with proof of Aadhaar. The benefit is paid by Direct Benefit Transfer."
+      }
+    ],
+    "officialUrls": [
+      "https://ddd.gov.in/social-welfare-department-2/"
+    ],
+    "sources": [
+      {
+        "title": "Gazette of DNH & DD, Series II No. 26 (13 Sep 2024), Social Welfare Department notifications",
+        "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2024/10/202410091042042279.pdf",
+        "accessed": "2026-12-04"
+      }
+    ],
+    "status": "active",
+    "lastUpdated": "2026-12-04",
+    "verified": false
+  },
+  {
     "id": "dl-ayushman-pmjay",
     "name": "Ayushman Bharat PM-JAY (Delhi) with Delhi top-up",
     "aliases": [
