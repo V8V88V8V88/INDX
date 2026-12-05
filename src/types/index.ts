@@ -62,3 +62,96 @@ export interface Country {
   area: number;
   states: State[];
 }
+
+export type SchemeScope = "central" | "state" | "Union Territories";
+export type SchemeStatus =
+  | "active"
+  | "closed"
+  | "merged"
+  | "replaced"
+  | "renamed"
+  | "discontinued";
+
+export type SchemeCategory =
+  | "education"
+  | "healthcare"
+  | "employment"
+  | "agriculture"
+  | "women-child"
+  | "financial-inclusion"
+  | "housing"
+  | "social-security"
+  | "msme"
+  | "rural-development"
+  | "urban-development"
+  | "infrastructure"
+  | "scholarships"
+  | "senior-citizens"
+  | "sc-st-obc"
+  | "state-welfare";
+export interface SchemeSource {
+  title: string;
+  url: string;
+  accessed: string;
+}
+export interface SchemeEligibility {
+  appliesTo: string;
+  criteria: string;
+}
+
+export interface SchemeBenefit {
+  summary: string;
+  details?: string;
+}
+
+export interface SchemeApplicationStep {
+  channel: string;
+  steps: string;
+  url?: string;
+}
+
+export interface Scheme {
+  id: string;
+  name: string;
+  aliases?: string[];
+  scope: SchemeScope;
+  stateId?: string;
+  government: string;
+  ministry?: string;
+  department?: string;
+  launchDate?: string;
+  launchYear?: number;
+  categories: SchemeCategory[];
+  objectives: string;
+  targetBeneficiaries: string[];
+  eligibility: SchemeEligibility[];
+  benefits: SchemeBenefit[];
+  application: SchemeApplicationStep[];
+  officialUrls: string[];
+  sources: SchemeSource[];
+  status: SchemeStatus;
+  statusNote?: string;
+  renamedTo?: string;
+  supersedes?: string[];
+  supersededBy?: string[];
+  lastUpdated: string;
+  verified: boolean;
+}
+export interface SchemeSummary {
+  id: string;
+  name: string;
+  aliases?: string[];
+  scope: SchemeScope;
+  stateId?: string;
+  government: string;
+  ministry?: string;
+  categories: SchemeCategory[];
+  launchYear?: number;
+  status: SchemeStatus;
+  officialUrl?: string;
+  file: string;
+}
+
+export type SchemeText = Pick<Scheme, "name" | "government" | "ministry" | "objectives" | "statusNote" | "targetBeneficiaries" | "eligibility" | "benefits"> & {
+  application: Omit<SchemeApplicationStep, "url">[];
+};

@@ -5,14 +5,15 @@ import { useQueries } from "@tanstack/react-query";
 import { useTranslations } from "next-intl";
 import { states } from "@/data/india";
 import { usePlaceNames } from "@/hooks/usePlaceNames";
+import { useSchemeIndex } from "@/hooks/useSchemes";
 import { fetchDistrictsFromAPI } from "@/lib/api";
 import { districtPath } from "@/lib/districts";
 import type { City, District, State } from "@/types";
 
-export type SearchResultType = "page" | "state" | "city" | "district";
+export type SearchResultType = "page" | "scheme" | "state" | "city" | "district";
 
 export interface PlaceResult {
-  type: Exclude<SearchResultType, "page">;
+  type: Exclude<SearchResultType, "page" | "scheme">;
   id: string;
   name: string;
   stateName: string;
@@ -23,19 +24,22 @@ export interface PlaceResult {
 }
 
 export interface PageResult {
-  type: "page";
+  type: "page" | "scheme";
   id: string;
   name: string;
-  stateName?: undefined;
+  stateName?: string;
   state?: undefined;
   path: string;
 }
 
 export type SearchResult = PlaceResult | PageResult;
 
-const typeOrder: Record<SearchResultType, number> = { page: 0, state: 1, city: 2, district: 3 };
+const typeOrder: Record<SearchResultType, number> = { page: 0, state: 1, city: 2, district: 3, scheme: 4 };
 
-const pages = [{ id: "map", keywords: ["india map", "map", "full map"], path: "/map" }] as const;
+const pages = [
+  { id: "map", keywords: ["india map", "map", "full map"], path: "/map" },
+  { id: "schemes", keywords: ["schemes", "scheme", "yojana", "government schemes"], path: "/schemes" },
+] as const;
 
 type Names = ReturnType<typeof usePlaceNames>;
 
@@ -76,6 +80,7 @@ export function useSearch({ includePages = false, initialQuery = "" } = {}) {
   const { stateName, placeName } = names;
   const t = useTranslations("Search.pages");
   const districtsByState = useDistrictsFor(term, names);
+  const { data: schemes } = useSchemeIndex(includePages && term.length >= 2);
 
   const results = useMemo<SearchResult[]>(() => {
     if (!term) return [];
@@ -84,6 +89,13 @@ export function useSearch({ includePages = false, initialQuery = "" } = {}) {
           .filter((page) => page.keywords.some((k) => k.includes(term) || term.includes(k)) || matches(term, t(page.id)))
           .map((page): PageResult => ({ type: "page", id: page.id, name: t(page.id), path: page.path }))
       : [];
+
+    for (const scheme of includePages && term.length >= 2 ? (schemes ?? []) : []) {
+      if (matches(term, scheme.name, ...(scheme.aliases ?? []))) {
+        const place = scheme.stateId ? stateName(scheme.stateId) : undefined;
+        found.push({ type: "scheme", id: scheme.id, name: scheme.name, stateName: place, path: `/schemes/${scheme.id}` });
+      }
+    }
 
     for (const state of states) {
       const localState = stateName(state.id, state.name);
@@ -127,7 +139,7 @@ export function useSearch({ includePages = false, initialQuery = "" } = {}) {
       if (a.type !== b.type) return typeOrder[a.type] - typeOrder[b.type];
       return a.name.localeCompare(b.name);
     });
-  }, [term, districtsByState, includePages, stateName, placeName, t]);
+  }, [term, districtsByState, schemes, includePages, stateName, placeName, t]);
 
   const activeIndex = Math.min(selectedIndex, Math.max(results.length - 1, 0));
 

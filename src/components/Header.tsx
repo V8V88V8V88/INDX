@@ -22,6 +22,7 @@ interface HeaderProps {
 
 const navLinks = [
   { href: "/map", key: "map" },
+  { href: "/schemes", key: "schemes" },
   { href: "/compare", key: "compare" },
 ] as const;
 
@@ -119,25 +120,25 @@ export function Header({ breadcrumbs, overlay }: HeaderProps) {
         )}
       />
       <div className="relative mx-auto flex h-12 max-w-7xl items-center justify-between px-6">
-        <Link href="/" className="flex items-baseline gap-1.5">
+        <Link href="/" className="flex shrink-0 items-baseline gap-1.5">
           <span className="text-xl font-bold tracking-tighter text-text-primary">INDX</span>
           <span className="h-2 w-2 rounded-full bg-accent-primary" aria-hidden="true" />
         </Link>
 
         {breadcrumbs && breadcrumbs.length > 0 && (
-          <nav aria-label={t("breadcrumb")} className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-2 text-sm sm:flex">
-            <Link href="/" className="text-text-tertiary transition-colors hover:text-text-primary">
+          <nav aria-label={t("breadcrumb")} className="hidden min-w-0 flex-1 items-center justify-center gap-2 px-6 text-sm md:flex">
+            <Link href="/" className="shrink-0 text-text-tertiary transition-colors hover:text-text-primary">
               {tCommon("india")}
             </Link>
             {breadcrumbs.map((item, i) => (
-              <div key={item.href} className="flex items-center gap-2">
+              <div key={item.href} className="flex min-w-0 items-center gap-2">
                 <span className="text-text-muted">/</span>
                 {i === breadcrumbs.length - 1 ? (
-                  <span aria-current="page" className="font-medium text-text-primary">
+                  <span aria-current="page" title={item.label} className="truncate font-medium text-text-primary">
                     {item.label}
                   </span>
                 ) : (
-                  <Link href={item.href} className="text-text-tertiary transition-colors hover:text-text-primary">
+                  <Link href={item.href} className="whitespace-nowrap text-text-tertiary transition-colors hover:text-text-primary">
                     {item.label}
                   </Link>
                 )}
@@ -146,7 +147,7 @@ export function Header({ breadcrumbs, overlay }: HeaderProps) {
           </nav>
         )}
 
-        <div className="flex items-center gap-1">
+        <div className="flex shrink-0 items-center gap-1">
           <nav aria-label={t("main")} className="mr-2 hidden items-center gap-4 sm:flex">
             {navLinks.map((link) => (
               <Link

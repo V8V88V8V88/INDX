@@ -6,6 +6,8 @@
     "stateDescription": "Districts, population, GDP, literacy and HDI of {name}, mapped and ranked.",
     "tagline": "India, mapped and indexed",
     "mapDescription": "Full-screen map of India's states and districts, coloured by population, GDP, literacy, HDI and more.",
+    "schemesDescription": "Search central, state and union territory government schemes in India: who can apply, what you get and where to register.",
+    "schemeDescription": "{name}: who can apply, the benefits and how to apply.",
     "compareDescription": "Compare any two Indian states, cities or districts side by side: population, area, GDP, literacy, HDI and more.",
     "aboutDescription": "Why INDX exists, where its numbers come from, and how to reuse its open data."
   },
@@ -34,6 +36,7 @@
   },
   "Nav": {
     "map": "Map",
+    "schemes": "Schemes",
     "compare": "Compare",
     "about": "About",
     "settings": "Settings",
@@ -292,12 +295,14 @@
     "select": "select",
     "type": {
       "page": "Page",
+      "scheme": "Scheme",
       "state": "State",
       "city": "City",
       "district": "District"
     },
     "pages": {
-      "map": "India Map"
+      "map": "India Map",
+      "schemes": "Government schemes"
     }
   },
   "Settings": {
@@ -412,5 +417,83 @@
       "Dairy": "Dairy",
       "Others": "Other"
     }
+  },
+  "Schemes": {
+    "breadcrumb": "Schemes",
+    "title": "Government schemes",
+    "intro": "Check who can apply, what you receive and where to register. Data comes from official portals.",
+    "sources": "Collected from official government portals and <link>myScheme</link>. Each scheme lists its own sources.",
+    "filters": "Filters",
+    "levelOfGovernment": "Level of government",
+    "stateOrUt": "State or union territory",
+    "category": "Category",
+    "status": "Status",
+    "anyStatus": "Any status",
+    "clearFilters": "Clear all filters",
+    "searchPlaceholder": "Search by name, ministry or short form, for example PM-KISAN",
+    "loading": "Loading schemes",
+    "loadError": "Couldn't load schemes",
+    "loadErrorHint": "Check your connection and reload the page.",
+    "noResults": "No schemes found",
+    "showing": "Showing {shown} of {total} schemes",
+    "centralGovernment": "Central Government",
+    "since": "Since {year}",
+    "scope": {
+      "all": "All",
+      "central": "Central",
+      "state": "State",
+      "ut": "Union Territories"
+    },
+    "categories": {
+      "education": "Education",
+      "healthcare": "Healthcare",
+      "employment": "Employment & Skill",
+      "agriculture": "Agriculture & Farmers",
+      "women-child": "Women & Child",
+      "financial-inclusion": "Financial Inclusion",
+      "housing": "Housing",
+      "social-security": "Social Security",
+      "msme": "MSMEs & Entrepreneurship",
+      "rural-development": "Rural Development",
+      "urban-development": "Urban Development",
+      "infrastructure": "Infrastructure",
+      "scholarships": "Scholarships",
+      "senior-citizens": "Senior Citizens",
+      "sc-st-obc": "SC/ST/OBC & Other Welfare",
+      "state-welfare": "State Welfare"
+    },
+    "statuses": {
+      "active": "Active",
+      "closed": "Closed",
+      "merged": "Merged",
+      "replaced": "Replaced",
+      "renamed": "Renamed",
+      "discontinued": "Discontinued"
+    }
+  },
+  "SchemeDetail": {
+    "governmentOf": "Government of {state}",
+    "allSchemes": "All schemes",
+    "level": "Level",
+    "implementedBy": "Implemented by",
+    "launched": "Launched",
+    "alsoKnownAs": "Also known as: {aliases}",
+    "atAGlance": "At a glance",
+    "apply": "Apply on official portal",
+    "officialLinks": "Official links",
+    "officialWebsite": "Official website",
+    "sources": "Sources",
+    "checked": "checked {date}",
+    "about": "About the scheme",
+    "benefits": "Benefits",
+    "eligibility": "Eligibility criteria",
+    "howToApply": "How to apply",
+    "goToPortal": "Go to application portal",
+    "successor": {
+      "merged": "Merged into",
+      "replaced": "Replaced by",
+      "renamed": "Renamed to"
+    },
+    "unverified": "Not yet checked by a person against the sources."
   }
 }
