@@ -6,7 +6,6 @@ import { useLocale, useTranslations } from "next-intl";
 import { Footer, Header, SourcesInfo } from "@/components";
 import { SearchInput } from "@/components/SearchResults";
 import { Badge, Button, Icon } from "@/components/ui";
-import { getStateById } from "@/data/india";
 import { usePlaceNames } from "@/hooks/usePlaceNames";
 import { useSchemeIndex } from "@/hooks/useSchemes";
 import { setUrlParams, useUrlParam } from "@/hooks/useUrlParam";
@@ -226,9 +225,8 @@ export default function SchemesPage() {
 function SchemeRow({ scheme }: { scheme: SchemeSummary }) {
   const t = useTranslations("Schemes");
   const { stateName } = usePlaceNames();
-  const stateEn = scheme.stateId ? getStateById(scheme.stateId)?.name : undefined;
-  const place = scheme.stateId ? stateName(scheme.stateId) : t("centralGovernment");
-  const subline = stateEn && scheme.ministry?.includes(stateEn) ? scheme.ministry : [place, scheme.ministry].filter(Boolean).join(", ");
+  const place = scheme.stateId ? stateName(scheme.stateId) : t("scope.central");
+  const subline = scheme.ministry || scheme.government;
   return (
     <li>
       <Link
@@ -236,6 +234,7 @@ function SchemeRow({ scheme }: { scheme: SchemeSummary }) {
         className="card card-interactive flex flex-col gap-3 px-5 py-4 sm:flex-row sm:items-center sm:justify-between sm:gap-6"
       >
         <div className="min-w-0">
+          <p className="mb-1 text-xs font-medium text-text-muted">{place}</p>
           <h2 className="text-base font-semibold text-text-primary sm:text-lg">{scheme.name}</h2>
           <p className="mt-1 text-sm text-text-tertiary">
             {subline}
