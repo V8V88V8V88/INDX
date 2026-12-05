@@ -443,57 +443,6 @@
     "verified": false
   },
   {
-    "id": "dl-farishtey",
-    "name": "Farishtey Dilli Ke",
-    "aliases": [
-      "Farishtey"
-    ],
-    "scope": "Union Territories",
-    "stateId": "DL",
-    "government": "Government of NCT of Delhi",
-    "ministry": "Transport Department, Delhi",
-    "launchYear": 2018,
-    "categories": [
-      "healthcare"
-    ],
-    "objectives": "Cashless treatment for accident victims.",
-    "targetBeneficiaries": [
-      "Accident victims"
-    ],
-    "eligibility": [
-      {
-        "appliesTo": "Delhi",
-        "criteria": "Anyone in Delhi."
-      }
-    ],
-    "benefits": [
-      {
-        "summary": "Free treatment",
-        "details": "At any hospital."
-      }
-    ],
-    "application": [
-      {
-        "channel": "Offline",
-        "steps": "Good Samaritan.",
-        "url": "https://delhi.gov.in"
-      }
-    ],
-    "officialUrls": [
-      "https://delhi.gov.in"
-    ],
-    "sources": [
-      {
-        "title": "Farishtey Dilli Ke — official portal",
-        "url": "https://delhi.gov.in",
-        "accessed": "2026-10-24"
-      }
-    ],
-    "status": "active",
-    "lastUpdated": "2026-10-24",
-    "verified": false
-  },
-  {
     "id": "dl-free-bus-travel-women",
     "name": "Delhi Free Bus Travel Scheme for Women",
     "aliases": [
@@ -642,13 +591,18 @@
     ],
     "sources": [
       {
+        "title": "Jai Bhim Mukhyamantri Pratibha Vikas Yojana — myScheme",
+        "url": "https://www.myscheme.gov.in/schemes/jbmpvy",
+        "accessed": "2026-12-05"
+      },
+      {
         "title": "Jai Bhim Mukhyamantri Pratibha Vikas Yojana — official portal",
         "url": "https://delhi.gov.in",
         "accessed": "2026-10-24"
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24",
+    "lastUpdated": "2026-12-05",
     "verified": false
   },
   {
@@ -909,13 +863,18 @@
     ],
     "sources": [
       {
+        "title": "Mukhyamantri Tirth Yatra Yojana (Delhi) — myScheme",
+        "url": "https://www.myscheme.gov.in/schemes/mtyyd",
+        "accessed": "2026-12-05"
+      },
+      {
         "title": "Mukhyamantri Tirth Yatra Yojana — official portal",
         "url": "https://delhi.gov.in",
         "accessed": "2026-10-24"
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24",
+    "lastUpdated": "2026-12-05",
     "verified": false
   },
   {

@@ -4272,24 +4272,6 @@
     "file": "union-territories"
   },
   {
-    "id": "dl-farishtey",
-    "name": "Farishtey Dilli Ke",
-    "aliases": [
-      "Farishtey"
-    ],
-    "scope": "Union Territories",
-    "stateId": "DL",
-    "government": "Government of NCT of Delhi",
-    "ministry": "Transport Department, Delhi",
-    "categories": [
-      "healthcare"
-    ],
-    "launchYear": 2018,
-    "status": "active",
-    "officialUrl": "https://delhi.gov.in",
-    "file": "union-territories"
-  },
-  {
     "id": "dl-jai-bhim-pratibha",
     "name": "Jai Bhim Mukhyamantri Pratibha Vikas Yojana",
     "aliases": [

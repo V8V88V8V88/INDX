@@ -684,14 +684,20 @@
     ],
     "sources": [
       {
+        "title": "Godhan Nyay Yojana — myScheme",
+        "url": "https://www.myscheme.gov.in/hi/schemes/gny",
+        "accessed": "2026-12-05"
+      },
+      {
         "title": "Godhan Nyay Yojana — official portal",
         "url": "https://cgstate.gov.in",
         "accessed": "2026-10-24"
       }
     ],
     "status": "active",
-    "lastUpdated": "2026-10-24",
-    "verified": false
+    "lastUpdated": "2026-12-05",
+    "verified": false,
+    "statusNote": "No government record of dung purchases since the December 2023 change of government; check with the local Gauthan committee before relying on it."
   },
   {
     "id": "cg-krishak-unnati",
