@@ -14,7 +14,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id, locale } = await params;
-  const scheme = await readScheme(id);
+  const scheme = await readScheme(id, locale);
   if (!scheme) return {};
   const t = await getTranslations({ locale: locale as Locale, namespace: "Metadata" });
   return pageMetadata({
@@ -26,10 +26,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function Page({ params }: Props) {
-  const { id } = await params;
-  const scheme = await readScheme(id);
+  const { id, locale } = await params;
+  const scheme = await readScheme(id, locale);
   if (!scheme) notFound();
-  const index = await readSchemeIndex();
+  const index = await readSchemeIndex(locale);
   const successors = [scheme.renamedTo, ...(scheme.supersededBy ?? [])]
     .flatMap((target) => index.filter((s) => s.id === target))
     .map((s) => ({ id: s.id, name: s.name }));

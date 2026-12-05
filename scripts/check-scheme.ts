@@ -2,10 +2,12 @@ import { readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { states } from "../src/data/india";
 import { SCHEME_CATEGORY_ORDER, SCHEME_STATUS_ORDER } from "../src/lib/schemes";
-import type { Scheme, SchemeCategory, SchemeStatus, SchemeSummary } from "../src/types/index";
+import type { Scheme, SchemeCategory, SchemeStatus, SchemeSummary, SchemeText } from "../src/types/index";
 
 const SCHEMES_DIR = path.join(process.cwd(), "public", "data", "schemes");
-const INDEX_FILE = path.join(SCHEMES_DIR, "index.json");
+const I18N_DIR = path.join(SCHEMES_DIR, "i18n");
+const MESSAGES_DIR = path.join(process.cwd(), "messages");
+const TEXT_KEYS = ["name", "government", "ministry", "objectives", "statusNote", "targetBeneficiaries", "eligibility", "benefits", "application"] as const;
 
 const SCOPES = ["central", "state", "Union Territories"] as const;
 const VALID_STATE_IDS = new Set(states.map((s) => s.id));
@@ -65,6 +67,18 @@ function validateScheme(raw: unknown, note: (message: string) => void) {
   }
 }
 
+function sameShape(want: unknown, got: unknown): boolean {
+  if (want === undefined) return got === undefined;
+  if (typeof want === "string") return isNonEmptyString(got);
+  if (Array.isArray(want)) return Array.isArray(got) && got.length === want.length && want.every((w, i) => sameShape(w, got[i]));
+  if (typeof want === "object" && want !== null) {
+    if (typeof got !== "object" || got === null) return false;
+    const w = Object.fromEntries(Object.entries(want).filter(([k]) => k !== "url"));
+    return Object.keys(got).length === Object.keys(w).length && Object.entries(w).every(([k, v]) => sameShape(v, (got as Record<string, unknown>)[k]));
+  }
+  return false;
+}
+
 function toSummary(s: Scheme, file: string): SchemeSummary {
   return {
     id: s.id,
@@ -84,7 +98,7 @@ function toSummary(s: Scheme, file: string): SchemeSummary {
 
 async function main() {
   const checkOnly = process.argv.includes("--check");
-  const dataFiles = (await readdir(SCHEMES_DIR)).filter((f) => f.endsWith(".json") && f !== "index.json").sort();
+  const dataFiles = (await readdir(SCHEMES_DIR)).filter((f) => f.endsWith(".json") && !f.startsWith("index")).sort();
 
   const issues: string[] = [];
   const files = new Map<string, string>();
@@ -121,10 +135,44 @@ async function main() {
     if (a.stateId !== b.stateId) return (a.stateId || "").localeCompare(b.stateId || "");
     return a.name.localeCompare(b.name);
   });
-  const index = JSON.stringify(summaries, null, 2) + "\n";
+  const indexes = new Map([["index.json", summaries]]);
+  const locales = (await readdir(MESSAGES_DIR)).map((f) => f.replace(/\.json$/, "")).filter((l) => l !== "en");
+  const byId = new Map(schemes.map((s) => [s.id, s]));
 
-  if (checkOnly && (await readFile(INDEX_FILE, "utf8").catch(() => "")) !== index) {
-    issues.push(`${path.relative(process.cwd(), INDEX_FILE)} is out of date, run "bun run check:schemes"`);
+  for (const locale of locales) {
+    const file = `i18n/${locale}.json`;
+    const raw = await readFile(path.join(I18N_DIR, `${locale}.json`), "utf8").catch(() => null);
+    const texts: Record<string, SchemeText> = raw ? JSON.parse(raw) : {};
+    if (raw) for (const id of byId.keys()) if (!texts[id]) issues.push(`${file}: missing scheme "${id}"`);
+    for (const [id, text] of Object.entries(texts)) {
+      const base = byId.get(id);
+      if (!base) {
+        issues.push(`${file}: unknown scheme "${id}"`);
+        continue;
+      }
+      for (const key of TEXT_KEYS) {
+        const want = base[key];
+        const got = text[key];
+        if (!sameShape(want, got)) issues.push(`${file} [${id}]: "${key}" does not match the English record`);
+      }
+    }
+    indexes.set(
+      `index.${locale}.json`,
+      summaries.map((s) => {
+        const text = texts[s.id];
+        if (!text) return s;
+        return { ...s, name: text.name, aliases: [...(s.aliases ?? []), s.name], government: text.government, ministry: text.ministry };
+      }),
+    );
+  }
+
+  const outputs = [...indexes].map(([name, list]) => [path.join(SCHEMES_DIR, name), JSON.stringify(list, null, 2) + "\n"] as const);
+  if (checkOnly) {
+    for (const [file, content] of outputs) {
+      if ((await readFile(file, "utf8").catch(() => "")) !== content) {
+        issues.push(`${path.relative(process.cwd(), file)} is out of date, run "bun run check:schemes"`);
+      }
+    }
   }
 
   if (issues.length > 0) {
@@ -135,8 +183,8 @@ async function main() {
 
   console.log(`OK: ${summaries.length} scheme(s) across ${dataFiles.length} file(s).`);
   if (checkOnly) return;
-  await writeFile(INDEX_FILE, index);
-  console.log(`Wrote ${path.relative(process.cwd(), INDEX_FILE)}`);
+  for (const [file, content] of outputs) await writeFile(file, content);
+  console.log(`Wrote ${outputs.length} index file(s)`);
 }
 
 main().catch((e) => {

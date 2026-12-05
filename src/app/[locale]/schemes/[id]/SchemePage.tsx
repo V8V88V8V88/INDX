@@ -29,7 +29,7 @@ export function SchemePage({ scheme, successors }: SchemePageProps) {
 
   const place = scheme.stateId ? td("governmentOf", { state: stateName(scheme.stateId) }) : t("centralGovernment");
   const stateEn = scheme.stateId ? getStateById(scheme.stateId)?.name : undefined;
-  const subline = stateEn && scheme.ministry?.includes(stateEn) ? scheme.ministry : [place, scheme.ministry].filter(Boolean).join(", ");
+  const subline = [stateEn, scheme.stateId && stateName(scheme.stateId)].some((n) => n && scheme.ministry?.includes(n)) ? scheme.ministry : [place, scheme.ministry].filter(Boolean).join(", ");
   const applyUrl = scheme.application.find((a) => a.url)?.url;
   const launched = scheme.launchDate || scheme.launchYear;
   const glance = [

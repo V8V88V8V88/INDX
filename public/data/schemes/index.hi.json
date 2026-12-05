@@ -1,0 +1,4842 @@
+[
+  {
+    "id": "sugamya-bharat-abhiyan",
+    "name": "सुगम्य भारत अभियान",
+    "aliases": [
+      "Sugamya Bharat",
+      "Accessible India Campaign (Sugamya Bharat Abhiyan)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "सामाजिक न्याय और अधिकारिता मंत्रालय",
+    "categories": [
+      "infrastructure",
+      "social-security"
+    ],
+    "launchYear": 2015,
+    "status": "active",
+    "officialUrl": "https://disabilityaffairs.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "agriculture-infrastructure-fund",
+    "name": "कृषि अवसंरचना कोष (AIF)",
+    "aliases": [
+      "AIF",
+      "Agriculture Infrastructure Fund (AIF)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "कृषि एवं किसान कल्याण मंत्रालय",
+    "categories": [
+      "agriculture",
+      "infrastructure",
+      "financial-inclusion"
+    ],
+    "launchYear": 2020,
+    "status": "active",
+    "officialUrl": "https://agriinfra.dac.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "amrut-2",
+    "name": "अमृत 2.0 (AMRUT 2.0)",
+    "aliases": [
+      "Atal Mission for Rejuvenation and Urban Transformation 2.0",
+      "AMRUT 2.0"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "आवासन और शहरी कार्य मंत्रालय",
+    "categories": [
+      "urban-development",
+      "infrastructure"
+    ],
+    "launchYear": 2021,
+    "status": "active",
+    "officialUrl": "https://mohua.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "ahidf",
+    "name": "पशुपालन अवसंरचना विकास कोष (AHIDF)",
+    "aliases": [
+      "AHIDF",
+      "Animal Husbandry Infrastructure Development Fund (AHIDF)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "मत्स्यपालन, पशुपालन और डेयरी मंत्रालय",
+    "categories": [
+      "agriculture",
+      "msme",
+      "financial-inclusion"
+    ],
+    "launchYear": 2020,
+    "status": "active",
+    "officialUrl": "https://dahd.nic.in",
+    "file": "central"
+  },
+  {
+    "id": "atal-pension-yojana",
+    "name": "अटल पेंशन योजना (APY)",
+    "aliases": [
+      "APY",
+      "Atal Pension Yojana (APY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "वित्त मंत्रालय",
+    "categories": [
+      "social-security",
+      "senior-citizens",
+      "financial-inclusion"
+    ],
+    "launchYear": 2015,
+    "status": "active",
+    "officialUrl": "https://www.npscra.nsdl.co.in",
+    "file": "central"
+  },
+  {
+    "id": "abdm",
+    "name": "आयुष्मान भारत डिजिटल मिशन (ABDM)",
+    "aliases": [
+      "ABDM",
+      "Ayushman Bharat Digital Mission (ABDM)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण मंत्रालय",
+    "categories": [
+      "healthcare"
+    ],
+    "launchYear": 2021,
+    "status": "active",
+    "officialUrl": "https://abdm.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "ayushman-bharat-pmjay",
+    "name": "आयुष्मान भारत प्रधानमंत्री जन आरोग्य योजना (AB PM-JAY)",
+    "aliases": [
+      "PM-JAY",
+      "Ayushman Bharat",
+      "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB PM-JAY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण मंत्रालय",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2018,
+    "status": "active",
+    "officialUrl": "https://pmjay.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "ayushman-vay-vandana",
+    "name": "आयुष्मान वय वंदना कार्ड (AB PM-JAY, 70+)",
+    "aliases": [
+      "AB PM-JAY Vay Vandana",
+      "Vay Vandana",
+      "Ayushman Vay Vandana Card (AB PM-JAY, 70+)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण मंत्रालय",
+    "categories": [
+      "healthcare",
+      "senior-citizens",
+      "social-security"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://pmjay.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "beti-bachao-beti-padhao",
+    "name": "बेटी बचाओ बेटी पढ़ाओ (BBBP)",
+    "aliases": [
+      "BBBP",
+      "Beti Bachao Beti Padhao (BBBP)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "महिला एवं बाल विकास मंत्रालय",
+    "categories": [
+      "women-child",
+      "education"
+    ],
+    "launchYear": 2015,
+    "status": "active",
+    "officialUrl": "https://wcd.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "cgtmse",
+    "name": "सूक्ष्म और लघु उद्यम ऋण गारंटी निधि ट्रस्ट (CGTMSE)",
+    "aliases": [
+      "CGTMSE",
+      "Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "सूक्ष्म, लघु और मध्यम उद्यम मंत्रालय",
+    "categories": [
+      "msme",
+      "financial-inclusion"
+    ],
+    "launchYear": 2000,
+    "status": "active",
+    "officialUrl": "https://www.cgtmse.in",
+    "file": "central"
+  },
+  {
+    "id": "ddugjy",
+    "name": "दीन दयाल उपाध्याय ग्राम ज्योति योजना (DDUGJY)",
+    "aliases": [
+      "DDUGJY",
+      "Deen Dayal Upadhyaya Gram Jyoti Yojana (DDUGJY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "विद्युत मंत्रालय",
+    "categories": [
+      "infrastructure",
+      "rural-development"
+    ],
+    "launchYear": 2014,
+    "status": "merged",
+    "officialUrl": "https://powermin.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "ddu-gky",
+    "name": "दीन दयाल उपाध्याय ग्रामीण कौशल्य योजना (DDU-GKY)",
+    "aliases": [
+      "DDU-GKY",
+      "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "ग्रामीण विकास मंत्रालय",
+    "categories": [
+      "employment",
+      "rural-development"
+    ],
+    "launchYear": 2014,
+    "status": "active",
+    "officialUrl": "https://ddugky.info",
+    "file": "central"
+  },
+  {
+    "id": "day-nrlm",
+    "name": "दीनदयाल अंत्योदय योजना – राष्ट्रीय ग्रामीण आजीविका मिशन (DAY-NRLM)",
+    "aliases": [
+      "DAY-NRLM",
+      "NRLM",
+      "Aajeevika",
+      "Deendayal Antyodaya Yojana – National Rural Livelihoods Mission (DAY-NRLM)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "ग्रामीण विकास मंत्रालय",
+    "categories": [
+      "rural-development",
+      "women-child",
+      "employment",
+      "financial-inclusion"
+    ],
+    "launchYear": 2011,
+    "status": "active",
+    "officialUrl": "https://nrlm.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "dajgua",
+    "name": "धरती आबा जनजातीय ग्राम उत्कर्ष अभियान (DAJGUA)",
+    "aliases": [
+      "PM-JUGA",
+      "Dharti Aaba Abhiyan",
+      "Dharti Aaba Janjatiya Gram Utkarsh Abhiyan (DAJGUA)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "जनजातीय कार्य मंत्रालय",
+    "categories": [
+      "sc-st-obc",
+      "rural-development",
+      "infrastructure"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://tribal.nic.in",
+    "file": "central"
+  },
+  {
+    "id": "digital-india",
+    "name": "डिजिटल इंडिया",
+    "aliases": [
+      "Digital India Programme",
+      "Digital India"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय",
+    "categories": [
+      "infrastructure"
+    ],
+    "launchYear": 2015,
+    "status": "active",
+    "officialUrl": "https://www.digitalindia.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "e-shram",
+    "name": "ई-श्रम (e-Shram)",
+    "aliases": [
+      "eSHRAM",
+      "e-Shram portal",
+      "e-Shram"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "श्रम और रोज़गार मंत्रालय",
+    "categories": [
+      "employment",
+      "social-security"
+    ],
+    "launchYear": 2021,
+    "status": "active",
+    "officialUrl": "https://eshram.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "eklavya-model-residential-schools",
+    "name": "एकलव्य मॉडल आवासीय विद्यालय (EMRS)",
+    "aliases": [
+      "EMRS",
+      "Eklavya Model Residential Schools (EMRS)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "जनजातीय कार्य मंत्रालय",
+    "categories": [
+      "education",
+      "sc-st-obc",
+      "infrastructure"
+    ],
+    "launchYear": 1997,
+    "status": "active",
+    "officialUrl": "https://emrs.tribal.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "esanjeevani",
+    "name": "ई-संजीवनी (eSanjeevani)",
+    "aliases": [
+      "e-Sanjeevani",
+      "eSanjeevani"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण मंत्रालय",
+    "categories": [
+      "healthcare"
+    ],
+    "launchYear": 2019,
+    "status": "active",
+    "officialUrl": "https://esanjeevani.mohfw.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "indira-awaas-yojana",
+    "name": "इंदिरा आवास योजना (IAY)",
+    "aliases": [
+      "IAY",
+      "Indira Awaas Yojana (IAY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "ग्रामीण विकास मंत्रालय",
+    "categories": [
+      "housing",
+      "rural-development"
+    ],
+    "launchYear": 1985,
+    "status": "renamed",
+    "officialUrl": "https://pmayg.nic.in",
+    "file": "central"
+  },
+  {
+    "id": "icds",
+    "name": "एकीकृत बाल विकास सेवाएँ (ICDS)",
+    "aliases": [
+      "ICDS",
+      "Integrated Child Development Services (ICDS)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "महिला एवं बाल विकास मंत्रालय",
+    "categories": [
+      "women-child",
+      "healthcare",
+      "education"
+    ],
+    "launchYear": 1975,
+    "status": "merged",
+    "officialUrl": "https://wcd.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "jal-jeevan-mission",
+    "name": "जल जीवन मिशन (हर घर जल)",
+    "aliases": [
+      "JJM",
+      "Har Ghar Jal",
+      "Jal Jeevan Mission (Har Ghar Jal)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "जल शक्ति मंत्रालय",
+    "categories": [
+      "rural-development",
+      "infrastructure",
+      "healthcare"
+    ],
+    "launchYear": 2019,
+    "status": "active",
+    "officialUrl": "https://jaljeevanmission.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "jssk",
+    "name": "जननी शिशु सुरक्षा कार्यक्रम (JSSK)",
+    "aliases": [
+      "JSSK",
+      "Janani Shishu Suraksha Karyakram (JSSK)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण मंत्रालय",
+    "categories": [
+      "healthcare",
+      "women-child"
+    ],
+    "launchYear": 2011,
+    "status": "active",
+    "officialUrl": "https://nhm.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "janani-suraksha-yojana",
+    "name": "जननी सुरक्षा योजना (JSY)",
+    "aliases": [
+      "JSY",
+      "Janani Suraksha Yojana (JSY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण मंत्रालय",
+    "categories": [
+      "healthcare",
+      "women-child"
+    ],
+    "launchYear": 2005,
+    "status": "active",
+    "officialUrl": "https://nhm.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "kisan-credit-card",
+    "name": "किसान क्रेडिट कार्ड (KCC)",
+    "aliases": [
+      "KCC",
+      "Kisan Credit Card (KCC)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "वित्त मंत्रालय",
+    "categories": [
+      "agriculture",
+      "financial-inclusion"
+    ],
+    "launchYear": 1998,
+    "status": "active",
+    "officialUrl": "https://pmkisan.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "lakhpati-didi",
+    "name": "लखपति दीदी योजना",
+    "aliases": [
+      "Lakhpati Didi",
+      "Lakhpati Didi Scheme"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "ग्रामीण विकास मंत्रालय",
+    "categories": [
+      "women-child",
+      "employment",
+      "rural-development"
+    ],
+    "launchYear": 2023,
+    "status": "active",
+    "officialUrl": "https://nrlm.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "mgnrega",
+    "name": "महात्मा गांधी राष्ट्रीय ग्रामीण रोज़गार गारंटी अधिनियम (मनरेगा)",
+    "aliases": [
+      "MGNREGA",
+      "NREGA",
+      "Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "ग्रामीण विकास मंत्रालय",
+    "categories": [
+      "employment",
+      "rural-development"
+    ],
+    "launchYear": 2006,
+    "status": "replaced",
+    "officialUrl": "https://nrega.nic.in",
+    "file": "central"
+  },
+  {
+    "id": "mahila-samman-savings-certificate",
+    "name": "महिला सम्मान बचत प्रमाणपत्र (MSSC)",
+    "aliases": [
+      "MSSC",
+      "Mahila Samman Savings Certificate (MSSC)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "वित्त मंत्रालय",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 2023,
+    "status": "closed",
+    "officialUrl": "https://www.indiapost.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "mission-indradhanush",
+    "name": "मिशन इंद्रधनुष",
+    "aliases": [
+      "Intensified Mission Indradhanush",
+      "Mission Indradhanush"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण मंत्रालय",
+    "categories": [
+      "healthcare",
+      "women-child"
+    ],
+    "launchYear": 2014,
+    "status": "active",
+    "officialUrl": "https://www.mohfw.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "mission-shakti",
+    "name": "मिशन शक्ति",
+    "aliases": [
+      "Sambal",
+      "Samarthya",
+      "Mission Shakti"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "महिला एवं बाल विकास मंत्रालय",
+    "categories": [
+      "women-child"
+    ],
+    "launchYear": 2022,
+    "status": "active",
+    "officialUrl": "https://missionshakti.wcd.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "namo-drone-didi",
+    "name": "नमो ड्रोन दीदी",
+    "aliases": [
+      "Drone Didi",
+      "Namo Drone Didi"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "कृषि एवं किसान कल्याण मंत्रालय",
+    "categories": [
+      "agriculture",
+      "women-child",
+      "employment"
+    ],
+    "launchYear": 2023,
+    "status": "active",
+    "officialUrl": "https://agriwelfare.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "e-nam",
+    "name": "राष्ट्रीय कृषि बाज़ार (e-NAM)",
+    "aliases": [
+      "eNAM",
+      "National Agriculture Market (e-NAM)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "कृषि एवं किसान कल्याण मंत्रालय",
+    "categories": [
+      "agriculture"
+    ],
+    "launchYear": 2016,
+    "status": "active",
+    "officialUrl": "https://enam.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "naps",
+    "name": "राष्ट्रीय प्रशिक्षुता संवर्धन योजना (NAPS)",
+    "aliases": [
+      "NAPS",
+      "National Apprenticeship Promotion Scheme (NAPS)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "कौशल विकास और उद्यमशीलता मंत्रालय",
+    "categories": [
+      "employment",
+      "education"
+    ],
+    "launchYear": 2016,
+    "status": "active",
+    "officialUrl": "https://www.apprenticeshipindia.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "nfsa",
+    "name": "राष्ट्रीय खाद्य सुरक्षा अधिनियम (NFSA)",
+    "aliases": [
+      "NFSA",
+      "Food Security Act",
+      "National Food Security Act (NFSA)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "उपभोक्ता मामले, खाद्य और सार्वजनिक वितरण मंत्रालय",
+    "categories": [
+      "social-security",
+      "rural-development",
+      "urban-development"
+    ],
+    "launchYear": 2013,
+    "status": "active",
+    "officialUrl": "https://dfpd.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "national-health-mission",
+    "name": "राष्ट्रीय स्वास्थ्य मिशन (NHM)",
+    "aliases": [
+      "NHM",
+      "NRHM",
+      "NUHM",
+      "National Health Mission (NHM)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण मंत्रालय",
+    "categories": [
+      "healthcare",
+      "rural-development",
+      "urban-development"
+    ],
+    "launchYear": 2013,
+    "status": "active",
+    "officialUrl": "https://nhm.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "nipun-bharat",
+    "name": "समझ के साथ पढ़ने और संख्या ज्ञान में दक्षता के लिए राष्ट्रीय पहल (निपुण भारत)",
+    "aliases": [
+      "NIPUN Bharat",
+      "National Initiative for Proficiency in Reading with Understanding and Numeracy (NIPUN Bharat)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "शिक्षा मंत्रालय",
+    "categories": [
+      "education"
+    ],
+    "launchYear": 2021,
+    "status": "active",
+    "officialUrl": "https://education.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "nmms",
+    "name": "राष्ट्रीय साधन-सह-योग्यता छात्रवृत्ति योजना (NMMSS)",
+    "aliases": [
+      "NMMS",
+      "National Means-cum-Merit Scholarship Scheme (NMMSS)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "शिक्षा मंत्रालय",
+    "categories": [
+      "scholarships",
+      "education"
+    ],
+    "launchYear": 2008,
+    "status": "active",
+    "officialUrl": "https://scholarships.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "national-pension-system",
+    "name": "राष्ट्रीय पेंशन प्रणाली (NPS)",
+    "aliases": [
+      "NPS",
+      "National Pension System (NPS)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "वित्त मंत्रालय",
+    "categories": [
+      "social-security",
+      "financial-inclusion",
+      "senior-citizens"
+    ],
+    "launchYear": 2004,
+    "status": "active",
+    "officialUrl": "https://www.npscra.nsdl.co.in",
+    "file": "central"
+  },
+  {
+    "id": "national-social-assistance-programme",
+    "name": "राष्ट्रीय सामाजिक सहायता कार्यक्रम (NSAP)",
+    "aliases": [
+      "NSAP",
+      "National Social Assistance Programme (NSAP)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "ग्रामीण विकास मंत्रालय",
+    "categories": [
+      "social-security",
+      "senior-citizens",
+      "sc-st-obc"
+    ],
+    "launchYear": 1995,
+    "status": "active",
+    "officialUrl": "https://nsap.nic.in",
+    "file": "central"
+  },
+  {
+    "id": "industrial-development-scheme-jk",
+    "name": "जम्मू और कश्मीर के औद्योगिक विकास के लिए नई केंद्रीय क्षेत्र योजना",
+    "aliases": [
+      "J&K Industrial Development Scheme",
+      "New Central Sector Scheme for Industrial Development of Jammu and Kashmir"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "वाणिज्य एवं उद्योग मंत्रालय",
+    "categories": [
+      "msme",
+      "employment"
+    ],
+    "launchYear": 2021,
+    "status": "active",
+    "officialUrl": "https://www.dpiit.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "ni-kshay-poshan-yojana",
+    "name": "निक्षय पोषण योजना",
+    "aliases": [
+      "NPY",
+      "Ni-kshay Poshan Yojana"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण मंत्रालय",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2018,
+    "status": "active",
+    "officialUrl": "https://nikshay.in",
+    "file": "central"
+  },
+  {
+    "id": "nps-vatsalya",
+    "name": "NPS वात्सल्य",
+    "aliases": [
+      "National Pension System Vatsalya",
+      "NPS Vatsalya"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "वित्त मंत्रालय",
+    "categories": [
+      "social-security",
+      "financial-inclusion",
+      "women-child"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://www.npscra.nsdl.co.in",
+    "file": "central"
+  },
+  {
+    "id": "odop",
+    "name": "एक ज़िला एक उत्पाद (ODOP)",
+    "aliases": [
+      "ODOP",
+      "One District One Product (ODOP)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "वाणिज्य एवं उद्योग मंत्रालय",
+    "categories": [
+      "msme",
+      "employment"
+    ],
+    "launchYear": 2018,
+    "status": "active",
+    "officialUrl": "https://dpiit.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "one-nation-one-ration-card",
+    "name": "एक राष्ट्र एक राशन कार्ड (ONORC)",
+    "aliases": [
+      "ONORC",
+      "One Nation One Ration Card",
+      "One Nation One Ration Card (ONORC)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "उपभोक्ता मामले, खाद्य और सार्वजनिक वितरण मंत्रालय",
+    "categories": [
+      "social-security",
+      "financial-inclusion",
+      "rural-development",
+      "urban-development"
+    ],
+    "launchYear": 2019,
+    "status": "active",
+    "officialUrl": "https://dfpd.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pahal-dbtl",
+    "name": "पहल (LPG के लिए प्रत्यक्ष लाभ अंतरण)",
+    "aliases": [
+      "PAHAL",
+      "DBTL",
+      "PAHAL (Direct Benefit Transfer for LPG)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "पेट्रोलियम और प्राकृतिक गैस मंत्रालय",
+    "categories": [
+      "financial-inclusion",
+      "social-security"
+    ],
+    "launchYear": 2015,
+    "status": "active",
+    "officialUrl": "https://mylpg.in",
+    "file": "central"
+  },
+  {
+    "id": "pkvy",
+    "name": "परंपरागत कृषि विकास योजना (PKVY)",
+    "aliases": [
+      "PKVY",
+      "Paramparagat Krishi Vikas Yojana (PKVY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "कृषि एवं किसान कल्याण मंत्रालय",
+    "categories": [
+      "agriculture"
+    ],
+    "launchYear": 2015,
+    "status": "active",
+    "officialUrl": "https://pgsindia-ncof.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-abhim",
+    "name": "प्रधानमंत्री आयुष्मान भारत स्वास्थ्य अवसंरचना मिशन (PM-ABHIM)",
+    "aliases": [
+      "PM-ABHIM",
+      "PM Ayushman Bharat Health Infrastructure Mission (PM-ABHIM)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण मंत्रालय",
+    "categories": [
+      "healthcare",
+      "infrastructure"
+    ],
+    "launchYear": 2021,
+    "status": "active",
+    "officialUrl": "https://nhm.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-e-drive",
+    "name": "प्रधानमंत्री इलेक्ट्रिक ड्राइव रिवॉल्यूशन इन इनोवेटिव व्हीकल एन्हांसमेंट (PM E-DRIVE)",
+    "aliases": [
+      "PM E-DRIVE",
+      "PM Electric Drive Revolution in Innovative Vehicle Enhancement (PM E-DRIVE)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "भारी उद्योग मंत्रालय",
+    "categories": [
+      "infrastructure",
+      "urban-development"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://heavyindustries.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-e-vidya",
+    "name": "PM ई-विद्या",
+    "aliases": [
+      "PM e-Vidya",
+      "PM eVIDYA"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "शिक्षा मंत्रालय",
+    "categories": [
+      "education"
+    ],
+    "launchYear": 2020,
+    "status": "active",
+    "officialUrl": "https://pmevidya.education.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pmfme",
+    "name": "प्रधानमंत्री सूक्ष्म खाद्य प्रसंस्करण उद्यम औपचारिकीकरण योजना (PMFME)",
+    "aliases": [
+      "PMFME",
+      "PM Formalisation of Micro Food Processing Enterprises (PMFME)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "खाद्य प्रसंस्करण उद्योग मंत्रालय",
+    "categories": [
+      "msme",
+      "agriculture",
+      "employment"
+    ],
+    "launchYear": 2020,
+    "status": "active",
+    "officialUrl": "https://pmfme.mofpi.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-internship-scheme",
+    "name": "PM इंटर्नशिप योजना",
+    "aliases": [
+      "PMIS",
+      "PM Internship Scheme"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "कॉर्पोरेट कार्य मंत्रालय",
+    "categories": [
+      "employment",
+      "education"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://pminternship.mca.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-janman",
+    "name": "प्रधानमंत्री जनजाति आदिवासी न्याय महा अभियान (PM-JANMAN)",
+    "aliases": [
+      "PM-JANMAN",
+      "PM Janjati Adivasi Nyaya Maha Abhiyan (PM-JANMAN)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "जनजातीय कार्य मंत्रालय",
+    "categories": [
+      "sc-st-obc",
+      "housing",
+      "infrastructure",
+      "healthcare"
+    ],
+    "launchYear": 2023,
+    "status": "active",
+    "officialUrl": "https://tribal.nic.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-poshan",
+    "name": "PM पोषण (प्रधानमंत्री पोषण शक्ति निर्माण)",
+    "aliases": [
+      "PM POSHAN",
+      "Mid-Day Meal Scheme",
+      "MDM",
+      "PM POSHAN (Pradhan Mantri Poshan Shakti Nirman)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "शिक्षा मंत्रालय",
+    "categories": [
+      "education",
+      "healthcare",
+      "women-child"
+    ],
+    "launchYear": 1995,
+    "status": "active",
+    "officialUrl": "https://education.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-shri",
+    "name": "पीएम स्कूल्स फ़ॉर राइज़िंग इंडिया (PM SHRI)",
+    "aliases": [
+      "PM SHRI",
+      "PM Schools for Rising India (PM SHRI)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "शिक्षा मंत्रालय",
+    "categories": [
+      "education",
+      "infrastructure"
+    ],
+    "launchYear": 2022,
+    "status": "active",
+    "officialUrl": "https://pmshree.education.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-svanidhi",
+    "name": "प्रधानमंत्री स्ट्रीट वेंडर्स आत्मनिर्भर निधि (PM-SVANidhi)",
+    "aliases": [
+      "PM-SVANidhi",
+      "SVANidhi",
+      "PM Street Vendor's AtmaNirbhar Nidhi (PM-SVANidhi)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "आवासन और शहरी कार्य मंत्रालय",
+    "categories": [
+      "msme",
+      "urban-development",
+      "financial-inclusion"
+    ],
+    "launchYear": 2020,
+    "status": "active",
+    "officialUrl": "https://pmsvanidhi.mohua.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-surya-ghar",
+    "name": "PM सूर्य घर: मुफ्त बिजली योजना",
+    "aliases": [
+      "PM Surya Ghar",
+      "Muft Bijli Yojana",
+      "PM Surya Ghar: Muft Bijli Yojana"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "नवीन और नवीकरणीय ऊर्जा मंत्रालय",
+    "categories": [
+      "infrastructure",
+      "urban-development",
+      "rural-development"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://pmsuryaghar.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-vikas",
+    "name": "प्रधानमंत्री विरासत का संवर्धन (PM VIKAS)",
+    "aliases": [
+      "PM VIKAS",
+      "PM Virasat Ka Samvardhan (PM VIKAS)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "अल्पसंख्यक कार्य मंत्रालय",
+    "categories": [
+      "msme",
+      "employment",
+      "education"
+    ],
+    "launchYear": 2023,
+    "status": "active",
+    "officialUrl": "https://minorityaffairs.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-vishwakarma",
+    "name": "PM विश्वकर्मा",
+    "aliases": [
+      "PM Vishwakarma Yojana",
+      "PM Vishwakarma"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "सूक्ष्म, लघु और मध्यम उद्यम मंत्रालय",
+    "categories": [
+      "msme",
+      "employment",
+      "sc-st-obc"
+    ],
+    "launchYear": 2023,
+    "status": "active",
+    "officialUrl": "https://pmvishwakarma.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-wani",
+    "name": "PM वाई-फ़ाई एक्सेस नेटवर्क इंटरफ़ेस (PM-WANI)",
+    "aliases": [
+      "PM-WANI",
+      "PM Wi-Fi Access Network Interface (PM-WANI)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "संचार मंत्रालय",
+    "categories": [
+      "infrastructure"
+    ],
+    "launchYear": 2020,
+    "status": "active",
+    "officialUrl": "https://pmwani.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-yasasvi",
+    "name": "PM यशस्वी",
+    "aliases": [
+      "PM YASASVI Scholarship",
+      "PM YASASVI"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "सामाजिक न्याय और अधिकारिता मंत्रालय",
+    "categories": [
+      "scholarships",
+      "education",
+      "sc-st-obc"
+    ],
+    "launchYear": 2021,
+    "status": "active",
+    "officialUrl": "https://scholarships.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-daksh",
+    "name": "PM-दक्ष",
+    "aliases": [
+      "PM DAKSH",
+      "PM-DAKSH"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "सामाजिक न्याय और अधिकारिता मंत्रालय",
+    "categories": [
+      "employment",
+      "sc-st-obc"
+    ],
+    "launchYear": 2021,
+    "status": "active",
+    "officialUrl": "https://pmdaksh.dosje.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-ebus-sewa",
+    "name": "PM-ई-बस सेवा",
+    "aliases": [
+      "PM eBus Sewa",
+      "PM-eBus Sewa"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "आवासन और शहरी कार्य मंत्रालय",
+    "categories": [
+      "infrastructure",
+      "urban-development"
+    ],
+    "launchYear": 2023,
+    "status": "active",
+    "officialUrl": "https://mohua.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-kusum",
+    "name": "PM-कुसुम",
+    "aliases": [
+      "Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan",
+      "PM-KUSUM"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "नवीन और नवीकरणीय ऊर्जा मंत्रालय",
+    "categories": [
+      "agriculture",
+      "infrastructure",
+      "rural-development"
+    ],
+    "launchYear": 2019,
+    "status": "active",
+    "officialUrl": "https://pmkusum.mnre.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-vidyalaxmi",
+    "name": "PM-विद्यालक्ष्मी",
+    "aliases": [
+      "PM Vidyalakshmi",
+      "PM-Vidyalaxmi"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "शिक्षा मंत्रालय",
+    "categories": [
+      "education",
+      "financial-inclusion",
+      "scholarships"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://pmvidyalaxmi.co.in",
+    "file": "central"
+  },
+  {
+    "id": "poshan-abhiyaan",
+    "name": "पोषण अभियान",
+    "aliases": [
+      "National Nutrition Mission",
+      "POSHAN Abhiyaan"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "महिला एवं बाल विकास मंत्रालय",
+    "categories": [
+      "women-child",
+      "healthcare"
+    ],
+    "launchYear": 2018,
+    "status": "merged",
+    "officialUrl": "https://poshantracker.in",
+    "file": "central"
+  },
+  {
+    "id": "post-matric-scholarship-sc",
+    "name": "अनुसूचित जाति के लिए पोस्ट मैट्रिक छात्रवृत्ति",
+    "aliases": [
+      "PMS-SC",
+      "Post Matric Scholarship for Scheduled Castes"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "सामाजिक न्याय और अधिकारिता मंत्रालय",
+    "categories": [
+      "scholarships",
+      "education",
+      "sc-st-obc"
+    ],
+    "launchYear": 1944,
+    "status": "active",
+    "officialUrl": "https://scholarships.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-aasha",
+    "name": "प्रधानमंत्री अन्नदाता आय संरक्षण अभियान (PM-AASHA)",
+    "aliases": [
+      "PM-AASHA",
+      "Pradhan Mantri Annadata Aay SanraksHan Abhiyan (PM-AASHA)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "कृषि एवं किसान कल्याण मंत्रालय",
+    "categories": [
+      "agriculture",
+      "financial-inclusion"
+    ],
+    "launchYear": 2018,
+    "status": "active",
+    "officialUrl": "https://agriwelfare.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-ajay",
+    "name": "प्रधानमंत्री अनुसूचित जाति अभ्युदय योजना (PM-AJAY)",
+    "aliases": [
+      "PM-AJAY",
+      "Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "सामाजिक न्याय और अधिकारिता मंत्रालय",
+    "categories": [
+      "sc-st-obc",
+      "rural-development",
+      "employment"
+    ],
+    "launchYear": 2021,
+    "status": "active",
+    "officialUrl": "https://socialjustice.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pmay-gramin",
+    "name": "प्रधानमंत्री आवास योजना – ग्रामीण (PMAY-G)",
+    "aliases": [
+      "PMAY-G",
+      "PMAY Gramin",
+      "Pradhan Mantri Awas Yojana – Gramin (PMAY-G)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "ग्रामीण विकास मंत्रालय",
+    "categories": [
+      "housing",
+      "rural-development"
+    ],
+    "launchYear": 2016,
+    "status": "active",
+    "officialUrl": "https://pmayg.nic.in",
+    "file": "central"
+  },
+  {
+    "id": "pmay-urban",
+    "name": "प्रधानमंत्री आवास योजना – शहरी (PMAY-U)",
+    "aliases": [
+      "PMAY-U",
+      "PMAY Urban",
+      "Housing for All Urban",
+      "Pradhan Mantri Awas Yojana – Urban (PMAY-U)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "आवासन और शहरी कार्य मंत्रालय",
+    "categories": [
+      "housing",
+      "urban-development"
+    ],
+    "launchYear": 2015,
+    "status": "replaced",
+    "officialUrl": "https://pmay-urban.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pmay-urban-2",
+    "name": "प्रधानमंत्री आवास योजना – शहरी 2.0 (PMAY-U 2.0)",
+    "aliases": [
+      "PMAY-U 2.0",
+      "PMAY Urban 2.0",
+      "Pradhan Mantri Awas Yojana – Urban 2.0 (PMAY-U 2.0)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "आवासन और शहरी कार्य मंत्रालय",
+    "categories": [
+      "housing",
+      "urban-development"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://pmay-urban.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pmbjp",
+    "name": "प्रधानमंत्री भारतीय जनौषधि परियोजना (PMBJP)",
+    "aliases": [
+      "Jan Aushadhi",
+      "PMBJP",
+      "Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "रसायन और उर्वरक मंत्रालय",
+    "categories": [
+      "healthcare"
+    ],
+    "launchYear": 2008,
+    "status": "active",
+    "officialUrl": "https://janaushadhi.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-dhan-dhaanya",
+    "name": "प्रधानमंत्री धन-धान्य कृषि योजना",
+    "aliases": [
+      "PM-DDKY",
+      "PM Dhan Dhaanya",
+      "Pradhan Mantri Dhan-Dhaanya Krishi Yojana"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "कृषि एवं किसान कल्याण मंत्रालय",
+    "categories": [
+      "agriculture",
+      "rural-development"
+    ],
+    "launchYear": 2025,
+    "status": "active",
+    "officialUrl": "https://agriwelfare.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pmfby",
+    "name": "प्रधानमंत्री फसल बीमा योजना (PMFBY)",
+    "aliases": [
+      "PMFBY",
+      "Pradhan Mantri Fasal Bima Yojana (PMFBY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "कृषि एवं किसान कल्याण मंत्रालय",
+    "categories": [
+      "agriculture",
+      "financial-inclusion"
+    ],
+    "launchYear": 2016,
+    "status": "active",
+    "officialUrl": "https://pmfby.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-garib-kalyan-anna-yojana",
+    "name": "प्रधानमंत्री गरीब कल्याण अन्न योजना (PMGKAY)",
+    "aliases": [
+      "PMGKAY",
+      "Garib Kalyan Anna Yojana",
+      "Pradhan Mantri Garib Kalyan Anna Yojana (PMGKAY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "उपभोक्ता मामले, खाद्य और सार्वजनिक वितरण मंत्रालय",
+    "categories": [
+      "social-security",
+      "financial-inclusion"
+    ],
+    "launchYear": 2020,
+    "status": "active",
+    "officialUrl": "https://dfpd.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pmgsy",
+    "name": "प्रधानमंत्री ग्राम सड़क योजना (PMGSY)",
+    "aliases": [
+      "PMGSY",
+      "Pradhan Mantri Gram Sadak Yojana (PMGSY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "ग्रामीण विकास मंत्रालय",
+    "categories": [
+      "rural-development",
+      "infrastructure"
+    ],
+    "launchYear": 2000,
+    "status": "active",
+    "officialUrl": "https://pmgsy.nic.in",
+    "file": "central"
+  },
+  {
+    "id": "pmjdy",
+    "name": "प्रधानमंत्री जन धन योजना (PMJDY)",
+    "aliases": [
+      "PMJDY",
+      "Jan Dhan Yojana",
+      "Pradhan Mantri Jan Dhan Yojana (PMJDY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "वित्त मंत्रालय",
+    "categories": [
+      "financial-inclusion"
+    ],
+    "launchYear": 2014,
+    "status": "active",
+    "officialUrl": "https://pmjdy.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pmjjby",
+    "name": "प्रधानमंत्री जीवन ज्योति बीमा योजना (PMJJBY)",
+    "aliases": [
+      "PMJJBY",
+      "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "वित्त मंत्रालय",
+    "categories": [
+      "social-security",
+      "financial-inclusion"
+    ],
+    "launchYear": 2015,
+    "status": "active",
+    "officialUrl": "https://jansuraksha.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pmkvy",
+    "name": "प्रधानमंत्री कौशल विकास योजना (PMKVY)",
+    "aliases": [
+      "PMKVY",
+      "Skill India",
+      "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "कौशल विकास और उद्यमशीलता मंत्रालय",
+    "categories": [
+      "employment",
+      "education"
+    ],
+    "launchYear": 2015,
+    "status": "active",
+    "officialUrl": "https://www.pmkvyofficial.org",
+    "file": "central"
+  },
+  {
+    "id": "pm-kmy",
+    "name": "प्रधानमंत्री किसान मानधन योजना (PM-KMY)",
+    "aliases": [
+      "PM-KMY",
+      "Kisan Maandhan",
+      "Pradhan Mantri Kisan Maandhan Yojana (PM-KMY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "कृषि एवं किसान कल्याण मंत्रालय",
+    "categories": [
+      "agriculture",
+      "senior-citizens",
+      "social-security"
+    ],
+    "launchYear": 2019,
+    "status": "active",
+    "officialUrl": "https://maandhan.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-kisan",
+    "name": "प्रधानमंत्री किसान सम्मान निधि (PM-KISAN)",
+    "aliases": [
+      "PM-KISAN",
+      "PMKisan",
+      "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "कृषि एवं किसान कल्याण मंत्रालय",
+    "categories": [
+      "agriculture",
+      "financial-inclusion"
+    ],
+    "launchYear": 2019,
+    "status": "active",
+    "officialUrl": "https://pmkisan.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pmksy",
+    "name": "प्रधानमंत्री कृषि सिंचाई योजना (PMKSY)",
+    "aliases": [
+      "PMKSY",
+      "Per Drop More Crop",
+      "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "कृषि एवं किसान कल्याण मंत्रालय",
+    "categories": [
+      "agriculture",
+      "rural-development",
+      "infrastructure"
+    ],
+    "launchYear": 2015,
+    "status": "active",
+    "officialUrl": "https://pmksy.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pmmvy",
+    "name": "प्रधानमंत्री मातृ वंदना योजना (PMMVY)",
+    "aliases": [
+      "PMMVY",
+      "Matru Vandana Yojana",
+      "Pradhan Mantri Matru Vandana Yojana (PMMVY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "महिला एवं बाल विकास मंत्रालय",
+    "categories": [
+      "women-child",
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2017,
+    "status": "active",
+    "officialUrl": "https://pmmvy.wcd.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pmmsy",
+    "name": "प्रधानमंत्री मत्स्य संपदा योजना (PMMSY)",
+    "aliases": [
+      "PMMSY",
+      "Pradhan Mantri Matsya Sampada Yojana (PMMSY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "मत्स्यपालन, पशुपालन और डेयरी मंत्रालय",
+    "categories": [
+      "agriculture",
+      "employment"
+    ],
+    "launchYear": 2020,
+    "status": "active",
+    "officialUrl": "https://pmmsy.dof.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-mudra-yojana",
+    "name": "प्रधानमंत्री मुद्रा योजना (PMMY)",
+    "aliases": [
+      "PMMY",
+      "MUDRA",
+      "Pradhan Mantri MUDRA Yojana (PMMY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "वित्त मंत्रालय",
+    "categories": [
+      "msme",
+      "financial-inclusion",
+      "employment"
+    ],
+    "launchYear": 2015,
+    "status": "active",
+    "officialUrl": "https://www.mudra.org.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-national-dialysis",
+    "name": "प्रधानमंत्री राष्ट्रीय डायलिसिस कार्यक्रम",
+    "aliases": [
+      "PMNDP",
+      "Pradhan Mantri National Dialysis Programme"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण मंत्रालय",
+    "categories": [
+      "healthcare"
+    ],
+    "launchYear": 2016,
+    "status": "active",
+    "officialUrl": "https://nhm.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-sym",
+    "name": "प्रधानमंत्री श्रम योगी मान-धन (PM-SYM)",
+    "aliases": [
+      "PM-SYM",
+      "Pradhan Mantri Shram Yogi Maan-dhan (PM-SYM)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "श्रम और रोज़गार मंत्रालय",
+    "categories": [
+      "social-security",
+      "employment",
+      "senior-citizens"
+    ],
+    "launchYear": 2019,
+    "status": "active",
+    "officialUrl": "https://maandhan.in",
+    "file": "central"
+  },
+  {
+    "id": "pmsby",
+    "name": "प्रधानमंत्री सुरक्षा बीमा योजना (PMSBY)",
+    "aliases": [
+      "PMSBY",
+      "Pradhan Mantri Suraksha Bima Yojana (PMSBY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "वित्त मंत्रालय",
+    "categories": [
+      "social-security",
+      "financial-inclusion"
+    ],
+    "launchYear": 2015,
+    "status": "active",
+    "officialUrl": "https://jansuraksha.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-usha",
+    "name": "प्रधानमंत्री उच्चतर शिक्षा अभियान (PM-USHA)",
+    "aliases": [
+      "PM-USHA",
+      "RUSA 2.0",
+      "Pradhan Mantri Uchchatar Shiksha Abhiyan (PM-USHA)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "शिक्षा मंत्रालय",
+    "categories": [
+      "education",
+      "infrastructure"
+    ],
+    "launchYear": 2023,
+    "status": "active",
+    "officialUrl": "https://education.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pmuy",
+    "name": "प्रधानमंत्री उज्ज्वला योजना (PMUY)",
+    "aliases": [
+      "PMUY",
+      "Ujjwala Yojana",
+      "Pradhan Mantri Ujjwala Yojana (PMUY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "पेट्रोलियम और प्राकृतिक गैस मंत्रालय",
+    "categories": [
+      "women-child",
+      "social-security"
+    ],
+    "launchYear": 2016,
+    "status": "active",
+    "officialUrl": "https://pmuy.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pmvvy",
+    "name": "प्रधानमंत्री वय वंदना योजना (PMVVY)",
+    "aliases": [
+      "PMVVY",
+      "Pradhan Mantri Vaya Vandana Yojana (PMVVY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "वित्त मंत्रालय",
+    "categories": [
+      "social-security",
+      "senior-citizens"
+    ],
+    "launchYear": 2017,
+    "status": "closed",
+    "officialUrl": "https://licindia.in",
+    "file": "central"
+  },
+  {
+    "id": "pm-vbry",
+    "name": "प्रधानमंत्री विकसित भारत रोज़गार योजना (PM-VBRY)",
+    "aliases": [
+      "PM-VBRY",
+      "Employment Linked Incentive",
+      "ELI Scheme",
+      "Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "श्रम और रोज़गार मंत्रालय",
+    "categories": [
+      "employment"
+    ],
+    "launchYear": 2025,
+    "status": "active",
+    "officialUrl": "https://labour.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pmdp-jk",
+    "name": "जम्मू और कश्मीर के लिए प्रधानमंत्री विकास पैकेज",
+    "aliases": [
+      "PMDP J&K",
+      "Prime Minister's Development Package for Jammu and Kashmir"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "गृह मंत्रालय",
+    "categories": [
+      "infrastructure",
+      "rural-development"
+    ],
+    "launchYear": 2015,
+    "status": "active",
+    "officialUrl": "https://mha.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "pmegp",
+    "name": "प्रधानमंत्री रोज़गार सृजन कार्यक्रम (PMEGP)",
+    "aliases": [
+      "PMEGP",
+      "Prime Minister's Employment Generation Programme (PMEGP)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "सूक्ष्म, लघु और मध्यम उद्यम मंत्रालय",
+    "categories": [
+      "msme",
+      "employment"
+    ],
+    "launchYear": 2008,
+    "status": "active",
+    "officialUrl": "https://www.kviconline.gov.in/pmegpeportal",
+    "file": "central"
+  },
+  {
+    "id": "ppf",
+    "name": "लोक भविष्य निधि (PPF)",
+    "aliases": [
+      "PPF",
+      "Public Provident Fund (PPF)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "वित्त मंत्रालय",
+    "categories": [
+      "financial-inclusion",
+      "social-security"
+    ],
+    "launchYear": 1968,
+    "status": "active",
+    "officialUrl": "https://www.indiapost.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "rashtriya-gokul-mission",
+    "name": "राष्ट्रीय गोकुल मिशन (RGM)",
+    "aliases": [
+      "RGM",
+      "Rashtriya Gokul Mission (RGM)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "मत्स्यपालन, पशुपालन और डेयरी मंत्रालय",
+    "categories": [
+      "agriculture",
+      "rural-development"
+    ],
+    "launchYear": 2014,
+    "status": "active",
+    "officialUrl": "https://dahd.nic.in",
+    "file": "central"
+  },
+  {
+    "id": "rashtriya-gram-swaraj-abhiyan",
+    "name": "राष्ट्रीय ग्राम स्वराज अभियान (RGSA)",
+    "aliases": [
+      "RGSA",
+      "Rashtriya Gram Swaraj Abhiyan (RGSA)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "पंचायती राज मंत्रालय",
+    "categories": [
+      "rural-development"
+    ],
+    "launchYear": 2018,
+    "status": "active",
+    "officialUrl": "https://panchayat.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "rkvy",
+    "name": "राष्ट्रीय कृषि विकास योजना (RKVY)",
+    "aliases": [
+      "RKVY",
+      "PM-RKVY",
+      "Rashtriya Krishi Vikas Yojana (RKVY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "कृषि एवं किसान कल्याण मंत्रालय",
+    "categories": [
+      "agriculture"
+    ],
+    "launchYear": 2007,
+    "status": "active",
+    "officialUrl": "https://rkvy.nic.in",
+    "file": "central"
+  },
+  {
+    "id": "rashtriya-swasthya-bima-yojana",
+    "name": "राष्ट्रीय स्वास्थ्य बीमा योजना (RSBY)",
+    "aliases": [
+      "RSBY",
+      "Rashtriya Swasthya Bima Yojana (RSBY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "श्रम और रोज़गार मंत्रालय",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2008,
+    "status": "merged",
+    "officialUrl": "https://pmjay.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "rashtriya-vayoshri-yojana",
+    "name": "राष्ट्रीय वयोश्री योजना (RVY)",
+    "aliases": [
+      "RVY",
+      "Rashtriya Vayoshri Yojana (RVY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "सामाजिक न्याय और अधिकारिता मंत्रालय",
+    "categories": [
+      "senior-citizens",
+      "social-security"
+    ],
+    "launchYear": 2017,
+    "status": "active",
+    "officialUrl": "https://socialjustice.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "rdss",
+    "name": "संशोधित वितरण क्षेत्र योजना (RDSS)",
+    "aliases": [
+      "RDSS",
+      "Revamped Distribution Sector Scheme (RDSS)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "विद्युत मंत्रालय",
+    "categories": [
+      "infrastructure"
+    ],
+    "launchYear": 2021,
+    "status": "active",
+    "officialUrl": "https://powermin.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "poshan-2",
+    "name": "सक्षम आंगनवाड़ी और पोषण 2.0",
+    "aliases": [
+      "Poshan 2.0",
+      "Saksham Anganwadi and Poshan 2.0"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "महिला एवं बाल विकास मंत्रालय",
+    "categories": [
+      "women-child",
+      "healthcare"
+    ],
+    "launchYear": 2021,
+    "status": "active",
+    "officialUrl": "https://poshantracker.in",
+    "file": "central"
+  },
+  {
+    "id": "samagra-shiksha",
+    "name": "समग्र शिक्षा",
+    "aliases": [
+      "Samagra Shiksha Abhiyan",
+      "SSA",
+      "Samagra Shiksha"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "शिक्षा मंत्रालय",
+    "categories": [
+      "education"
+    ],
+    "launchYear": 2018,
+    "status": "active",
+    "officialUrl": "https://samagrashiksha.education.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "sarva-shiksha-abhiyan",
+    "name": "सर्व शिक्षा अभियान (SSA)",
+    "aliases": [
+      "SSA",
+      "Sarva Shiksha Abhiyan (SSA)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "शिक्षा मंत्रालय",
+    "categories": [
+      "education"
+    ],
+    "launchYear": 2001,
+    "status": "merged",
+    "officialUrl": "https://samagra.education.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "saubhagya",
+    "name": "सौभाग्य (प्रधानमंत्री सहज बिजली हर घर योजना)",
+    "aliases": [
+      "SAUBHAGYA",
+      "Saubhagya (Pradhan Mantri Sahaj Bijli Har Ghar Yojana)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "विद्युत मंत्रालय",
+    "categories": [
+      "infrastructure",
+      "rural-development"
+    ],
+    "launchYear": 2017,
+    "status": "closed",
+    "officialUrl": "https://saubhagya.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "scss",
+    "name": "वरिष्ठ नागरिक बचत योजना (SCSS)",
+    "aliases": [
+      "SCSS",
+      "Senior Citizens' Savings Scheme (SCSS)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "वित्त मंत्रालय",
+    "categories": [
+      "senior-citizens",
+      "social-security",
+      "financial-inclusion"
+    ],
+    "launchYear": 2004,
+    "status": "active",
+    "officialUrl": "https://www.indiapost.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "smart-cities-mission",
+    "name": "स्मार्ट सिटी मिशन",
+    "aliases": [
+      "SCM",
+      "Smart Cities Mission"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "आवासन और शहरी कार्य मंत्रालय",
+    "categories": [
+      "urban-development",
+      "infrastructure"
+    ],
+    "launchYear": 2015,
+    "status": "closed",
+    "officialUrl": "https://smartcities.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "soil-health-card",
+    "name": "मृदा स्वास्थ्य कार्ड योजना",
+    "aliases": [
+      "SHC",
+      "Soil Health Card Scheme"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "कृषि एवं किसान कल्याण मंत्रालय",
+    "categories": [
+      "agriculture"
+    ],
+    "launchYear": 2015,
+    "status": "active",
+    "officialUrl": "https://soilhealth.dac.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "stand-up-india",
+    "name": "स्टैंड अप इंडिया",
+    "aliases": [
+      "StandUp India",
+      "Stand-Up India Scheme",
+      "Stand Up India"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "वित्त मंत्रालय",
+    "categories": [
+      "msme",
+      "financial-inclusion",
+      "sc-st-obc"
+    ],
+    "launchYear": 2016,
+    "status": "active",
+    "officialUrl": "https://www.standupmitra.in",
+    "file": "central"
+  },
+  {
+    "id": "startup-india",
+    "name": "स्टार्टअप इंडिया",
+    "aliases": [
+      "Startup India Initiative",
+      "Startup India"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "वाणिज्य एवं उद्योग मंत्रालय",
+    "categories": [
+      "msme",
+      "employment"
+    ],
+    "launchYear": 2016,
+    "status": "active",
+    "officialUrl": "https://www.startupindia.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "sukanya-samriddhi",
+    "name": "सुकन्या समृद्धि योजना (SSY)",
+    "aliases": [
+      "SSY",
+      "Sukanya Samriddhi Yojana (SSY)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "वित्त मंत्रालय",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 2015,
+    "status": "active",
+    "officialUrl": "https://www.indiapost.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "svamitva",
+    "name": "स्वामित्व योजना",
+    "aliases": [
+      "SVAMITVA",
+      "SVAMITVA Scheme"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "पंचायती राज मंत्रालय",
+    "categories": [
+      "rural-development"
+    ],
+    "launchYear": 2020,
+    "status": "active",
+    "officialUrl": "https://svamitva.nic.in",
+    "file": "central"
+  },
+  {
+    "id": "swachh-bharat-mission-gramin",
+    "name": "स्वच्छ भारत मिशन – ग्रामीण (SBM-G)",
+    "aliases": [
+      "SBM-G",
+      "Swachh Bharat Mission – Gramin (SBM-G)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "जल शक्ति मंत्रालय",
+    "categories": [
+      "rural-development",
+      "healthcare"
+    ],
+    "launchYear": 2014,
+    "status": "active",
+    "officialUrl": "https://swachhbharatmission.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "swachh-bharat-mission-urban-2",
+    "name": "स्वच्छ भारत मिशन – शहरी 2.0 (SBM-U 2.0)",
+    "aliases": [
+      "SBM-U 2.0",
+      "Swachh Bharat Mission – Urban 2.0 (SBM-U 2.0)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "आवासन और शहरी कार्य मंत्रालय",
+    "categories": [
+      "urban-development",
+      "infrastructure"
+    ],
+    "launchYear": 2021,
+    "status": "active",
+    "officialUrl": "https://sbmurban.org",
+    "file": "central"
+  },
+  {
+    "id": "unified-pension-scheme",
+    "name": "एकीकृत पेंशन योजना (UPS)",
+    "aliases": [
+      "UPS",
+      "Unified Pension Scheme (UPS)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "वित्त मंत्रालय",
+    "categories": [
+      "social-security",
+      "senior-citizens"
+    ],
+    "launchYear": 2025,
+    "status": "active",
+    "officialUrl": "https://www.npscra.nsdl.co.in",
+    "file": "central"
+  },
+  {
+    "id": "vibrant-villages-programme",
+    "name": "वाइब्रेंट विलेज कार्यक्रम (VVP)",
+    "aliases": [
+      "VVP",
+      "Vibrant Villages Programme (VVP)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "गृह मंत्रालय",
+    "categories": [
+      "rural-development",
+      "infrastructure"
+    ],
+    "launchYear": 2023,
+    "status": "active",
+    "officialUrl": "https://mha.gov.in",
+    "file": "central"
+  },
+  {
+    "id": "vb-g-ram-g",
+    "name": "विकसित भारत – रोज़गार और आजीविका गारंटी मिशन (ग्रामीण) (VB-G RAM G)",
+    "aliases": [
+      "VB-G RAM G",
+      "VB-GRAM",
+      "G RAM G",
+      "Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin) (VB-G RAM G)"
+    ],
+    "scope": "central",
+    "government": "भारत सरकार",
+    "ministry": "ग्रामीण विकास मंत्रालय",
+    "categories": [
+      "employment",
+      "rural-development"
+    ],
+    "launchYear": 2026,
+    "status": "active",
+    "officialUrl": "https://nrega.nic.in",
+    "file": "central"
+  },
+  {
+    "id": "ap-annadata-sukhibhava",
+    "name": "अन्नदाता सुखीभव",
+    "aliases": [
+      "Annadata Sukhibhava PM-KISAN",
+      "Annadata Sukhibhava"
+    ],
+    "scope": "state",
+    "stateId": "AP",
+    "government": "आंध्र प्रदेश सरकार",
+    "ministry": "कृषि विभाग, आंध्र प्रदेश",
+    "categories": [
+      "agriculture",
+      "financial-inclusion"
+    ],
+    "launchYear": 2025,
+    "status": "active",
+    "officialUrl": "https://www.ap.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "ap-deepam-2",
+    "name": "दीपम 2.0",
+    "aliases": [
+      "Deepam Scheme",
+      "Free LPG cylinders AP",
+      "Deepam 2.0"
+    ],
+    "scope": "state",
+    "stateId": "AP",
+    "government": "आंध्र प्रदेश सरकार",
+    "ministry": "नागरिक आपूर्ति विभाग, आंध्र प्रदेश",
+    "categories": [
+      "social-security",
+      "women-child"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://www.ap.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "ap-ntr-bharosa-pension",
+    "name": "NTR भरोसा पेंशन",
+    "aliases": [
+      "NTR Bharosa",
+      "YSR Pension Kanuka",
+      "NTR Bharosa Pensions"
+    ],
+    "scope": "state",
+    "stateId": "AP",
+    "government": "आंध्र प्रदेश सरकार",
+    "ministry": "ग्रामीण विकास विभाग (SERP), आंध्र प्रदेश",
+    "categories": [
+      "social-security",
+      "senior-citizens"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://www.ap.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "ap-stree-shakti",
+    "name": "स्त्री शक्ति (महिलाओं के लिए मुफ्त बस यात्रा)",
+    "aliases": [
+      "AP Free Bus Scheme",
+      "Stree Shakti (Free Bus Travel for Women)"
+    ],
+    "scope": "state",
+    "stateId": "AP",
+    "government": "आंध्र प्रदेश सरकार",
+    "ministry": "परिवहन विभाग, आंध्र प्रदेश",
+    "categories": [
+      "women-child",
+      "infrastructure"
+    ],
+    "launchYear": 2025,
+    "status": "active",
+    "officialUrl": "https://www.ap.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "ap-talliki-vandanam",
+    "name": "तल्लिकी वंदनम",
+    "aliases": [
+      "Thalliki Vandanam",
+      "Talliki Vandanam"
+    ],
+    "scope": "state",
+    "stateId": "AP",
+    "government": "आंध्र प्रदेश सरकार",
+    "ministry": "स्कूल शिक्षा विभाग, आंध्र प्रदेश",
+    "categories": [
+      "education",
+      "women-child"
+    ],
+    "launchYear": 2025,
+    "status": "active",
+    "officialUrl": "https://www.ap.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "ar-cm-arogya-arunachal",
+    "name": "मुख्यमंत्री आरोग्य अरुणाचल योजना (CMAAY)",
+    "aliases": [
+      "CMAAY",
+      "Chief Minister Arogya Arunachal Yojana (CMAAY)"
+    ],
+    "scope": "state",
+    "stateId": "AR",
+    "government": "अरुणाचल प्रदेश सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण विभाग, अरुणाचल प्रदेश",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2018,
+    "status": "active",
+    "officialUrl": "https://arunachalpradesh.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "as-orunodoi",
+    "name": "अरुणोदय (Orunodoi)",
+    "aliases": [
+      "Orunodoi 3.0",
+      "Orunodoi"
+    ],
+    "scope": "state",
+    "stateId": "AS",
+    "government": "असम सरकार",
+    "ministry": "वित्त विभाग, असम",
+    "categories": [
+      "women-child",
+      "social-security",
+      "financial-inclusion"
+    ],
+    "launchYear": 2020,
+    "status": "active",
+    "officialUrl": "https://orunodoi.assam.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "br-jeevika",
+    "name": "बिहार ग्रामीण जीविकोपार्जन प्रोत्साहन समिति (जीविका)",
+    "aliases": [
+      "JEEViKA",
+      "Bihar Jeevika",
+      "Bihar Rural Livelihoods Promotion Society (JEEViKA)"
+    ],
+    "scope": "state",
+    "stateId": "BR",
+    "government": "बिहार सरकार",
+    "ministry": "ग्रामीण विकास विभाग, बिहार",
+    "categories": [
+      "rural-development",
+      "women-child",
+      "employment"
+    ],
+    "launchYear": 2006,
+    "status": "active",
+    "officialUrl": "https://state.bihar.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "br-student-credit-card",
+    "name": "बिहार स्टूडेंट क्रेडिट कार्ड योजना",
+    "aliases": [
+      "BSCC",
+      "Bihar Student Credit Card Scheme"
+    ],
+    "scope": "state",
+    "stateId": "BR",
+    "government": "बिहार सरकार",
+    "ministry": "शिक्षा विभाग, बिहार",
+    "categories": [
+      "education",
+      "scholarships",
+      "financial-inclusion"
+    ],
+    "launchYear": 2016,
+    "status": "active",
+    "officialUrl": "https://state.bihar.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "br-balika-cycle",
+    "name": "मुख्यमंत्री बालिका साइकिल योजना",
+    "aliases": [
+      "Balika Cycle Yojana",
+      "Mukhyamantri Balika Cycle Yojana"
+    ],
+    "scope": "state",
+    "stateId": "BR",
+    "government": "बिहार सरकार",
+    "ministry": "शिक्षा विभाग, बिहार",
+    "categories": [
+      "education",
+      "women-child"
+    ],
+    "launchYear": 2007,
+    "status": "active",
+    "officialUrl": "https://state.bihar.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "br-kanya-utthan",
+    "name": "मुख्यमंत्री कन्या उत्थान योजना",
+    "aliases": [
+      "Kanya Utthan Yojana",
+      "Mukhyamantri Kanya Utthan Yojana"
+    ],
+    "scope": "state",
+    "stateId": "BR",
+    "government": "बिहार सरकार",
+    "ministry": "समाज कल्याण विभाग, बिहार",
+    "categories": [
+      "women-child",
+      "education",
+      "scholarships"
+    ],
+    "launchYear": 2018,
+    "status": "active",
+    "officialUrl": "https://state.bihar.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "br-mahila-rozgar",
+    "name": "मुख्यमंत्री महिला रोज़गार योजना",
+    "aliases": [
+      "MMRY Bihar",
+      "Mukhyamantri Mahila Rozgar Yojana"
+    ],
+    "scope": "state",
+    "stateId": "BR",
+    "government": "बिहार सरकार",
+    "ministry": "ग्रामीण विकास विभाग (जीविका), बिहार",
+    "categories": [
+      "women-child",
+      "employment",
+      "financial-inclusion"
+    ],
+    "launchYear": 2025,
+    "status": "active",
+    "officialUrl": "https://state.bihar.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "cg-godhan-nyay",
+    "name": "गोधन न्याय योजना",
+    "aliases": [
+      "Godhan Nyay",
+      "Godhan Nyay Yojana"
+    ],
+    "scope": "state",
+    "stateId": "CG",
+    "government": "छत्तीसगढ़ सरकार",
+    "ministry": "कृषि विभाग, छत्तीसगढ़",
+    "categories": [
+      "agriculture",
+      "rural-development"
+    ],
+    "launchYear": 2020,
+    "status": "active",
+    "officialUrl": "https://cgstate.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "cg-krishak-unnati",
+    "name": "कृषक उन्नति योजना",
+    "aliases": [
+      "Krishi Unnati Yojana",
+      "Krishak Unnati Yojana"
+    ],
+    "scope": "state",
+    "stateId": "CG",
+    "government": "छत्तीसगढ़ सरकार",
+    "ministry": "कृषि विकास विभाग, छत्तीसगढ़",
+    "categories": [
+      "agriculture",
+      "financial-inclusion"
+    ],
+    "launchYear": 2025,
+    "status": "active",
+    "officialUrl": "https://cgstate.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "cg-mahtari-vandan",
+    "name": "महतारी वंदन योजना",
+    "aliases": [
+      "Mahtari Vandan",
+      "Mahtari Vandan Yojana"
+    ],
+    "scope": "state",
+    "stateId": "CG",
+    "government": "छत्तीसगढ़ सरकार",
+    "ministry": "महिला एवं बाल विकास विभाग, छत्तीसगढ़",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://cgstate.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "ga-dayanand-social-security",
+    "name": "दयानंद सामाजिक सुरक्षा योजना (DSSS)",
+    "aliases": [
+      "DSSS",
+      "Dayanand Social Security Scheme (DSSS)"
+    ],
+    "scope": "state",
+    "stateId": "GA",
+    "government": "गोवा सरकार",
+    "ministry": "समाज कल्याण निदेशालय, गोवा",
+    "categories": [
+      "social-security",
+      "senior-citizens"
+    ],
+    "launchYear": 1987,
+    "status": "active",
+    "officialUrl": "https://www.goa.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "ga-griha-aadhar",
+    "name": "गृह आधार योजना",
+    "aliases": [
+      "Griha Aadhar",
+      "Griha Aadhar Scheme"
+    ],
+    "scope": "state",
+    "stateId": "GA",
+    "government": "गोवा सरकार",
+    "ministry": "महिला एवं बाल विकास विभाग, गोवा",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 2012,
+    "status": "active",
+    "officialUrl": "https://www.goa.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "ga-ladli-laxmi",
+    "name": "लाडली लक्ष्मी योजना (गोवा)",
+    "aliases": [
+      "Laadli Laxmi Goa",
+      "Ladli Laxmi Scheme (Goa)"
+    ],
+    "scope": "state",
+    "stateId": "GA",
+    "government": "गोवा सरकार",
+    "ministry": "महिला एवं बाल विकास विभाग, गोवा",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 2013,
+    "status": "active",
+    "officialUrl": "https://www.goa.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "gj-kisan-suryodaya",
+    "name": "किसान सूर्योदय योजना",
+    "aliases": [
+      "KSY",
+      "Kisan Suryodaya Yojana"
+    ],
+    "scope": "state",
+    "stateId": "GJ",
+    "government": "गुजरात सरकार",
+    "ministry": "ऊर्जा और पेट्रोकेमिकल्स विभाग, गुजरात",
+    "categories": [
+      "agriculture",
+      "infrastructure"
+    ],
+    "launchYear": 2020,
+    "status": "active",
+    "officialUrl": "https://gujaratindia.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "gj-ma-vatsalya",
+    "name": "मुख्यमंत्री अमृतम / MA वात्सल्य",
+    "aliases": [
+      "MA Yojana",
+      "PMJAY-MA",
+      "Mukhyamantri Amrutum / MA Vatsalya"
+    ],
+    "scope": "state",
+    "stateId": "GJ",
+    "government": "गुजरात सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण विभाग, गुजरात",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2012,
+    "status": "active",
+    "officialUrl": "https://gujaratindia.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "gj-namo-lakshmi",
+    "name": "नमो लक्ष्मी योजना",
+    "aliases": [
+      "Namo Lakshmi",
+      "Namo Lakshmi Yojana"
+    ],
+    "scope": "state",
+    "stateId": "GJ",
+    "government": "गुजरात सरकार",
+    "ministry": "शिक्षा विभाग, गुजरात",
+    "categories": [
+      "education",
+      "women-child",
+      "scholarships"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://gujaratindia.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "gj-namo-saraswati",
+    "name": "नमो सरस्वती विज्ञान साधना योजना",
+    "aliases": [
+      "Namo Saraswati",
+      "Namo Saraswati Vigyan Sadhana Yojana"
+    ],
+    "scope": "state",
+    "stateId": "GJ",
+    "government": "गुजरात सरकार",
+    "ministry": "शिक्षा विभाग, गुजरात",
+    "categories": [
+      "education",
+      "scholarships"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://gujaratindia.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "gj-vahali-dikri",
+    "name": "वहाली दीकरी योजना",
+    "aliases": [
+      "Vahali Dikri",
+      "Vahali Dikri Yojana"
+    ],
+    "scope": "state",
+    "stateId": "GJ",
+    "government": "गुजरात सरकार",
+    "ministry": "महिला एवं बाल विकास विभाग, गुजरात",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 2019,
+    "status": "active",
+    "officialUrl": "https://gujaratindia.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "hp-sukh-aashray",
+    "name": "मुख्यमंत्री सुख आश्रय योजना",
+    "aliases": [
+      "Sukh Aashray",
+      "Mukhya Mantri Sukh Aashray Yojana"
+    ],
+    "scope": "state",
+    "stateId": "HP",
+    "government": "हिमाचल प्रदेश सरकार",
+    "ministry": "सामाजिक न्याय और अधिकारिता विभाग, हिमाचल प्रदेश",
+    "categories": [
+      "women-child",
+      "social-security"
+    ],
+    "launchYear": 2023,
+    "status": "active",
+    "officialUrl": "https://himachal.nic.in",
+    "file": "states"
+  },
+  {
+    "id": "hp-natural-farming",
+    "name": "राजीव गांधी प्राकृतिक खेती खुशहाल किसान योजना",
+    "aliases": [
+      "Prakritik Kheti",
+      "Rajiv Gandhi Prakritik Kheti Khushhal Kisan Yojana"
+    ],
+    "scope": "state",
+    "stateId": "HP",
+    "government": "हिमाचल प्रदेश सरकार",
+    "ministry": "कृषि विभाग, हिमाचल प्रदेश",
+    "categories": [
+      "agriculture"
+    ],
+    "launchYear": 2018,
+    "status": "active",
+    "officialUrl": "https://himachal.nic.in",
+    "file": "states"
+  },
+  {
+    "id": "hr-bhavantar-bharpai",
+    "name": "भावांतर भरपाई योजना",
+    "aliases": [
+      "BBY Haryana",
+      "Bhavantar Bharpai Yojana"
+    ],
+    "scope": "state",
+    "stateId": "HR",
+    "government": "हरियाणा सरकार",
+    "ministry": "बागवानी विभाग, हरियाणा",
+    "categories": [
+      "agriculture",
+      "financial-inclusion"
+    ],
+    "launchYear": 2017,
+    "status": "active",
+    "officialUrl": "https://haryana.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "hr-lado-lakshmi",
+    "name": "लाडो लक्ष्मी योजना",
+    "aliases": [
+      "Lado Lakshmi",
+      "Lado Lakshmi Yojana"
+    ],
+    "scope": "state",
+    "stateId": "HR",
+    "government": "हरियाणा सरकार",
+    "ministry": "महिला एवं बाल विकास विभाग, हरियाणा",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 2025,
+    "status": "active",
+    "officialUrl": "https://haryana.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "hr-meri-fasal-mera-byora",
+    "name": "मेरी फसल मेरा ब्योरा",
+    "aliases": [
+      "MFMB",
+      "Meri Fasal Mera Byora"
+    ],
+    "scope": "state",
+    "stateId": "HR",
+    "government": "हरियाणा सरकार",
+    "ministry": "कृषि विभाग, हरियाणा",
+    "categories": [
+      "agriculture"
+    ],
+    "launchYear": 2019,
+    "status": "active",
+    "officialUrl": "https://haryana.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "jh-maiyan-samman",
+    "name": "मुख्यमंत्री मंईयां सम्मान योजना",
+    "aliases": [
+      "Maiyan Samman",
+      "Mukhyamantri Maiyan Samman Yojana"
+    ],
+    "scope": "state",
+    "stateId": "JH",
+    "government": "झारखंड सरकार",
+    "ministry": "महिला, बाल विकास एवं सामाजिक सुरक्षा विभाग, झारखंड",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://www.jharkhand.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "jh-fasal-rahat",
+    "name": "मुख्यमंत्री राज्य फसल राहत योजना",
+    "aliases": [
+      "Fasal Rahat",
+      "Mukhyamantri Rajya Fasal Rahat Yojana"
+    ],
+    "scope": "state",
+    "stateId": "JH",
+    "government": "झारखंड सरकार",
+    "ministry": "कृषि विभाग, झारखंड",
+    "categories": [
+      "agriculture",
+      "financial-inclusion"
+    ],
+    "launchYear": 2022,
+    "status": "active",
+    "officialUrl": "https://www.jharkhand.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "jh-sarvjan-pension",
+    "name": "सर्वजन पेंशन योजना",
+    "aliases": [
+      "Sarvjan Pension",
+      "Sarvjan Pension Yojana"
+    ],
+    "scope": "state",
+    "stateId": "JH",
+    "government": "झारखंड सरकार",
+    "ministry": "महिला, बाल विकास एवं सामाजिक सुरक्षा विभाग, झारखंड",
+    "categories": [
+      "social-security",
+      "senior-citizens"
+    ],
+    "launchYear": 2020,
+    "status": "active",
+    "officialUrl": "https://www.jharkhand.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "jh-savitribai-phule-kishori",
+    "name": "सावित्रीबाई फुले किशोरी समृद्धि योजना",
+    "aliases": [
+      "SPKSY",
+      "Savitribai Phule Kishori Samriddhi Yojana"
+    ],
+    "scope": "state",
+    "stateId": "JH",
+    "government": "झारखंड सरकार",
+    "ministry": "महिला, बाल विकास एवं सामाजिक सुरक्षा विभाग, झारखंड",
+    "categories": [
+      "women-child",
+      "education",
+      "scholarships"
+    ],
+    "launchYear": 2019,
+    "status": "active",
+    "officialUrl": "https://www.jharkhand.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "ka-anna-bhagya",
+    "name": "अन्न भाग्य",
+    "aliases": [
+      "Anna Bhagya Yojana",
+      "Anna Bhagya"
+    ],
+    "scope": "state",
+    "stateId": "KA",
+    "government": "कर्नाटक सरकार",
+    "ministry": "खाद्य एवं नागरिक आपूर्ति विभाग, कर्नाटक",
+    "categories": [
+      "social-security"
+    ],
+    "launchYear": 2013,
+    "status": "active",
+    "officialUrl": "https://sevasindhu.karnataka.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "ka-gruha-jyothi",
+    "name": "गृह ज्योति",
+    "aliases": [
+      "Gruha Jyothi Yojana",
+      "Gruha Jyothi"
+    ],
+    "scope": "state",
+    "stateId": "KA",
+    "government": "कर्नाटक सरकार",
+    "ministry": "ऊर्जा विभाग, कर्नाटक",
+    "categories": [
+      "infrastructure",
+      "social-security"
+    ],
+    "launchYear": 2023,
+    "status": "active",
+    "officialUrl": "https://sevasindhu.karnataka.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "ka-gruha-lakshmi",
+    "name": "गृह लक्ष्मी",
+    "aliases": [
+      "Gruha Lakshmi Yojana",
+      "Gruha Lakshmi"
+    ],
+    "scope": "state",
+    "stateId": "KA",
+    "government": "कर्नाटक सरकार",
+    "ministry": "महिला एवं बाल विकास विभाग, कर्नाटक",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 2023,
+    "status": "active",
+    "officialUrl": "https://sevasindhu.karnataka.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "ka-shakti",
+    "name": "शक्ति योजना",
+    "aliases": [
+      "Shakti Bus Scheme",
+      "Shakti Scheme"
+    ],
+    "scope": "state",
+    "stateId": "KA",
+    "government": "कर्नाटक सरकार",
+    "ministry": "परिवहन विभाग, कर्नाटक",
+    "categories": [
+      "women-child",
+      "infrastructure"
+    ],
+    "launchYear": 2023,
+    "status": "active",
+    "officialUrl": "https://sevasindhu.karnataka.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "ka-yuva-nidhi",
+    "name": "युवा निधि",
+    "aliases": [
+      "Yuva Nidhi Yojana",
+      "Yuva Nidhi"
+    ],
+    "scope": "state",
+    "stateId": "KA",
+    "government": "कर्नाटक सरकार",
+    "ministry": "कौशल विकास विभाग, कर्नाटक",
+    "categories": [
+      "employment",
+      "education",
+      "financial-inclusion"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://sevasindhu.karnataka.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "kl-kasp",
+    "name": "करुण्य आरोग्य सुरक्षा पद्धति (KASP)",
+    "aliases": [
+      "KASP",
+      "Karunya Arogya Suraksha Padhathi (KASP)"
+    ],
+    "scope": "state",
+    "stateId": "KL",
+    "government": "केरल सरकार",
+    "ministry": "राज्य स्वास्थ्य एजेंसी, केरल",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2019,
+    "status": "active",
+    "officialUrl": "https://sha.kerala.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "kl-kudumbashree",
+    "name": "कुडुंबश्री",
+    "aliases": [
+      "Kudumbashree Mission",
+      "Kudumbashree"
+    ],
+    "scope": "state",
+    "stateId": "KL",
+    "government": "केरल सरकार",
+    "ministry": "स्थानीय स्वशासन विभाग, केरल",
+    "categories": [
+      "women-child",
+      "rural-development",
+      "urban-development",
+      "employment"
+    ],
+    "launchYear": 1998,
+    "status": "active",
+    "officialUrl": "https://www.kudumbashree.org",
+    "file": "states"
+  },
+  {
+    "id": "kl-life-mission",
+    "name": "आजीविका समावेशन और वित्तीय सशक्तिकरण (LIFE) मिशन",
+    "aliases": [
+      "LIFE Mission",
+      "Livelihood Inclusion and Financial Empowerment (LIFE) Mission"
+    ],
+    "scope": "state",
+    "stateId": "KL",
+    "government": "केरल सरकार",
+    "ministry": "स्थानीय स्वशासन विभाग, केरल",
+    "categories": [
+      "housing"
+    ],
+    "launchYear": 2016,
+    "status": "active",
+    "officialUrl": "https://kerala.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "mh-lek-ladki",
+    "name": "लेक लाडकी योजना",
+    "aliases": [
+      "Lek Ladki",
+      "Lek Ladki Yojana"
+    ],
+    "scope": "state",
+    "stateId": "MH",
+    "government": "महाराष्ट्र सरकार",
+    "ministry": "महिला एवं बाल विकास विभाग, महाराष्ट्र",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 2023,
+    "status": "active",
+    "officialUrl": "https://www.maharashtra.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "mh-mjpjay",
+    "name": "महात्मा ज्योतिराव फुले जन आरोग्य योजना (MJPJAY)",
+    "aliases": [
+      "MJPJAY",
+      "Mahatma Jyotirao Phule Jan Arogya Yojana (MJPJAY)"
+    ],
+    "scope": "state",
+    "stateId": "MH",
+    "government": "महाराष्ट्र सरकार",
+    "ministry": "सार्वजनिक स्वास्थ्य विभाग, महाराष्ट्र",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2012,
+    "status": "active",
+    "officialUrl": "https://www.maharashtra.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "mh-ladki-bahin",
+    "name": "मुख्यमंत्री माझी लाडकी बहीण योजना",
+    "aliases": [
+      "Ladki Bahin Yojana",
+      "Mukhyamantri Majhi Ladki Bahin Yojana"
+    ],
+    "scope": "state",
+    "stateId": "MH",
+    "government": "महाराष्ट्र सरकार",
+    "ministry": "महिला एवं बाल विकास विभाग, महाराष्ट्र",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://ladkibahin.maharashtra.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "mh-vayoshri",
+    "name": "मुख्यमंत्री वयोश्री योजना",
+    "aliases": [
+      "Vayoshri",
+      "Mukhyamantri Vayoshri Yojana"
+    ],
+    "scope": "state",
+    "stateId": "MH",
+    "government": "महाराष्ट्र सरकार",
+    "ministry": "सामाजिक न्याय विभाग, महाराष्ट्र",
+    "categories": [
+      "senior-citizens",
+      "social-security"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://www.maharashtra.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "mh-yuva-karya-prashikshan",
+    "name": "मुख्यमंत्री युवा कार्य प्रशिक्षण योजना",
+    "aliases": [
+      "CM-YKPY",
+      "Mukhyamantri Yuva Karya Prashikshan Yojana"
+    ],
+    "scope": "state",
+    "stateId": "MH",
+    "government": "महाराष्ट्र सरकार",
+    "ministry": "कौशल विकास विभाग, महाराष्ट्र",
+    "categories": [
+      "employment",
+      "education"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://www.maharashtra.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "mh-namo-shetkari",
+    "name": "नमो शेतकरी महासन्मान निधि योजना",
+    "aliases": [
+      "Namo Shetkari",
+      "Namo Shetkari Mahasanman Nidhi Yojana"
+    ],
+    "scope": "state",
+    "stateId": "MH",
+    "government": "महाराष्ट्र सरकार",
+    "ministry": "कृषि विभाग, महाराष्ट्र",
+    "categories": [
+      "agriculture",
+      "financial-inclusion"
+    ],
+    "launchYear": 2023,
+    "status": "active",
+    "officialUrl": "https://www.maharashtra.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "ml-cm-elevate",
+    "name": "मुख्यमंत्री उद्यमिता एलिवेट (CM ELEVATE)",
+    "aliases": [
+      "CM ELEVATE",
+      "Chief Minister's Entrepreneurship Elevate (CM ELEVATE)"
+    ],
+    "scope": "state",
+    "stateId": "ML",
+    "government": "मेघालय सरकार",
+    "ministry": "योजना विभाग, मेघालय",
+    "categories": [
+      "msme",
+      "employment"
+    ],
+    "launchYear": 2021,
+    "status": "active",
+    "officialUrl": "https://meghalaya.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "ml-mhis",
+    "name": "मेघा स्वास्थ्य बीमा योजना (MHIS)",
+    "aliases": [
+      "MHIS",
+      "Megha Health Insurance Scheme (MHIS)"
+    ],
+    "scope": "state",
+    "stateId": "ML",
+    "government": "मेघालय सरकार",
+    "ministry": "स्वास्थ्य विभाग, मेघालय",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2012,
+    "status": "active",
+    "officialUrl": "https://meghalaya.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "mn-cmht",
+    "name": "चीफ़ मिनिस्टर गी हकशेलगी तेंगबांग (CMHT)",
+    "aliases": [
+      "CMHT",
+      "Chief Minister Gi Hakshelgi Tengbang (CMHT)"
+    ],
+    "scope": "state",
+    "stateId": "MN",
+    "government": "मणिपुर सरकार",
+    "ministry": "स्वास्थ्य विभाग, मणिपुर",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2017,
+    "status": "active",
+    "officialUrl": "https://manipur.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "mp-ladli-laxmi",
+    "name": "लाडली लक्ष्मी योजना",
+    "aliases": [
+      "Ladli Laxmi",
+      "Ladli Laxmi Yojana"
+    ],
+    "scope": "state",
+    "stateId": "MP",
+    "government": "मध्य प्रदेश सरकार",
+    "ministry": "महिला एवं बाल विकास विभाग, मध्य प्रदेश",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 2007,
+    "status": "active",
+    "officialUrl": "https://mp.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "mp-kisan-kalyan",
+    "name": "मुख्यमंत्री किसान कल्याण योजना",
+    "aliases": [
+      "Kisan Kalyan Yojana",
+      "Mukhyamantri Kisan Kalyan Yojana"
+    ],
+    "scope": "state",
+    "stateId": "MP",
+    "government": "मध्य प्रदेश सरकार",
+    "ministry": "किसान कल्याण विभाग, मध्य प्रदेश",
+    "categories": [
+      "agriculture",
+      "financial-inclusion"
+    ],
+    "launchYear": 2020,
+    "status": "active",
+    "officialUrl": "https://mp.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "mp-ladli-behna",
+    "name": "मुख्यमंत्री लाडली बहना योजना",
+    "aliases": [
+      "Ladli Behna Yojana MP",
+      "Mukhyamantri Ladli Behna Yojana"
+    ],
+    "scope": "state",
+    "stateId": "MP",
+    "government": "मध्य प्रदेश सरकार",
+    "ministry": "महिला एवं बाल विकास विभाग, मध्य प्रदेश",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 2023,
+    "status": "active",
+    "officialUrl": "https://cmladlibehna.mp.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "mp-teerth-darshan",
+    "name": "मुख्यमंत्री तीर्थ दर्शन योजना",
+    "aliases": [
+      "Teerth Darshan",
+      "Mukhyamantri Teerth Darshan Yojana"
+    ],
+    "scope": "state",
+    "stateId": "MP",
+    "government": "मध्य प्रदेश सरकार",
+    "ministry": "धार्मिक न्यास एवं धर्मस्व विभाग, मध्य प्रदेश",
+    "categories": [
+      "senior-citizens",
+      "social-security"
+    ],
+    "launchYear": 2012,
+    "status": "active",
+    "officialUrl": "https://mp.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "mz-mshcs",
+    "name": "मिज़ोरम राज्य स्वास्थ्य देखभाल योजना (MSHCS)",
+    "aliases": [
+      "MSHCS",
+      "Mizoram State Health Care Scheme (MSHCS)"
+    ],
+    "scope": "state",
+    "stateId": "MZ",
+    "government": "मिज़ोरम सरकार",
+    "ministry": "स्वास्थ्य विभाग, मिज़ोरम",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2008,
+    "status": "active",
+    "officialUrl": "https://mizoram.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "mz-nlup",
+    "name": "नई भूमि उपयोग नीति (NLUP)",
+    "aliases": [
+      "NLUP",
+      "New Land Use Policy (NLUP)"
+    ],
+    "scope": "state",
+    "stateId": "MZ",
+    "government": "मिज़ोरम सरकार",
+    "ministry": "भूमि संसाधन, मृदा और जल संरक्षण विभाग, मिज़ोरम",
+    "categories": [
+      "agriculture",
+      "rural-development"
+    ],
+    "launchYear": 2011,
+    "status": "active",
+    "officialUrl": "https://mizoram.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "nl-nhis",
+    "name": "नागालैंड स्वास्थ्य बीमा योजना (NHIS)",
+    "aliases": [
+      "NHIS",
+      "Nagaland Health Insurance Scheme (NHIS)"
+    ],
+    "scope": "state",
+    "stateId": "NL",
+    "government": "नागालैंड सरकार",
+    "ministry": "स्वास्थ्य विभाग, नागालैंड",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2018,
+    "status": "active",
+    "officialUrl": "https://nagaland.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "od-bsky",
+    "name": "बीजू स्वास्थ्य कल्याण योजना (BSKY)",
+    "aliases": [
+      "BSKY",
+      "Biju Swasthya Kalyan Yojana (BSKY)"
+    ],
+    "scope": "state",
+    "stateId": "OR",
+    "government": "ओडिशा सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण विभाग, ओडिशा",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2018,
+    "status": "merged",
+    "officialUrl": "https://odisha.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "od-gopabandhu-jan-arogya",
+    "name": "गोपबंधु जन आरोग्य योजना (GJAY)",
+    "aliases": [
+      "GJAY",
+      "Gopabandhu Jan Arogya Yojana (GJAY)"
+    ],
+    "scope": "state",
+    "stateId": "OR",
+    "government": "ओडिशा सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण विभाग, ओडिशा",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2025,
+    "status": "active",
+    "officialUrl": "https://odisha.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "od-mission-shakti",
+    "name": "मिशन शक्ति (ओडिशा)",
+    "aliases": [
+      "Mission Shakti Odisha",
+      "Mission Shakti (Odisha)"
+    ],
+    "scope": "state",
+    "stateId": "OR",
+    "government": "ओडिशा सरकार",
+    "ministry": "मिशन शक्ति विभाग, ओडिशा",
+    "categories": [
+      "women-child",
+      "employment",
+      "financial-inclusion"
+    ],
+    "launchYear": 2001,
+    "status": "active",
+    "officialUrl": "https://odisha.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "od-subhadra",
+    "name": "सुभद्रा योजना",
+    "aliases": [
+      "Subhadra",
+      "Subhadra Yojana"
+    ],
+    "scope": "state",
+    "stateId": "OR",
+    "government": "ओडिशा सरकार",
+    "ministry": "मिशन शक्ति विभाग, ओडिशा",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://subhadra.odisha.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "pb-aam-aadmi-clinic",
+    "name": "आम आदमी क्लिनिक",
+    "aliases": [
+      "Mohalla Clinics Punjab",
+      "Aam Aadmi Clinics"
+    ],
+    "scope": "state",
+    "stateId": "PB",
+    "government": "पंजाब सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण विभाग, पंजाब",
+    "categories": [
+      "healthcare"
+    ],
+    "launchYear": 2022,
+    "status": "active",
+    "officialUrl": "https://punjab.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "pb-ashirwad",
+    "name": "आशीर्वाद योजना",
+    "aliases": [
+      "Shagun Scheme Punjab",
+      "Ashirwad Scheme"
+    ],
+    "scope": "state",
+    "stateId": "PB",
+    "government": "पंजाब सरकार",
+    "ministry": "सामाजिक न्याय, अधिकारिता और अल्पसंख्यक विभाग, पंजाब",
+    "categories": [
+      "women-child",
+      "sc-st-obc",
+      "social-security"
+    ],
+    "launchYear": 2016,
+    "status": "active",
+    "officialUrl": "https://punjab.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "pb-mukh-mantri-sehat",
+    "name": "मुख्यमंत्री सेहत योजना",
+    "aliases": [
+      "Mukh Mantri Sehat Bima Yojana",
+      "Punjab Health Card",
+      "Mukh Mantri Sehat Yojana"
+    ],
+    "scope": "state",
+    "stateId": "PB",
+    "government": "पंजाब सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण विभाग (राज्य स्वास्थ्य एजेंसी), पंजाब",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2025,
+    "status": "active",
+    "officialUrl": "https://punjab.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "pb-sarbat-sehat-bima",
+    "name": "सरबत सेहत बीमा योजना",
+    "aliases": [
+      "SSBY",
+      "Sarbat Sehat Bima Yojana"
+    ],
+    "scope": "state",
+    "stateId": "PB",
+    "government": "पंजाब सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण विभाग (राज्य स्वास्थ्य एजेंसी), पंजाब",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2019,
+    "status": "replaced",
+    "officialUrl": "https://punjab.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "rj-maa-yojana",
+    "name": "मुख्यमंत्री आयुष्मान आरोग्य (MAA) योजना",
+    "aliases": [
+      "MAA Yojana",
+      "Mukhyamantri Ayushman Arogya (MAA) Yojana"
+    ],
+    "scope": "state",
+    "stateId": "RJ",
+    "government": "राजस्थान सरकार",
+    "ministry": "चिकित्सा, स्वास्थ्य एवं परिवार कल्याण विभाग, राजस्थान",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://rajasthan.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "rj-chiranjeevi",
+    "name": "मुख्यमंत्री चिरंजीवी स्वास्थ्य बीमा योजना",
+    "aliases": [
+      "Chiranjeevi Yojana",
+      "Mukhyamantri Chiranjeevi Swasthya Bima Yojana"
+    ],
+    "scope": "state",
+    "stateId": "RJ",
+    "government": "राजस्थान सरकार",
+    "ministry": "चिकित्सा, स्वास्थ्य एवं परिवार कल्याण विभाग, राजस्थान",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2021,
+    "status": "merged",
+    "officialUrl": "https://rajasthan.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "rj-palanhar",
+    "name": "पालनहार योजना",
+    "aliases": [
+      "Palanhar",
+      "Palanhar Yojana"
+    ],
+    "scope": "state",
+    "stateId": "RJ",
+    "government": "राजस्थान सरकार",
+    "ministry": "महिला एवं बाल विकास विभाग, राजस्थान",
+    "categories": [
+      "women-child",
+      "social-security"
+    ],
+    "launchYear": 2005,
+    "status": "active",
+    "officialUrl": "https://rajasthan.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "rj-rajshri",
+    "name": "राजश्री योजना",
+    "aliases": [
+      "Mukhyamantri Rajshri Yojana",
+      "Rajshri Yojana"
+    ],
+    "scope": "state",
+    "stateId": "RJ",
+    "government": "राजस्थान सरकार",
+    "ministry": "महिला एवं बाल विकास विभाग, राजस्थान",
+    "categories": [
+      "women-child",
+      "education",
+      "financial-inclusion"
+    ],
+    "launchYear": 2016,
+    "status": "active",
+    "officialUrl": "https://rajasthan.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "sk-cmses",
+    "name": "मुख्यमंत्री स्वरोज़गार योजना (CMSES)",
+    "aliases": [
+      "CMSES",
+      "Chief Minister's Self Employment Scheme (CMSES)"
+    ],
+    "scope": "state",
+    "stateId": "SK",
+    "government": "सिक्किम सरकार",
+    "ministry": "वाणिज्य एवं उद्योग विभाग, सिक्किम",
+    "categories": [
+      "msme",
+      "employment",
+      "financial-inclusion"
+    ],
+    "launchYear": 2018,
+    "status": "active",
+    "officialUrl": "https://sikkim.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "ts-gruha-jyothi",
+    "name": "गृह ज्योति (तेलंगाना)",
+    "aliases": [
+      "Gruha Jyothi Telangana",
+      "Gruha Jyothi (Telangana)"
+    ],
+    "scope": "state",
+    "stateId": "TG",
+    "government": "तेलंगाना सरकार",
+    "ministry": "ऊर्जा विभाग, तेलंगाना",
+    "categories": [
+      "infrastructure",
+      "social-security"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://www.telangana.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "ts-indiramma-indlu",
+    "name": "इंदिरम्मा इंड्लु",
+    "aliases": [
+      "Indiramma Housing",
+      "Indiramma Indlu"
+    ],
+    "scope": "state",
+    "stateId": "TG",
+    "government": "तेलंगाना सरकार",
+    "ministry": "आवास विभाग, तेलंगाना",
+    "categories": [
+      "housing"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://www.telangana.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "ts-kalyana-lakshmi",
+    "name": "कल्याण लक्ष्मी / शादी मुबारक",
+    "aliases": [
+      "Shaadi Mubarak",
+      "Kalyana Lakshmi / Shaadi Mubarak"
+    ],
+    "scope": "state",
+    "stateId": "TG",
+    "government": "तेलंगाना सरकार",
+    "ministry": "समाज कल्याण विभाग, तेलंगाना",
+    "categories": [
+      "women-child",
+      "sc-st-obc",
+      "financial-inclusion"
+    ],
+    "launchYear": 2014,
+    "status": "active",
+    "officialUrl": "https://www.telangana.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "ts-mahalakshmi",
+    "name": "महालक्ष्मी (मुफ्त बस यात्रा)",
+    "aliases": [
+      "Mahalakshmi Scheme",
+      "Mahalakshmi (Free Bus Travel)"
+    ],
+    "scope": "state",
+    "stateId": "TG",
+    "government": "तेलंगाना सरकार",
+    "ministry": "परिवहन विभाग, तेलंगाना",
+    "categories": [
+      "women-child",
+      "infrastructure"
+    ],
+    "launchYear": 2023,
+    "status": "active",
+    "officialUrl": "https://www.telangana.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "ts-aarogyasri",
+    "name": "राजीव आरोग्यश्री",
+    "aliases": [
+      "Aarogyasri",
+      "Rajiv Aarogyasri"
+    ],
+    "scope": "state",
+    "stateId": "TG",
+    "government": "तेलंगाना सरकार",
+    "ministry": "स्वास्थ्य विभाग, तेलंगाना",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2007,
+    "status": "active",
+    "officialUrl": "https://www.aarogyasri.telangana.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "ts-rythu-bandhu",
+    "name": "रायतु बंधु",
+    "aliases": [
+      "Raitu Bandhu",
+      "Rythu Bandhu"
+    ],
+    "scope": "state",
+    "stateId": "TG",
+    "government": "तेलंगाना सरकार",
+    "ministry": "कृषि विभाग, तेलंगाना",
+    "categories": [
+      "agriculture",
+      "financial-inclusion"
+    ],
+    "launchYear": 2018,
+    "status": "replaced",
+    "officialUrl": "https://www.telangana.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "ts-rythu-bharosa",
+    "name": "रायतु भरोसा",
+    "aliases": [
+      "Raitu Bharosa",
+      "Rythu Bharosa"
+    ],
+    "scope": "state",
+    "stateId": "TG",
+    "government": "तेलंगाना सरकार",
+    "ministry": "कृषि विभाग, तेलंगाना",
+    "categories": [
+      "agriculture",
+      "financial-inclusion"
+    ],
+    "launchYear": 2025,
+    "status": "active",
+    "officialUrl": "https://www.telangana.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "tn-cmchis",
+    "name": "मुख्यमंत्री व्यापक स्वास्थ्य बीमा योजना (CMCHIS)",
+    "aliases": [
+      "CMCHIS",
+      "Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS)"
+    ],
+    "scope": "state",
+    "stateId": "TN",
+    "government": "तमिलनाडु सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण विभाग, तमिलनाडु",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2009,
+    "status": "active",
+    "officialUrl": "https://www.cmchistn.com",
+    "file": "states"
+  },
+  {
+    "id": "tn-kmut",
+    "name": "कलैञर मगलिर उरिमै तोगै (KMUT)",
+    "aliases": [
+      "Magalir Urimai Thogai",
+      "Urimai Thogai",
+      "Kalaignar Magalir Urimai Thogai (KMUT)"
+    ],
+    "scope": "state",
+    "stateId": "TN",
+    "government": "तमिलनाडु सरकार",
+    "ministry": "समाज कल्याण और महिला सशक्तिकरण विभाग, तमिलनाडु",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 2023,
+    "status": "active",
+    "officialUrl": "https://www.tn.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "tn-makkalai-thedi-maruthuvam",
+    "name": "मक्कलै तेडि मरुत्तुवम (जनता के द्वार स्वास्थ्य)",
+    "aliases": [
+      "MTM",
+      "Makkalai Thedi Maruthuvam"
+    ],
+    "scope": "state",
+    "stateId": "TN",
+    "government": "तमिलनाडु सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण विभाग, तमिलनाडु",
+    "categories": [
+      "healthcare"
+    ],
+    "launchYear": 2021,
+    "status": "active",
+    "officialUrl": "https://www.tn.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "tn-pudhumai-penn",
+    "name": "मूवलूर रामामिर्तम अम्मैयार उच्च शिक्षा आश्वासन योजना (पुदुमै पेण)",
+    "aliases": [
+      "Pudhumai Penn Scheme",
+      "Moovalur Ramamirtham Ammaiyar Higher Education Assurance Scheme (Pudhumai Penn)"
+    ],
+    "scope": "state",
+    "stateId": "TN",
+    "government": "तमिलनाडु सरकार",
+    "ministry": "समाज कल्याण और महिला सशक्तिकरण विभाग, तमिलनाडु",
+    "categories": [
+      "women-child",
+      "education",
+      "scholarships"
+    ],
+    "launchYear": 2022,
+    "status": "active",
+    "officialUrl": "https://www.tn.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "tn-kaalai-unavu",
+    "name": "मुदलमैचर कालै उणवु तिट्टम (मुख्यमंत्री नाश्ता योजना)",
+    "aliases": [
+      "Breakfast Scheme",
+      "Mudhalamaichar Kaalai Unavu Thittam"
+    ],
+    "scope": "state",
+    "stateId": "TN",
+    "government": "तमिलनाडु सरकार",
+    "ministry": "स्कूल शिक्षा विभाग, तमिलनाडु",
+    "categories": [
+      "education",
+      "women-child"
+    ],
+    "launchYear": 2022,
+    "status": "active",
+    "officialUrl": "https://www.tn.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "tn-naan-mudhalvan",
+    "name": "नान मुदलवन",
+    "aliases": [
+      "Naan Mudhalvan Skilling",
+      "Naan Mudhalvan"
+    ],
+    "scope": "state",
+    "stateId": "TN",
+    "government": "तमिलनाडु सरकार",
+    "ministry": "तमिलनाडु कौशल विकास निगम",
+    "categories": [
+      "education",
+      "employment"
+    ],
+    "launchYear": 2022,
+    "status": "active",
+    "officialUrl": "https://www.tn.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "tn-tamil-pudhalvan",
+    "name": "तमिल पुदलवन",
+    "aliases": [
+      "Tamil Puthalvan",
+      "Tamil Pudhalvan"
+    ],
+    "scope": "state",
+    "stateId": "TN",
+    "government": "तमिलनाडु सरकार",
+    "ministry": "स्कूल शिक्षा विभाग, तमिलनाडु",
+    "categories": [
+      "scholarships",
+      "education"
+    ],
+    "launchYear": 2024,
+    "status": "active",
+    "officialUrl": "https://www.tn.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "tr-mmjay",
+    "name": "मुख्यमंत्री जन आरोग्य योजना (त्रिपुरा)",
+    "aliases": [
+      "MMJAY Tripura",
+      "Mukhya Mantri Jan Arogya Yojana (Tripura)"
+    ],
+    "scope": "state",
+    "stateId": "TR",
+    "government": "त्रिपुरा सरकार",
+    "ministry": "स्वास्थ्य विभाग, त्रिपुरा",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2022,
+    "status": "active",
+    "officialUrl": "https://tripura.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "uk-atal-ayushman",
+    "name": "अटल आयुष्मान उत्तराखंड योजना",
+    "aliases": [
+      "Atal Ayushman",
+      "Atal Ayushman Uttarakhand Yojana"
+    ],
+    "scope": "state",
+    "stateId": "UK",
+    "government": "उत्तराखंड सरकार",
+    "ministry": "स्वास्थ्य विभाग, उत्तराखंड",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2019,
+    "status": "active",
+    "officialUrl": "https://uk.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "uk-swarojgar",
+    "name": "मुख्यमंत्री स्वरोज़गार योजना",
+    "aliases": [
+      "Swarojgar Yojana",
+      "Mukhyamantri Swarojgar Yojana"
+    ],
+    "scope": "state",
+    "stateId": "UK",
+    "government": "उत्तराखंड सरकार",
+    "ministry": "उद्योग विभाग, उत्तराखंड",
+    "categories": [
+      "msme",
+      "employment"
+    ],
+    "launchYear": 2015,
+    "status": "active",
+    "officialUrl": "https://uk.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "uk-nanda-gaura",
+    "name": "नंदा गौरा देवी कन्या धन योजना",
+    "aliases": [
+      "Nanda Gaura",
+      "Nanda Gaura Devi Kanya Dhan Yojana"
+    ],
+    "scope": "state",
+    "stateId": "UK",
+    "government": "उत्तराखंड सरकार",
+    "ministry": "महिला सशक्तिकरण एवं बाल विकास विभाग, उत्तराखंड",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 2018,
+    "status": "active",
+    "officialUrl": "https://uk.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "up-bal-seva",
+    "name": "मुख्यमंत्री बाल सेवा योजना",
+    "aliases": [
+      "Bal Seva",
+      "Mukhyamantri Bal Seva Yojana"
+    ],
+    "scope": "state",
+    "stateId": "UP",
+    "government": "उत्तर प्रदेश सरकार",
+    "ministry": "महिला एवं बाल कल्याण विभाग, उत्तर प्रदेश",
+    "categories": [
+      "women-child",
+      "social-security"
+    ],
+    "launchYear": 2021,
+    "status": "active",
+    "officialUrl": "https://up.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "up-kanya-sumangala",
+    "name": "मुख्यमंत्री कन्या सुमंगला योजना",
+    "aliases": [
+      "Kanya Sumangala Yojana",
+      "Mukhyamantri Kanya Sumangala Yojana"
+    ],
+    "scope": "state",
+    "stateId": "UP",
+    "government": "उत्तर प्रदेश सरकार",
+    "ministry": "महिला एवं बाल कल्याण विभाग, उत्तर प्रदेश",
+    "categories": [
+      "women-child",
+      "education"
+    ],
+    "launchYear": 2019,
+    "status": "active",
+    "officialUrl": "https://mksy.up.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "up-samuhik-vivah",
+    "name": "मुख्यमंत्री सामूहिक विवाह योजना",
+    "aliases": [
+      "Samuhik Vivah",
+      "Mukhyamantri Samuhik Vivah Yojana"
+    ],
+    "scope": "state",
+    "stateId": "UP",
+    "government": "उत्तर प्रदेश सरकार",
+    "ministry": "समाज कल्याण विभाग, उत्तर प्रदेश",
+    "categories": [
+      "women-child",
+      "social-security"
+    ],
+    "launchYear": 2017,
+    "status": "active",
+    "officialUrl": "https://up.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "up-cm-yuva",
+    "name": "मुख्यमंत्री युवा उद्यमी विकास अभियान (CM YUVA)",
+    "aliases": [
+      "CM YUVA",
+      "Mukhyamantri Yuva Udyami Vikas Abhiyan (CM YUVA)"
+    ],
+    "scope": "state",
+    "stateId": "UP",
+    "government": "उत्तर प्रदेश सरकार",
+    "ministry": "MSME विभाग, उत्तर प्रदेश",
+    "categories": [
+      "msme",
+      "employment"
+    ],
+    "launchYear": 2025,
+    "status": "active",
+    "officialUrl": "https://up.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "wb-annapurna-bhandar",
+    "name": "अन्नपूर्णा भंडार",
+    "aliases": [
+      "Annapurna Yojana",
+      "Matri Shakti Bharosa",
+      "Annapurna Bhandar"
+    ],
+    "scope": "state",
+    "stateId": "WB",
+    "government": "पश्चिम बंगाल सरकार",
+    "ministry": "महिला एवं बाल विकास और समाज कल्याण विभाग, पश्चिम बंगाल",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 2026,
+    "status": "active",
+    "officialUrl": "https://wb.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "wb-free-bus-women",
+    "name": "महिलाओं के लिए मुफ्त बस यात्रा (पश्चिम बंगाल)",
+    "aliases": [
+      "WB Free Bus",
+      "Free Bus Travel for Women (West Bengal)"
+    ],
+    "scope": "state",
+    "stateId": "WB",
+    "government": "पश्चिम बंगाल सरकार",
+    "ministry": "परिवहन विभाग, पश्चिम बंगाल",
+    "categories": [
+      "women-child",
+      "infrastructure"
+    ],
+    "launchYear": 2026,
+    "status": "active",
+    "officialUrl": "https://wb.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "wb-kanyashree",
+    "name": "कन्याश्री प्रकल्प",
+    "aliases": [
+      "Kanyashree",
+      "Kanyashree Prakalpa"
+    ],
+    "scope": "state",
+    "stateId": "WB",
+    "government": "पश्चिम बंगाल सरकार",
+    "ministry": "महिला एवं बाल विकास और समाज कल्याण विभाग, पश्चिम बंगाल",
+    "categories": [
+      "women-child",
+      "education",
+      "scholarships"
+    ],
+    "launchYear": 2013,
+    "status": "active",
+    "officialUrl": "https://wbkanyashree.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "wb-krishak-bandhu",
+    "name": "कृषक बंधु",
+    "aliases": [
+      "Krishak Bandhu Scheme",
+      "Krishak Bandhu"
+    ],
+    "scope": "state",
+    "stateId": "WB",
+    "government": "पश्चिम बंगाल सरकार",
+    "ministry": "कृषि विभाग, पश्चिम बंगाल",
+    "categories": [
+      "agriculture",
+      "financial-inclusion"
+    ],
+    "launchYear": 2019,
+    "status": "active",
+    "officialUrl": "https://wb.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "wb-lakshmir-bhandar",
+    "name": "लक्ष्मीर भंडार",
+    "aliases": [
+      "Lakshmi Bhandar",
+      "Lakshmir Bhandar"
+    ],
+    "scope": "state",
+    "stateId": "WB",
+    "government": "पश्चिम बंगाल सरकार",
+    "ministry": "महिला एवं बाल विकास और समाज कल्याण विभाग, पश्चिम बंगाल",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 2021,
+    "status": "replaced",
+    "officialUrl": "https://wb.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "wb-swasthya-sathi",
+    "name": "स्वास्थ्य साथी",
+    "aliases": [
+      "Swasthya Sathi Card",
+      "Swasthya Sathi"
+    ],
+    "scope": "state",
+    "stateId": "WB",
+    "government": "पश्चिम बंगाल सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण विभाग, पश्चिम बंगाल",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2016,
+    "status": "active",
+    "officialUrl": "https://swasthyasathi.gov.in",
+    "file": "states"
+  },
+  {
+    "id": "an-old-age-pension",
+    "name": "अंडमान और निकोबार वृद्धावस्था पेंशन",
+    "aliases": [
+      "Andaman & Nicobar Old Age Pension"
+    ],
+    "scope": "Union Territories",
+    "stateId": "AN",
+    "government": "अंडमान और निकोबार प्रशासन",
+    "ministry": "समाज कल्याण निदेशालय, अंडमान और निकोबार द्वीपसमूह",
+    "categories": [
+      "senior-citizens",
+      "social-security"
+    ],
+    "status": "active",
+    "officialUrl": "https://andamannicobar.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "an-widow-pension",
+    "name": "अंडमान और निकोबार विधवा पेंशन",
+    "aliases": [
+      "Andaman & Nicobar Widow Pension"
+    ],
+    "scope": "Union Territories",
+    "stateId": "AN",
+    "government": "अंडमान और निकोबार प्रशासन",
+    "ministry": "समाज कल्याण निदेशालय, अंडमान और निकोबार द्वीपसमूह",
+    "categories": [
+      "women-child",
+      "social-security"
+    ],
+    "status": "active",
+    "officialUrl": "https://andamannicobar.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "ch-destitute-women",
+    "name": "निराश्रित महिलाओं को वित्तीय सहायता (चंडीगढ़)",
+    "aliases": [
+      "Chandigarh Widow Pension",
+      "Financial Assistance to Destitute Women (Chandigarh)"
+    ],
+    "scope": "Union Territories",
+    "stateId": "CH",
+    "government": "चंडीगढ़ प्रशासन",
+    "ministry": "समाज कल्याण विभाग, चंडीगढ़",
+    "categories": [
+      "women-child",
+      "social-security"
+    ],
+    "launchYear": 1990,
+    "status": "active",
+    "officialUrl": "https://chandigarh.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "ch-old-age-samman",
+    "name": "वृद्धावस्था सम्मान भत्ता (चंडीगढ़)",
+    "aliases": [
+      "OASA Chandigarh",
+      "Old Age Samman Allowance (Chandigarh)"
+    ],
+    "scope": "Union Territories",
+    "stateId": "CH",
+    "government": "चंडीगढ़ प्रशासन",
+    "ministry": "समाज कल्याण विभाग, चंडीगढ़",
+    "categories": [
+      "senior-citizens",
+      "social-security"
+    ],
+    "launchYear": 1990,
+    "status": "active",
+    "officialUrl": "https://chandigarh.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "dd-divyangjan-pension",
+    "name": "दिव्यांगजन पेंशन योजना",
+    "aliases": [
+      "Pension Scheme to Disabled Persons (Divyangjan)"
+    ],
+    "scope": "Union Territories",
+    "stateId": "DD",
+    "government": "दादरा और नगर हवेली और दमन और दीव केंद्र शासित प्रदेश प्रशासन",
+    "ministry": "समाज कल्याण विभाग, DNH & DD",
+    "categories": [
+      "social-security"
+    ],
+    "status": "active",
+    "officialUrl": "https://ddd.gov.in/social-welfare-department-2/",
+    "file": "union-territories"
+  },
+  {
+    "id": "dd-old-age-pension",
+    "name": "वृद्धावस्था पेंशन योजना (वरिष्ठ नागरिक)",
+    "aliases": [
+      "Pension Scheme to Old Age Persons (Senior Citizen)"
+    ],
+    "scope": "Union Territories",
+    "stateId": "DD",
+    "government": "दादरा और नगर हवेली और दमन और दीव केंद्र शासित प्रदेश प्रशासन",
+    "ministry": "समाज कल्याण विभाग, DNH & DD",
+    "categories": [
+      "senior-citizens",
+      "social-security"
+    ],
+    "status": "active",
+    "officialUrl": "https://ddd.gov.in/social-welfare-department-2/",
+    "file": "union-territories"
+  },
+  {
+    "id": "dd-widow-pension",
+    "name": "विधवा पेंशन योजना",
+    "aliases": [
+      "Pension Scheme to Widow"
+    ],
+    "scope": "Union Territories",
+    "stateId": "DD",
+    "government": "दादरा और नगर हवेली और दमन और दीव केंद्र शासित प्रदेश प्रशासन",
+    "ministry": "समाज कल्याण विभाग, DNH & DD",
+    "categories": [
+      "women-child",
+      "social-security"
+    ],
+    "status": "active",
+    "officialUrl": "https://ddd.gov.in/social-welfare-department-2/",
+    "file": "union-territories"
+  },
+  {
+    "id": "dl-mohalla-clinic",
+    "name": "आम आदमी मोहल्ला क्लिनिक",
+    "aliases": [
+      "Mohalla Clinic",
+      "Ayushman Arogya Mandir Delhi",
+      "Aam Aadmi Mohalla Clinics"
+    ],
+    "scope": "Union Territories",
+    "stateId": "DL",
+    "government": "राष्ट्रीय राजधानी क्षेत्र दिल्ली सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण विभाग, दिल्ली",
+    "categories": [
+      "healthcare"
+    ],
+    "launchYear": 2015,
+    "status": "active",
+    "officialUrl": "https://delhi.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "dl-ayushman-pmjay",
+    "name": "आयुष्मान भारत PM-JAY (दिल्ली), दिल्ली टॉप-अप के साथ",
+    "aliases": [
+      "Delhi Ayushman",
+      "Ayushman Bharat PM-JAY (Delhi) with Delhi top-up"
+    ],
+    "scope": "Union Territories",
+    "stateId": "DL",
+    "government": "राष्ट्रीय राजधानी क्षेत्र दिल्ली सरकार",
+    "ministry": "स्वास्थ्य और परिवार कल्याण विभाग, दिल्ली",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2025,
+    "status": "active",
+    "officialUrl": "https://delhi.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "dl-electricity-subsidy",
+    "name": "दिल्ली बिजली सब्सिडी योजना",
+    "aliases": [
+      "Delhi 200 units free",
+      "Delhi Electricity Subsidy Scheme"
+    ],
+    "scope": "Union Territories",
+    "stateId": "DL",
+    "government": "राष्ट्रीय राजधानी क्षेत्र दिल्ली सरकार",
+    "ministry": "विद्युत विभाग, दिल्ली",
+    "categories": [
+      "infrastructure",
+      "social-security"
+    ],
+    "launchYear": 2015,
+    "status": "active",
+    "officialUrl": "https://delhi.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "dl-free-bus-travel-women",
+    "name": "दिल्ली महिलाओं के लिए मुफ्त बस यात्रा योजना",
+    "aliases": [
+      "Delhi Free Bus Ride",
+      "Delhi Free Bus Travel Scheme for Women"
+    ],
+    "scope": "Union Territories",
+    "stateId": "DL",
+    "government": "राष्ट्रीय राजधानी क्षेत्र दिल्ली सरकार",
+    "ministry": "परिवहन विभाग, दिल्ली",
+    "categories": [
+      "women-child",
+      "infrastructure"
+    ],
+    "launchYear": 2019,
+    "status": "active",
+    "officialUrl": "https://delhi.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "dl-free-water",
+    "name": "दिल्ली मुफ्त पानी योजना",
+    "aliases": [
+      "Jal Board free water",
+      "Delhi Free Water Scheme"
+    ],
+    "scope": "Union Territories",
+    "stateId": "DL",
+    "government": "राष्ट्रीय राजधानी क्षेत्र दिल्ली सरकार",
+    "ministry": "दिल्ली जल बोर्ड",
+    "categories": [
+      "infrastructure",
+      "social-security"
+    ],
+    "launchYear": 2015,
+    "status": "active",
+    "officialUrl": "https://delhi.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "dl-ladli",
+    "name": "दिल्ली लाडली योजना",
+    "aliases": [
+      "Ladli Delhi",
+      "Delhi Ladli Scheme"
+    ],
+    "scope": "Union Territories",
+    "stateId": "DL",
+    "government": "राष्ट्रीय राजधानी क्षेत्र दिल्ली सरकार",
+    "ministry": "महिला एवं बाल विकास विभाग, दिल्ली",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 2008,
+    "status": "active",
+    "officialUrl": "https://delhi.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "dl-lakshmi-yojana",
+    "name": "दिल्ली लक्ष्मी योजना",
+    "aliases": [
+      "Mahila Samriddhi Yojana",
+      "Delhi Lakshmi Yojana"
+    ],
+    "scope": "Union Territories",
+    "stateId": "DL",
+    "government": "राष्ट्रीय राजधानी क्षेत्र दिल्ली सरकार",
+    "ministry": "महिला एवं बाल विकास विभाग, दिल्ली",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 2026,
+    "status": "active",
+    "officialUrl": "https://delhi.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "dl-old-age-pension",
+    "name": "दिल्ली वृद्धावस्था पेंशन योजना",
+    "aliases": [
+      "Delhi Pension",
+      "Delhi Old Age Pension Scheme"
+    ],
+    "scope": "Union Territories",
+    "stateId": "DL",
+    "government": "राष्ट्रीय राजधानी क्षेत्र दिल्ली सरकार",
+    "ministry": "समाज कल्याण विभाग, दिल्ली",
+    "categories": [
+      "senior-citizens",
+      "social-security"
+    ],
+    "launchYear": 1982,
+    "status": "active",
+    "officialUrl": "https://delhi.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "dl-jai-bhim-pratibha",
+    "name": "जय भीम मुख्यमंत्री प्रतिभा विकास योजना",
+    "aliases": [
+      "JBMPVY",
+      "Jai Bhim Mukhyamantri Pratibha Vikas Yojana"
+    ],
+    "scope": "Union Territories",
+    "stateId": "DL",
+    "government": "राष्ट्रीय राजधानी क्षेत्र दिल्ली सरकार",
+    "ministry": "समाज कल्याण विभाग, दिल्ली",
+    "categories": [
+      "education",
+      "sc-st-obc",
+      "scholarships"
+    ],
+    "launchYear": 2019,
+    "status": "active",
+    "officialUrl": "https://delhi.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "dl-tirth-yatra",
+    "name": "मुख्यमंत्री तीर्थ यात्रा योजना",
+    "aliases": [
+      "Delhi Tirth Yatra",
+      "Mukhyamantri Tirth Yatra Yojana"
+    ],
+    "scope": "Union Territories",
+    "stateId": "DL",
+    "government": "राष्ट्रीय राजधानी क्षेत्र दिल्ली सरकार",
+    "ministry": "राजस्व विभाग, दिल्ली",
+    "categories": [
+      "senior-citizens",
+      "social-security"
+    ],
+    "launchYear": 2018,
+    "status": "active",
+    "officialUrl": "https://delhi.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "jk-back-to-village",
+    "name": "बैक टू विलेज कार्यक्रम",
+    "aliases": [
+      "B2V",
+      "Back to Village Programme"
+    ],
+    "scope": "Union Territories",
+    "stateId": "JK",
+    "government": "जम्मू और कश्मीर सरकार",
+    "ministry": "ग्रामीण विकास विभाग, जम्मू और कश्मीर",
+    "categories": [
+      "rural-development"
+    ],
+    "launchYear": 2019,
+    "status": "active",
+    "officialUrl": "https://jk.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "jk-himayat",
+    "name": "हिमायत",
+    "aliases": [
+      "Himayat Skill",
+      "Himayat"
+    ],
+    "scope": "Union Territories",
+    "stateId": "JK",
+    "government": "जम्मू और कश्मीर सरकार",
+    "ministry": "कौशल विकास विभाग, जम्मू और कश्मीर",
+    "categories": [
+      "employment",
+      "education"
+    ],
+    "launchYear": 2011,
+    "status": "active",
+    "officialUrl": "https://jk.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "jk-hadp",
+    "name": "समग्र कृषि विकास कार्यक्रम (HADP)",
+    "aliases": [
+      "HADP",
+      "Holistic Agriculture Development Programme (HADP)"
+    ],
+    "scope": "Union Territories",
+    "stateId": "JK",
+    "government": "जम्मू और कश्मीर सरकार",
+    "ministry": "कृषि उत्पादन विभाग, जम्मू और कश्मीर",
+    "categories": [
+      "agriculture"
+    ],
+    "launchYear": 2021,
+    "status": "active",
+    "officialUrl": "https://jk.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "jk-iss-pension",
+    "name": "एकीकृत सामाजिक सुरक्षा योजना (ISSS)",
+    "aliases": [
+      "ISSS Pension",
+      "Integrated Social Security Scheme (ISSS)"
+    ],
+    "scope": "Union Territories",
+    "stateId": "JK",
+    "government": "जम्मू और कश्मीर सरकार",
+    "ministry": "समाज कल्याण विभाग, जम्मू और कश्मीर",
+    "categories": [
+      "social-security",
+      "senior-citizens"
+    ],
+    "launchYear": 2008,
+    "status": "active",
+    "officialUrl": "https://jk.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "jk-health-scheme",
+    "name": "जम्मू और कश्मीर स्वास्थ्य योजना (SEHAT)",
+    "aliases": [
+      "JK SEHAT Scheme",
+      "Jammu and Kashmir Health Scheme (SEHAT)"
+    ],
+    "scope": "Union Territories",
+    "stateId": "JK",
+    "government": "जम्मू और कश्मीर सरकार",
+    "ministry": "स्वास्थ्य और चिकित्सा शिक्षा विभाग, जम्मू और कश्मीर",
+    "categories": [
+      "healthcare",
+      "social-security"
+    ],
+    "launchYear": 2020,
+    "status": "active",
+    "officialUrl": "https://www.jkhealth.org",
+    "file": "union-territories"
+  },
+  {
+    "id": "jk-ladli-beti",
+    "name": "लाडली बेटी योजना (जम्मू और कश्मीर)",
+    "aliases": [
+      "Ladli Beti",
+      "Ladli Beti Scheme (J&K)"
+    ],
+    "scope": "Union Territories",
+    "stateId": "JK",
+    "government": "जम्मू और कश्मीर सरकार",
+    "ministry": "समाज कल्याण विभाग, जम्मू और कश्मीर",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 2015,
+    "status": "active",
+    "officialUrl": "https://jk.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "jk-mission-youth",
+    "name": "मिशन यूथ",
+    "aliases": [
+      "JK Mission Youth",
+      "Mission Youth"
+    ],
+    "scope": "Union Territories",
+    "stateId": "JK",
+    "government": "जम्मू और कश्मीर सरकार",
+    "ministry": "मिशन यूथ, जम्मू और कश्मीर",
+    "categories": [
+      "employment",
+      "msme"
+    ],
+    "launchYear": 2022,
+    "status": "active",
+    "officialUrl": "https://jk.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "la-isss-disability-pension",
+    "name": "एकीकृत सामाजिक सुरक्षा योजना: दिव्यांगजन",
+    "aliases": [
+      "Integrated Social Security Scheme: Physically Challenged Persons"
+    ],
+    "scope": "Union Territories",
+    "stateId": "LA",
+    "government": "लद्दाख प्रशासन",
+    "ministry": "समाज कल्याण और जनजातीय कल्याण विभाग, लद्दाख",
+    "categories": [
+      "social-security"
+    ],
+    "status": "active",
+    "officialUrl": "https://helphub.ladakh.gov.in/landing/national-family-benefit-scheme",
+    "file": "union-territories"
+  },
+  {
+    "id": "la-isss-women-in-distress",
+    "name": "एकीकृत सामाजिक सुरक्षा योजना: संकटग्रस्त महिलाएँ",
+    "aliases": [
+      "ISSS Ladakh",
+      "Integrated Social Security Scheme: Women in Distress"
+    ],
+    "scope": "Union Territories",
+    "stateId": "LA",
+    "government": "लद्दाख प्रशासन",
+    "ministry": "समाज कल्याण और जनजातीय कल्याण विभाग, लद्दाख",
+    "categories": [
+      "women-child",
+      "social-security"
+    ],
+    "status": "active",
+    "officialUrl": "https://helphub.ladakh.gov.in/landing/national-family-benefit-scheme",
+    "file": "union-territories"
+  },
+  {
+    "id": "ld-pwd-marriage-allowance",
+    "name": "दिव्यांगजनों के लिए विवाह भत्ता",
+    "aliases": [
+      "Marriage Allowance for Persons with Disabilities"
+    ],
+    "scope": "Union Territories",
+    "stateId": "LD",
+    "government": "लक्षद्वीप प्रशासन",
+    "ministry": "समाज कल्याण और जनजातीय कार्य, लक्षद्वीप",
+    "categories": [
+      "social-security"
+    ],
+    "status": "active",
+    "officialUrl": "https://lakshadweep.gov.in/departments/social-welfare-and-tribal-affairs/",
+    "file": "union-territories"
+  },
+  {
+    "id": "ld-utl-state-pension",
+    "name": "UTL राज्य पेंशन योजना",
+    "aliases": [
+      "UTL State Pension Scheme"
+    ],
+    "scope": "Union Territories",
+    "stateId": "LD",
+    "government": "लक्षद्वीप प्रशासन",
+    "ministry": "समाज कल्याण और जनजातीय कार्य, लक्षद्वीप",
+    "categories": [
+      "social-security",
+      "senior-citizens"
+    ],
+    "status": "active",
+    "officialUrl": "https://lakshadweep.gov.in/departments/social-welfare-and-tribal-affairs/",
+    "file": "union-territories"
+  },
+  {
+    "id": "py-girl-child",
+    "name": "बालिका संरक्षण योजना (पुडुचेरी)",
+    "aliases": [
+      "Puducherry Girl Child",
+      "Girl Child Protection Scheme (Puducherry)"
+    ],
+    "scope": "Union Territories",
+    "stateId": "PY",
+    "government": "पुडुचेरी सरकार",
+    "ministry": "समाज कल्याण विभाग, पुडुचेरी",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 1992,
+    "status": "active",
+    "officialUrl": "https://py.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "py-women-head-1000",
+    "name": "परिवार की महिला मुखिया को मासिक सहायता (पुडुचेरी)",
+    "aliases": [
+      "Puducherry ₹1,000 scheme",
+      "Monthly Assistance to Women Heads of Families (Puducherry)"
+    ],
+    "scope": "Union Territories",
+    "stateId": "PY",
+    "government": "पुडुचेरी सरकार",
+    "ministry": "महिला एवं बाल विकास विभाग, पुडुचेरी",
+    "categories": [
+      "women-child",
+      "financial-inclusion"
+    ],
+    "launchYear": 2023,
+    "status": "active",
+    "officialUrl": "https://py.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "py-old-age-pension",
+    "name": "पुडुचेरी वृद्धावस्था पेंशन योजना",
+    "aliases": [
+      "Puducherry OAP",
+      "Puducherry Old Age Pension Scheme"
+    ],
+    "scope": "Union Territories",
+    "stateId": "PY",
+    "government": "पुडुचेरी सरकार",
+    "ministry": "समाज कल्याण विभाग, पुडुचेरी",
+    "categories": [
+      "social-security",
+      "senior-citizens"
+    ],
+    "launchYear": 1980,
+    "status": "active",
+    "officialUrl": "https://py.gov.in",
+    "file": "union-territories"
+  },
+  {
+    "id": "py-widow-pension",
+    "name": "पुडुचेरी विधवा पेंशन योजना",
+    "aliases": [
+      "Puducherry Widow Pension",
+      "Puducherry Widow Pension Scheme"
+    ],
+    "scope": "Union Territories",
+    "stateId": "PY",
+    "government": "पुडुचेरी सरकार",
+    "ministry": "समाज कल्याण विभाग, पुडुचेरी",
+    "categories": [
+      "social-security",
+      "women-child"
+    ],
+    "launchYear": 1980,
+    "status": "active",
+    "officialUrl": "https://py.gov.in",
+    "file": "union-territories"
+  }
+]

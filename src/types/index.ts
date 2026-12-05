@@ -151,3 +151,7 @@ export interface SchemeSummary {
   officialUrl?: string;
   file: string;
 }
+
+export type SchemeText = Pick<Scheme, "name" | "government" | "ministry" | "objectives" | "statusNote" | "targetBeneficiaries" | "eligibility" | "benefits"> & {
+  application: Omit<SchemeApplicationStep, "url">[];
+};
